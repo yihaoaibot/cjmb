@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3662159",
     "datetime": "2026-11-28T17:50:22+00:00",
-    "views": "11",
+    "views": "16",
     "text": "Coinbase 在博客文章中评论人工智能和密码学，称尚未有区块链签名被实际破解的演示，认为目前没有构成直接威胁的人工智能突破。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3662157",
     "datetime": "2026-11-28T17:48:42+00:00",
-    "views": "14",
+    "views": "48",
     "text": "欧盟委员会主席冯德莱恩：将禁止俄罗斯队伍和运动员在欧盟境内的体育赛事中以俄罗斯国旗参赛，还将限制俄罗斯对欧洲体育和文化组织的赞助。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3662158",
     "datetime": "2026-11-28T17:48:42+00:00",
-    "views": "14",
+    "views": "48",
     "text": "美国加州发生 4.7 级地震\n美东时间 11 月 28 日 12 时 30 分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西 6 公里处发生 4.7 级地震，震源深度 12.2 公里。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3662156",
     "datetime": "2026-11-28T17:48:22+00:00",
-    "views": "15",
+    "views": "49",
     "text": "伊朗布什尔核电站于 11 月 24 日在完成年度维护和换料后恢复向国家电网供电。该核电站一号反应堆在完成预定的技术检查、维修和核燃料更换后重新并网。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3662155",
     "datetime": "2026-11-28T17:48:03+00:00",
-    "views": "15",
+    "views": "49",
     "text": "巴西总统卢拉：需要在所谓的数字经济领域进行一场革命。我不希望巴西在数字技术、数据中心或人工智能方面落后于中国或美国。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +47,7 @@
   {
     "post": "Financial_Express/3662154",
     "datetime": "2026-11-28T17:43:42+00:00",
-    "views": "53",
+    "views": "56",
     "text": "欧盟委员会主席冯德莱恩：欧洲是乌克兰迄今为止最大的支持者。自冲突爆发以来，我们已提供了超过 2350 亿欧元的援助。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +56,7 @@
   {
     "post": "Financial_Express/3662152",
     "datetime": "2026-11-28T17:43:22+00:00",
-    "views": "53",
+    "views": "54",
     "text": "欧盟委员会主席冯德莱恩：乌克兰面临 700 亿欧元的资金缺口。正因如此，我们在上周提出了一项新方案，我们将其称为“乌克兰协调支持工具”。该工具将在 2027 年提供 450 亿欧元。这意味着，欧洲将承担乌克兰（资金需求）的三分之二。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +65,7 @@
   {
     "post": "Financial_Express/3662153",
     "datetime": "2026-11-28T17:43:22+00:00",
-    "views": "53",
+    "views": "55",
     "text": "欧盟委员会主席冯德莱恩：制裁确实有效。制裁正在侵蚀俄罗斯战争的基础，我们有许多指标显示俄罗斯经济前景正在恶化。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +146,7 @@
   {
     "post": "Financial_Express/3662143",
     "datetime": "2026-11-28T17:38:42+00:00",
-    "views": "56",
+    "views": "86",
     "text": "欧盟委员会主席冯德莱恩：俄罗斯总统普京无法在战场上击垮乌克兰的抵抗，于是转而试图摧毁乌克兰的意志。他不会得逞。乌克兰人民将继续昂首挺立，欧洲也将在战争与和平中继续与他们站在一起。",
     "media_only": false,
     "image_url": null,
@@ -27475,14 +27475,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3659083"
-  },
-  {
-    "post": "Financial_Express/3659082",
-    "datetime": "2026-11-26T17:52:43+00:00",
-    "views": "140",
-    "text": "LME 期铜收涨 222 美元，报 11872 美元/吨。LME 期铝收涨 58 美元，报 2808 美元/吨。LME 期锌收涨 112 美元，报 3504 美元/吨。LME 期铅收涨 40 美元，报 1871 美元/吨。LME 期镍收涨 562 美元，报 15731 美元/吨。LME 期锡收涨 706 美元，报 37893 美元/吨。LME 期钴收涨 2275 美元，报 46575 美元/吨。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3659082"
   }
 ]
