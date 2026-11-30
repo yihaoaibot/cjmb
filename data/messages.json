@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3665676",
+    "datetime": "2026-11-30T19:09:22+00:00",
+    "views": "16",
+    "text": "消息人士：英伟达董事会目前暂无进行重大调整的计划\n金十数据 12 月 1 日讯，据一位知情人士透露，英伟达(NVDA.O)董事会目前暂无进行重大调整的计划。该知情人士表示：“董事会一如既往地在探讨如何改善其运作方式、提升效能并优化成员构成，但目前并无进行重大调整的打算。”",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665676"
+  },
+  {
+    "post": "Financial_Express/3665675",
+    "datetime": "2026-11-30T19:08:22+00:00",
+    "views": "27",
+    "text": "Anthropic 或将宣布破解抗量子计算机加密算法\nAnthropic 预计将公布一项成果，找到了破解抗量子加密的方法。该公司同时披露，为缓解 AI 技术快速突破带来的安全隐患，已将下一代模型至少推迟六周迭代。该公司新发现的算法针对 ML‑KEM 加密标准，该标准由美国国家标准与技术研究院（NIST）推广，现已得到广泛应用。ML‑KEM 旨在保护银行转账指令、外交电报、个人消息等数据，防范未来量子计算机攻破传统加密体系。Anthropic 这一发现或将对该标准的安全性提出质疑。但该成果短期不会引发大规模安全灾难，因为这套破解算法属于量子算法，需要量子计算机才能够运行。Signal、亚马逊、美国国家安全局等大量云服务商、VPN、即时通讯应用均采用 ML‑KEM 标准。受此影响，这些机构需要寻找新方案保障信息安全。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665675"
+  },
+  {
     "post": "Financial_Express/3665674",
     "datetime": "2026-11-30T19:05:43+00:00",
-    "views": "24",
+    "views": "41",
     "text": "奈飞：迈克·德卢卡和帕姆·阿德比将于 12 月 7 日加入公司，组建全新电影厂牌。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3665673",
     "datetime": "2026-11-30T19:05:42+00:00",
-    "views": "24",
+    "views": "42",
     "text": "英媒：Anthropic 或宣布破解旨在抵御量子计算机攻击的加密技术\n金十数据 12 月 1 日讯，据英国《卫报》获悉，人工智能公司 Anthropic 即将宣布，其已找到一种方法，能够破解一种专为抵御未来量子计算机攻击而设计的强力加密技术。Anthropic 发现的这种新算法，针对的是由美国国家标准与技术研究院（NIST）推广且目前已被广泛使用的 ML-KEM 加密标准。ML-KEM 的设计初衷，是在量子计算机能够破解一套较早的加密算法后，仍然确保信息安全。此前的算法旨在保护银行转账指令、外交电报和个人通信等敏感信息。Anthropic 披露的这一发现将使外界重新审视 ML-KEM 标准的安全性。不过，关键在于，这一发现不太可能在短期内引发混乱，因为 Anthropic 似乎发现的是一种量子算法，因此必须借助量子计算机才能运行。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3665672",
     "datetime": "2026-11-30T19:03:22+00:00",
-    "views": "36",
+    "views": "52",
     "text": "恒指期货夜盘收跌 0.9%，报 22669 点，低水 233 点。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3665671",
     "datetime": "2026-11-30T19:03:02+00:00",
-    "views": "37",
+    "views": "53",
     "text": "俄罗斯总统普京已签署《2027 年联邦预算及 2028 至 2029 年规划期联邦预算法》。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3665669",
     "datetime": "2026-11-30T19:02:43+00:00",
-    "views": "36",
+    "views": "52",
     "text": "希腊总理：希腊不应只吸引本国人才\n希腊总理米佐塔基斯表示，希腊不仅是外国人来度假的地方，也是工作的地方。阿联酋成功吸引了来自世界各地的人才，而不仅仅是本国侨民。那么，希腊为什么要局限于只吸引希腊人才呢？",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3665670",
     "datetime": "2026-11-30T19:02:43+00:00",
-    "views": "37",
+    "views": "53",
     "text": "航班雷达：飞往利雅得的航班目前正在机场外等待，离港航班现已恢复。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3665667",
     "datetime": "2026-11-30T19:00:22+00:00",
-    "views": "54",
+    "views": "65",
     "text": "恒指期货夜盘收跌 0.92%，报 22664.60 点，低水 237.83 点。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3665666",
     "datetime": "2026-11-30T18:59:22+00:00",
-    "views": "65",
+    "views": "76",
     "text": "上周吸金 1.3 亿美元，中国股市大反弹或有新兴市场 ETF 助一臂之力\n截至 11 月 27 日当周，中国内地/香港共计吸金 1.23 美元，扭转了前周流出 3280 万美元的势头。新兴市场整体来看，投资于发展中国家及特定国家的美国上市新兴市场股票和债券 ETF 资金流入总额为 10.2 亿美元，是前一周的两倍以上，这是新兴市场连续第四周录得资金流入。印度规模最大，为 3.856 亿美元，韩国按 3.084 亿美元紧随其后。巴西流出最大，为 2450 万美元。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3665665",
     "datetime": "2026-11-30T18:58:22+00:00",
-    "views": "72",
+    "views": "80",
     "text": "白宫 AI 顾问戴维·萨克斯：Anthropic 首席执行官阿莫代伊与其政治幕僚之间存在分歧。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3665664",
     "datetime": "2026-11-30T18:53:02+00:00",
-    "views": "105",
+    "views": "109",
     "text": "英国卫报：Anthropic 即将宣布已破解旨在抵御量子计算机的加密技术。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3665662",
     "datetime": "2026-11-30T18:52:02+00:00",
-    "views": "104",
+    "views": "109",
     "text": "OpenAI：建议在跨越后续能力阈值时，应要求证明已落实充分的安全保障措施。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3665663",
     "datetime": "2026-11-30T18:52:02+00:00",
-    "views": "105",
+    "views": "110",
     "text": "OpenAI：人们必须继续掌控未来。提出相关原则，其中包括应对超级智能相对于人类的智能程度设定不断演进的限制。我们宁愿永远不构建超级智能，也不愿以放弃人类对自身未来控制权的方式构建它。提议在超越连续的能力阈值之前，应要求证明已具备充分的保障措施。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3665661",
     "datetime": "2026-11-30T18:51:42+00:00",
-    "views": "103",
+    "views": "105",
     "text": "OpenAI：我们宁可永远不去构建超级智能，也不愿以那种让人类丧失对自己未来掌控权的方式去构建它。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3665660",
     "datetime": "2026-11-30T18:49:22+00:00",
-    "views": "115",
+    "views": "117",
     "text": "OpenAI 总裁兼联合创始人 Brockman：随着人工智能模型变得越来越智能，关于安全性、保障和一致性需要共享标准的共识日益增强。我们提议一个额外的标准——应对超级智能相对于人类的智能水平设定逐步演变的限制。确定超级智能应超越人类智能的程度将是我们时代最重要的问题之一。我们相信，人工智能应最大化人类赋权，并确保人类掌控未来，这也是继续构建更智能的人工智能和对超级智能设定深思熟虑限制的理由。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3665659",
     "datetime": "2026-11-30T18:48:02+00:00",
-    "views": "117",
+    "views": "118",
     "text": "OpenAI：进展应要求提供充分保障措施的证明。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3665658",
     "datetime": "2026-11-30T18:47:02+00:00",
-    "views": "121",
+    "views": "122",
     "text": "OpenAI 总裁布罗克曼：应限制人工智能的智能水平相对于人类的程度。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3665656",
     "datetime": "2026-11-30T18:40:02+00:00",
-    "views": "139",
+    "views": "140",
     "text": "沙特民防部门：扎赫兰·贾努布地区的危险已经解除。",
     "media_only": false,
     "image_url": null,
@@ -164,7 +182,7 @@
   {
     "post": "Financial_Express/3665655",
     "datetime": "2026-11-30T18:39:22+00:00",
-    "views": "139",
+    "views": "140",
     "text": "沙特民防部门：奈季兰的威胁已经解除。",
     "media_only": false,
     "image_url": null,
