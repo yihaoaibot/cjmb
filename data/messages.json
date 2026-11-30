@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3665580",
+    "datetime": "2026-11-30T17:10:02+00:00",
+    "views": "1",
+    "text": "Anthropic 股价涨幅扩大至 10%，创盘中新高。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665580"
+  },
+  {
+    "post": "Financial_Express/3665579",
+    "datetime": "2026-11-30T17:08:42+00:00",
+    "views": "4",
+    "text": "英伟达：合作方将共同部署超 20 万块英伟达 GPU，同时搭载 NVIDIA Grace 与 Vera CPU、NVIDIA Quantum‑X800 InfiniBand、NVIDIA Spectrum‑X 以太网网络及配套软件。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665579"
+  },
+  {
     "post": "Financial_Express/3665578",
     "datetime": "2026-11-30T17:06:23+00:00",
-    "views": "4",
+    "views": "35",
     "text": "京东集团宣布，拟向 CECONOMY AG 发出公开私有化收购要约。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3665577",
     "datetime": "2026-11-30T17:06:22+00:00",
-    "views": "4",
+    "views": "35",
     "text": "京东集团：决定对德国最大的消费者类电子产品集团 Ceconomy AG 发起私有化收购要约。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3665576",
     "datetime": "2026-11-30T17:05:42+00:00",
-    "views": "6",
+    "views": "37",
     "text": "伊拉克石油部否认“考虑退出欧佩克”\n当地时间 30 日，伊拉克石油部发表声明，否认有意暂停其欧佩克成员国资格或退出该组织，并表示与欧佩克的讨论“积极且富有建设性”。早些时候，有知情人士称，因伊拉克与沙特阿拉伯就产能评估发生分歧，伊方正在考虑暂停欧佩克成员国资格，或彻底退出该组织。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3665575",
     "datetime": "2026-11-30T17:05:22+00:00",
-    "views": "6",
+    "views": "37",
     "text": "英伟达宣布在以色列大规模建设 AI 基础设施\n金十数据 12 月 1 日讯，英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与 Crusoe、Highrise AI、Nebius 及 SDS AI 等本地和全球合作伙伴展开合作。人工智能工厂部署超过 20 万颗 NVIDIA GPU，相关设施将于 2030 年前陆续投入运营。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3665573",
     "datetime": "2026-11-30T17:04:02+00:00",
-    "views": "38",
+    "views": "39",
     "text": "亚马逊旗下 AWS 宣布：Big C 将“代理式人工智能”引入其在泰国的实体门店。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3665574",
     "datetime": "2026-11-30T17:04:02+00:00",
-    "views": "38",
+    "views": "39",
     "text": "亚马逊 AWS 宣布，Big C 将智能体 AI 拓展至泰国线下门店。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3665568",
     "datetime": "2026-11-30T17:01:22+00:00",
-    "views": "40",
+    "views": "70",
     "text": "英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与 Crusoe、Highrise AI、Nebius 及 SDS AI 等本地和全球合作伙伴展开合作。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3665567",
     "datetime": "2026-11-30T17:01:02+00:00",
-    "views": "40",
+    "views": "70",
     "text": "英伟达宣布在以色列大规模建设人工智能基础设施，与本地及全球合作伙伴 Crusoe、Highrise AI、Nebius 和 SDS AI 共同推进。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3665564",
     "datetime": "2026-11-30T16:55:42+00:00",
-    "views": "79",
+    "views": "109",
     "text": "9 月份美国原油产量增加 2 万桶/日，达到 1399.1 万桶/日，8 月份数据经修正后增加 6000 桶/日，达到 1397.1 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3665563",
     "datetime": "2026-11-30T16:55:22+00:00",
-    "views": "84",
+    "views": "114",
     "text": "美国能源信息署：9 月美国原油日产量增加 2 万桶，至 1399.1 万桶 / 日，8 月修正值为 1397.1 万桶 / 日。",
     "media_only": false,
     "image_url": null,
@@ -30787,14 +30805,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662139"
-  },
-  {
-    "post": "Financial_Express/3662138",
-    "datetime": "2026-11-28T17:08:42+00:00",
-    "views": "150",
-    "text": "比特币“恐惧与贪婪指数”跌至 10，处于极度恐惧状态。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662138"
   }
 ]
