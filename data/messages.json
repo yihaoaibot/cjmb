@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3665568",
+    "datetime": "2026-11-30T17:01:22+00:00",
+    "views": "2",
+    "text": "英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与 Crusoe、Highrise AI、Nebius 及 SDS AI 等本地和全球合作伙伴展开合作。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665568"
+  },
+  {
+    "post": "Financial_Express/3665567",
+    "datetime": "2026-11-30T17:01:02+00:00",
+    "views": "2",
+    "text": "英伟达宣布在以色列大规模建设人工智能基础设施，与本地及全球合作伙伴 Crusoe、Highrise AI、Nebius 和 SDS AI 共同推进。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665567"
+  },
+  {
+    "post": "Financial_Express/3665566",
+    "datetime": "2026-11-30T17:00:22+00:00",
+    "views": "3",
+    "text": "夜盘期货收盘\n国际铜夜盘收跌 0.58%，沪铜收跌 0.69%，沪铝收涨 0.07%，沪锌收涨 0.52%，沪铅收跌 0.16%，沪镍收跌 0.74%，沪锡收跌 0.45%。氧化铝夜盘收涨 0.19%，铝合金收跌 0.10%。不锈钢夜盘收跌 0.33%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665566"
+  },
+  {
+    "post": "Financial_Express/3665565",
+    "datetime": "2026-11-30T17:00:02+00:00",
+    "views": "33",
+    "text": "报道：CoreWeave 启动与 Meta 挂钩的 43 亿美元贷款出售\n摩根士丹利和三菱 UFJ 金融集团（MUFG）正在为 CoreWeave Inc.银团分销一笔 43 亿美元的贷款，旨在帮助该公司在避免高昂收益率的同时筹集现金。这笔为期六年的担保贷款由根据与 Meta Platforms Inc.的合同部署的人工智能（AI）芯片提供支撑，预计将获得投资级评级。该贷款将为美国佐治亚州道尔顿（Dalton）一座数据中心的英伟达 GPU 提供资金，并预计在贷款存续期内逐步偿还。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665565"
+  },
+  {
     "post": "Financial_Express/3665564",
     "datetime": "2026-11-30T16:55:42+00:00",
-    "views": "41",
+    "views": "74",
     "text": "9 月份美国原油产量增加 2 万桶/日，达到 1399.1 万桶/日，8 月份数据经修正后增加 6000 桶/日，达到 1397.1 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3665563",
     "datetime": "2026-11-30T16:55:22+00:00",
-    "views": "47",
+    "views": "80",
     "text": "美国能源信息署：9 月美国原油日产量增加 2 万桶，至 1399.1 万桶 / 日，8 月修正值为 1397.1 万桶 / 日。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3665562",
     "datetime": "2026-11-30T16:55:03+00:00",
-    "views": "54",
+    "views": "87",
     "text": "美国能源信息署：美国 8 月石油产量修正为增加 6000 桶/日至 1397.1 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3665561",
     "datetime": "2026-11-30T16:55:02+00:00",
-    "views": "56",
+    "views": "121",
     "text": "英伟达股价转涨，抹去此前一度达到 2.4%的跌幅。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3665560",
     "datetime": "2026-11-30T16:52:23+00:00",
-    "views": "92",
+    "views": "95",
     "text": "路易威登总裁兼首席执行官皮耶特罗・贝卡里（Pietro Beccari）将卸任首席执行官一职。达米安・贝特朗（Damien Bertrand）将接替皮耶特罗・贝卡里出任首席执行官。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3665559",
     "datetime": "2026-11-30T16:52:22+00:00",
-    "views": "92",
+    "views": "95",
     "text": "据日经新闻：根据日本拟议新规，自动驾驶系统开发企业将被依法要求快速处置软件及其他故障问题，适用对象为 L4 级自动驾驶车辆。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3665558",
     "datetime": "2026-11-30T16:50:42+00:00",
-    "views": "93",
+    "views": "95",
     "text": "亚马逊和微软云服务将纳入欧盟 DMA 监管\n金十数据 12 月 1 日讯，两名知情人士表示，欧盟监管机构计划将亚马逊(AMZN.O)和微软(MSFT.O)的云计算服务认定为“守门人”（Gatekeepers）。这意味着，两家公司的云服务除了需要遵守现有规定外，还将面临新的监管义务。根据 Statista 的数据，今年第一季度，AWS 的全球市场份额为 28%，微软 Azure 为 21%，谷歌云为 14%。这三家公司是全球云计算市场的三大参与者。今年 6 月，欧盟委员会公布初步调查结果，认为 AWS 和 Azure 均应纳入《数字市场法案》（DMA）的监管范围。该法案旨在遏制大型科技公司的市场权力。知情人士表示，欧盟委员会预计将在未来几周内作出最终决定，很可能就在本月，但具体时间仍可能发生变化。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3665557",
     "datetime": "2026-11-30T16:48:42+00:00",
-    "views": "91",
+    "views": "123",
     "text": "根据日本拟议新规，自动驾驶系统开发企业将被依法要求快速处置软件及其他故障问题。日本拟议的自动驾驶车辆召回新规，适用对象为 L4 级自动驾驶车辆。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3665556",
     "datetime": "2026-11-30T16:47:23+00:00",
-    "views": "92",
+    "views": "124",
     "text": "世界粮食计划署：正扩大对也门紧急粮食援助\n当地时间 11 月 30 日，联合国世界粮食计划署发布消息称，受也门冲突持续升级影响，当地人道主义危机加剧，该机构正在扩大对也门塔伊兹省、亚丁省和拉赫季省的紧急粮食和营养援助。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3665555",
     "datetime": "2026-11-30T16:47:22+00:00",
-    "views": "88",
+    "views": "120",
     "text": "世界粮食计划署：正扩大对也门紧急粮食援助\n金十数据 12 月 1 日讯，当地时间 11 月 30 日，联合国世界粮食计划署发布消息称，受也门冲突持续升级影响，当地人道主义危机加剧，该机构正在扩大对也门塔伊兹省、亚丁省和拉赫季省的紧急粮食和营养援助。世界粮食计划署表示，自今年 9 月初冲突升级以来，也门已有超过 37 万人被迫逃离家园，其中近 40%为妇女和儿童。目前，已有超过 24.2 万人获得初步紧急援助，超过 17.1 万人获得进一步的粮食或现金援助。受冲突影响，该机构已无法向约 70 万人提供援助。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3665554",
     "datetime": "2026-11-30T16:47:02+00:00",
-    "views": "85",
+    "views": "117",
     "text": "沙特能源大臣就欧佩克表示，合作仍有价值，我们的团结对于实现市场稳定至关重要且必不可少。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3665553",
     "datetime": "2026-11-30T16:46:42+00:00",
-    "views": "86",
+    "views": "118",
     "text": "委内瑞拉反对派石油事务顾问表示，希望通过与债权人谈判来“挽救”炼油企业 Citgo。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3665552",
     "datetime": "2026-11-30T16:46:23+00:00",
-    "views": "84",
+    "views": "116",
     "text": "据知情人士透露，从地中海港口西迪凯里尔（Sidi Kerir）——沙特出口欧洲的大部分货物的出口终端——发出的沙特货物已至少延误了一周。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3665551",
     "datetime": "2026-11-30T16:46:22+00:00",
-    "views": "81",
+    "views": "113",
     "text": "据 CNBC：沙特能源大臣谈及欧佩克时表示，各方继续携手合作仍有价值；保持凝聚力对于实现市场稳定至关重要。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3665550",
     "datetime": "2026-11-30T16:46:02+00:00",
-    "views": "82",
+    "views": "114",
     "text": "金十图示：2026 年 12 月 01 日（周二）全球股市指数-欧洲市场",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3665549",
     "datetime": "2026-11-30T16:45:42+00:00",
-    "views": "111",
+    "views": "113",
     "text": "日本国土交通省预计于 1 月提交《道路运输车辆法》修订草案。",
     "media_only": false,
     "image_url": null,
@@ -30697,14 +30733,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662135"
-  },
-  {
-    "post": "Financial_Express/3662134",
-    "datetime": "2026-11-28T17:00:43+00:00",
-    "views": "155",
-    "text": "消息称高市早苗从同一集团下属多家公司收受捐款\n据日本杂志《周刊文春》电子版 28 日报道，日本首相高市早苗从同一集团下属的 4 家公司收受了总额达 3000 万日元（约合 125 万元人民币）的企业捐款。报道称，相关捐款涉嫌规避《政治资金规正法》规定的企业捐款上限。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662134"
   }
 ]
