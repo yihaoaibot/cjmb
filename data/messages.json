@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3665896",
+    "datetime": "2026-11-30T23:08:22+00:00",
+    "views": "5",
+    "text": "OpenAI 要求研究人员避开密码破解类数学问题\nOpenAI 首席研究官 Mark Chen 近日要求旗下 ChatGPT 的开发团队，停止使用公司的 AI 模型去解决那些可能破解密码学的数学或算法问题。密码学是网络安全的一个分支，它利用数学方法对各类信息（从在线支付到即时通讯应用）进行加密，以防止其遭到黑客攻击。据媒体查阅的一份内部消息显示，Chen 告诉员工，公司需要“谨慎行事”。因为一旦在加密技术方面取得突破，其破坏力可能比近期众多网站正紧急修复的漏洞（包括许多网站广泛使用的开源编程语言 PHP 中发现的缺陷）还要大，甚至可能“让互联网瘫痪”。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665896"
+  },
+  {
+    "post": "Financial_Express/3665895",
+    "datetime": "2026-11-30T23:07:42+00:00",
+    "views": "14",
+    "text": "纽约期金突破 3660 美元/盎司，日内跌 0.15%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665895"
+  },
+  {
+    "post": "Financial_Express/3665894",
+    "datetime": "2026-11-30T23:07:22+00:00",
+    "views": "17",
+    "text": "国际航协：10 月份航空客运需求下降 0.3%\n国际航空运输协会（IATA）发布 2026 年 10 月全球客运需求数据：以收入客公里（RPK）衡量的总需求同比下降 0.3%。以可用座位公里（ASK）衡量的总运力同比增长 0.5%。客座率为 83.9%，同比下降 0.7 个百分点。“全球客运需求连续第三个月出现整体下滑。中东地区持续的混乱拖累了国际航空运输的增长。预计 11 月份航班运力将进一步下降，12 月份假日季也仅会略有回升，这表明在高油价和消费者信心脆弱的背景下，需求的不确定性依然存在。”IATA 高级副总裁兼首席经济学家玛丽·欧文斯·汤姆森表示。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665894"
+  },
+  {
+    "post": "Financial_Express/3665893",
+    "datetime": "2026-11-30T23:07:02+00:00",
+    "views": "25",
+    "text": "CIRG 发布 Anthropic 格密码研究初步评估：尚不威胁现行 NIST 后量子标准\n11 月 16 日，Anthropic 向小组多名成员分享了一系列有关格密码学的数学结论，格密码是后量子密码的主流方向，这类密码体系的设计目标是抵御未来量子计算机发起的攻击。密码事件审查小组 CIRG 在 2026 年 11 月 30 日发布了针对 Anthropic 格密码相关研究成果的初步评估。报告显示，Anthropic 并未针对任意一类主流格密码体系得到更优的经典攻击手段，也没有找到攻击非结构化格的新型量子攻击方法。除此之外，该报告中的其他结论还进一步夯实了非结构化格密码的理论基础。CIRG 认为，这可以作为有力证据，证明主流非结构化格密码体系具备后量子安全能力。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665893"
+  },
+  {
     "post": "Financial_Express/3665891",
     "datetime": "2026-11-30T23:06:43+00:00",
-    "views": "6",
+    "views": "27",
     "text": "12 月 1 日隔夜要闻一览\n\n1、美国众议院情报委员会民主党领袖 Jim Himes 在一份声明中表示，该委员会被排除在本周英伟达听证会之外，但这不会阻止委员会“在明年及以后继续追查这些问题”。\n2、伊拉克石油部发表声明，否认有意暂停其欧佩克成员国资格或退出该组织，并表示与欧佩克的讨论“积极且富有建设性”。\n3、据委内瑞拉方面 11 月 30 日消息，该国代表将于 2027 年 1 月 1 日起担任石油输出国组织（欧佩克）理事会主席。\n4、Anthropic 首席执行官 Dario Amodei 周一表示，公司已推迟下一代 AI 模型的发布，他呼吁赋予美国政府以安全为由暂时叫停先进 AI 系统开发的权力。\n5、OpenAI 的奥尔特曼和联合创始人 Greg Brockman 在一篇文章中主张，应当“限制超级智能相对于人类的能力发展程度。\n6、据媒体报道，英伟达正考虑对其董事会进行全面调整，考虑扩大董事会，并更换现任董事会成员。但知情人士否认该说法。\n7、英伟达在周一的一份声明中表示，公司将与新云合作伙伴 Crusoe、Highrise AI、Nebius Group NV 以及 SDS AI 合作在 2030 年前在以色列部署逾 20 万颗先进的英伟达图形处理器。\n8、欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。\n9、高盛集团大宗经纪业务部门的报告显示，截至 11 月 26 日当周，基金经理净买入美股，买入力度较过去一年平均水平高出 0.7 个标准差。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3665892",
     "datetime": "2026-11-30T23:06:43+00:00",
-    "views": "5",
+    "views": "26",
     "text": "现货黄金突破 3630 美元/盎司，日内涨 0.11%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3665890",
     "datetime": "2026-11-30T23:06:42+00:00",
-    "views": "6",
+    "views": "21",
     "text": "Anthropic(ANT.O)：值得注意的是，我们今天发布的另外三篇论文，则增强了我们对非结构化格密码学整体安全性的信心。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3665889",
     "datetime": "2026-11-30T23:06:22+00:00",
-    "views": "11",
+    "views": "27",
     "text": "Anthropic：发布关于格密码学的理论论文；研究结果对当今的安全系统没有实际的现实影响。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3665887",
     "datetime": "2026-11-30T23:05:22+00:00",
-    "views": "29",
+    "views": "40",
     "text": "Anthropic(ANT.O)：对于现实中使用的密钥尺寸，该算法的运行速度仍远慢于现有方法。我们测试了能否将其扩展到足以对广泛部署的安全方案构成实际威胁，结果表明无法做到。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3665886",
     "datetime": "2026-11-30T23:05:02+00:00",
-    "views": "32",
+    "views": "42",
     "text": "Anthropic(ANT.O)：这些研究结果不会对当前安全系统产生实际影响。其中一篇论文的主要成果是一种算法。从理论上讲，该算法能够在量子计算机上，以比此前已知方法更快的渐近速度解决两个“后量子”密码标准（ML-KEM 和 ML-DSA）背后的某些数学问题。不过，这一优势仅适用于非常大的密钥尺寸，远超现实应用中的密钥规模。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3665885",
     "datetime": "2026-11-30T23:04:42+00:00",
-    "views": "34",
+    "views": "42",
     "text": "OpenAI 告知研究人员避开破解密码学的数学。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3665884",
     "datetime": "2026-11-30T23:03:42+00:00",
-    "views": "43",
+    "views": "48",
     "text": "Anthropic(ANT.O)：今天，我们发布了一组关于格密码学的理论论文。晶格密码学是一种通过极其复杂的加密方式保护数据的技术，其安全性建立在一些被认为连量子计算机也难以解决的数学问题之上。这是我们持续评估模型能力、提高密码系统抵御攻击能力的工作之一。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3665883",
     "datetime": "2026-11-30T23:01:42+00:00",
-    "views": "52",
+    "views": "59",
     "text": "密码学专家小组 CIRG：Anthropic 对抗量子密码算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行 NIST 标准。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3665882",
     "datetime": "2026-11-30T23:00:42+00:00",
-    "views": "59",
+    "views": "64",
     "text": "现货白银突破 43 美元/盎司，日内涨 0.07%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3665881",
     "datetime": "2026-11-30T23:00:22+00:00",
-    "views": "58",
+    "views": "63",
     "text": "WTI 原油突破 83 美元/桶，日内涨 0.20%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3665880",
     "datetime": "2026-11-30T22:59:03+00:00",
-    "views": "60",
+    "views": "66",
     "text": "密码学专家小组 CIRG：Anthropic 发现针对后量子密码问题的新型量子攻击算法，但尚未威胁现行标准\n金十数据 12 月 1 日讯，密码学专家小组 CIRG 发布声明称，Anthropic 近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分 Ring-LWE 和 Module-LWE 问题。相关问题是 NIST 后量子密码标准 ML-KEM 和 ML-DSA 的数学基础。不过，CIRG 指出，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行 NIST 标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。CIRG 建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG 同时呼吁 AI 实验室加强与密码学界的合作披露。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3665879",
     "datetime": "2026-11-30T22:54:03+00:00",
-    "views": "77",
+    "views": "80",
     "text": "标普道琼斯指数：将把半导体制造服务划分为独立的次行业类别。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3665878",
     "datetime": "2026-11-30T22:54:02+00:00",
-    "views": "71",
+    "views": "74",
     "text": "标普道琼斯指数：将在软体行业类别下新增基础模型与平台供应商次行业。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3665877",
     "datetime": "2026-11-30T22:51:42+00:00",
-    "views": "85",
+    "views": "88",
     "text": "特朗普将于北京时间 12 月 5 日凌晨 3 点 10 分，在凤凰城台积电奠基仪式上发表讲话。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3665876",
     "datetime": "2026-11-30T22:51:02+00:00",
-    "views": "84",
+    "views": "88",
     "text": "澳大利亚绿党表示将支持与欧盟的自由贸易协定，为其在议会通过扫清障碍。",
     "media_only": false,
     "image_url": null,
