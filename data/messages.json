@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3665891",
+    "datetime": "2026-11-30T23:06:43+00:00",
+    "views": "6",
+    "text": "12 月 1 日隔夜要闻一览\n\n1、美国众议院情报委员会民主党领袖 Jim Himes 在一份声明中表示，该委员会被排除在本周英伟达听证会之外，但这不会阻止委员会“在明年及以后继续追查这些问题”。\n2、伊拉克石油部发表声明，否认有意暂停其欧佩克成员国资格或退出该组织，并表示与欧佩克的讨论“积极且富有建设性”。\n3、据委内瑞拉方面 11 月 30 日消息，该国代表将于 2027 年 1 月 1 日起担任石油输出国组织（欧佩克）理事会主席。\n4、Anthropic 首席执行官 Dario Amodei 周一表示，公司已推迟下一代 AI 模型的发布，他呼吁赋予美国政府以安全为由暂时叫停先进 AI 系统开发的权力。\n5、OpenAI 的奥尔特曼和联合创始人 Greg Brockman 在一篇文章中主张，应当“限制超级智能相对于人类的能力发展程度。\n6、据媒体报道，英伟达正考虑对其董事会进行全面调整，考虑扩大董事会，并更换现任董事会成员。但知情人士否认该说法。\n7、英伟达在周一的一份声明中表示，公司将与新云合作伙伴 Crusoe、Highrise AI、Nebius Group NV 以及 SDS AI 合作在 2030 年前在以色列部署逾 20 万颗先进的英伟达图形处理器。\n8、欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。\n9、高盛集团大宗经纪业务部门的报告显示，截至 11 月 26 日当周，基金经理净买入美股，买入力度较过去一年平均水平高出 0.7 个标准差。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665891"
+  },
+  {
+    "post": "Financial_Express/3665892",
+    "datetime": "2026-11-30T23:06:43+00:00",
+    "views": "5",
+    "text": "现货黄金突破 3630 美元/盎司，日内涨 0.11%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665892"
+  },
+  {
+    "post": "Financial_Express/3665890",
+    "datetime": "2026-11-30T23:06:42+00:00",
+    "views": "6",
+    "text": "Anthropic(ANT.O)：值得注意的是，我们今天发布的另外三篇论文，则增强了我们对非结构化格密码学整体安全性的信心。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665890"
+  },
+  {
+    "post": "Financial_Express/3665889",
+    "datetime": "2026-11-30T23:06:22+00:00",
+    "views": "11",
+    "text": "Anthropic：发布关于格密码学的理论论文；研究结果对当今的安全系统没有实际的现实影响。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665889"
+  },
+  {
+    "post": "Financial_Express/3665887",
+    "datetime": "2026-11-30T23:05:22+00:00",
+    "views": "29",
+    "text": "Anthropic(ANT.O)：对于现实中使用的密钥尺寸，该算法的运行速度仍远慢于现有方法。我们测试了能否将其扩展到足以对广泛部署的安全方案构成实际威胁，结果表明无法做到。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665887"
+  },
+  {
+    "post": "Financial_Express/3665886",
+    "datetime": "2026-11-30T23:05:02+00:00",
+    "views": "32",
+    "text": "Anthropic(ANT.O)：这些研究结果不会对当前安全系统产生实际影响。其中一篇论文的主要成果是一种算法。从理论上讲，该算法能够在量子计算机上，以比此前已知方法更快的渐近速度解决两个“后量子”密码标准（ML-KEM 和 ML-DSA）背后的某些数学问题。不过，这一优势仅适用于非常大的密钥尺寸，远超现实应用中的密钥规模。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665886"
+  },
+  {
     "post": "Financial_Express/3665885",
     "datetime": "2026-11-30T23:04:42+00:00",
-    "views": "3",
+    "views": "34",
     "text": "OpenAI 告知研究人员避开破解密码学的数学。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3665884",
     "datetime": "2026-11-30T23:03:42+00:00",
-    "views": "18",
+    "views": "43",
     "text": "Anthropic(ANT.O)：今天，我们发布了一组关于格密码学的理论论文。晶格密码学是一种通过极其复杂的加密方式保护数据的技术，其安全性建立在一些被认为连量子计算机也难以解决的数学问题之上。这是我们持续评估模型能力、提高密码系统抵御攻击能力的工作之一。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3665883",
     "datetime": "2026-11-30T23:01:42+00:00",
-    "views": "34",
+    "views": "52",
     "text": "密码学专家小组 CIRG：Anthropic 对抗量子密码算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行 NIST 标准。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3665882",
     "datetime": "2026-11-30T23:00:42+00:00",
-    "views": "44",
+    "views": "59",
     "text": "现货白银突破 43 美元/盎司，日内涨 0.07%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3665881",
     "datetime": "2026-11-30T23:00:22+00:00",
-    "views": "44",
+    "views": "58",
     "text": "WTI 原油突破 83 美元/桶，日内涨 0.20%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3665880",
     "datetime": "2026-11-30T22:59:03+00:00",
-    "views": "48",
+    "views": "60",
     "text": "密码学专家小组 CIRG：Anthropic 发现针对后量子密码问题的新型量子攻击算法，但尚未威胁现行标准\n金十数据 12 月 1 日讯，密码学专家小组 CIRG 发布声明称，Anthropic 近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分 Ring-LWE 和 Module-LWE 问题。相关问题是 NIST 后量子密码标准 ML-KEM 和 ML-DSA 的数学基础。不过，CIRG 指出，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行 NIST 标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。CIRG 建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG 同时呼吁 AI 实验室加强与密码学界的合作披露。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3665879",
     "datetime": "2026-11-30T22:54:03+00:00",
-    "views": "69",
+    "views": "77",
     "text": "标普道琼斯指数：将把半导体制造服务划分为独立的次行业类别。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3665878",
     "datetime": "2026-11-30T22:54:02+00:00",
-    "views": "63",
+    "views": "71",
     "text": "标普道琼斯指数：将在软体行业类别下新增基础模型与平台供应商次行业。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3665877",
     "datetime": "2026-11-30T22:51:42+00:00",
-    "views": "77",
+    "views": "85",
     "text": "特朗普将于北京时间 12 月 5 日凌晨 3 点 10 分，在凤凰城台积电奠基仪式上发表讲话。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3665876",
     "datetime": "2026-11-30T22:51:02+00:00",
-    "views": "75",
+    "views": "84",
     "text": "澳大利亚绿党表示将支持与欧盟的自由贸易协定，为其在议会通过扫清障碍。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3665875",
     "datetime": "2026-11-30T22:50:02+00:00",
-    "views": "81",
+    "views": "89",
     "text": "金价强劲反弹，产业链公司多举措应对波动\n业内普遍认为，受抛售疲劳和积极的季节性因素提振，国际金价已从 15 个月低点强劲反弹，但现在断言市场触底为时尚早。尽管多家投行和市场分析师认为黄金已进入超卖区域，但这并不代表买入信号，且市场超卖时间可能比投资者预期的要长。记者采访了多家黄金行业上市公司。相关公司普遍称，价格变动会对公司利润有影响，但是公司也一直在多举措控制成本。对于首饰加工上市公司而言，金价波动对加工费基本没有影响。而对于黄金消费企业来说，金价巨震加剧了观望情绪，有的企业借机进行较大力度的促销，以此吸引客源。（中证报）",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3665874",
     "datetime": "2026-11-30T22:48:42+00:00",
-    "views": "83",
+    "views": "90",
     "text": "标普道琼斯指数：加密矿企将从应用软件板块调整至互联网服务与基础设施板块。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3665873",
     "datetime": "2026-11-30T22:48:02+00:00",
-    "views": "82",
+    "views": "89",
     "text": "密码学专家小组 CIRG 发布针对 Anthropic 基于格密码学研究成果的初步评估。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3665872",
     "datetime": "2026-11-30T22:45:02+00:00",
-    "views": "89",
+    "views": "97",
     "text": "美媒：FBI 推出新计划，旨在协助应对人工智能网络攻击\n金十数据 12 月 1 日讯，据 Axios 报道，美国联邦调查局（FBI）正在推出一项计划，旨在帮助企业、地方政府和公用事业机构抵御日益加剧的网络攻击。这项名为“Countershift”的行动自周一启动，将持续至明年 3 月 1 日。FBI 将协助相关机构识别并应对美国基础设施面临的六大安全漏洞。据悉，该计划将覆盖 FBI 全部 55 个外勤办公室，服务对象包括《财富》100 强企业、小型家庭企业、公用事业公司、金融机构、警察部门、县级政府系统以及银行等。除了加强网络防御能力，该行动还旨在加快相关机构在遭受网络攻击时与 FBI 网络安全团队取得联系的速度。据悉，“Countershift”将整合 FBI、美国网络安全和基础设施安全局（CISA）以及美国国家安全局（NSA）的专业力量。FBI 局长表示：“Countershift 是一项为期 90 天、由 FBI 主导的网络防御与韧性行动，旨在帮助各类机构了解不断变化的网络威胁环境，以及它们可以采取哪些具体措施做好准备。”",
     "media_only": false,
     "image_url": null,
