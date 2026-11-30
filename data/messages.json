@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3665770",
+    "datetime": "2026-11-30T20:52:02+00:00",
+    "views": "7",
+    "text": "Anthropic(ANT.O)尾盘快速拉升，涨幅扩大至 17.8%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665770"
+  },
+  {
+    "post": "Financial_Express/3665771",
+    "datetime": "2026-11-30T20:52:02+00:00",
+    "views": "7",
+    "text": "标普 500 指数涨 1.01%，现报 7371.480 点；道指涨 0.46%，现报 51007.719 点；纳指涨 1.79%，现报 24560.421 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665771"
+  },
+  {
+    "post": "Financial_Express/3665769",
+    "datetime": "2026-11-30T20:51:22+00:00",
+    "views": "11",
+    "text": "标普 500 指数期货涨 1.00%，现报 7381.500 点；道琼斯指数期货涨 0.41%，现报 51029.130 点；纳斯达克指数期货涨 1.72%，现报 27225.580 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665769"
+  },
+  {
+    "post": "Financial_Express/3665768",
+    "datetime": "2026-11-30T20:50:42+00:00",
+    "views": "13",
+    "text": "美银：2027 年油价将出现 10 至 20 美元的溢价\n美国银行认为，随着全球补充储备，2027 年油价将出现 10 至 20 美元的溢价。该行全球大宗商品和衍生品研究主管弗朗西斯科·布兰奇表示，2027 年各国将向储备中每日注入约 100 万桶原油，以补充因抵消美伊冲突造成的供应损失而消耗的库存，这一补库行为将占明年原油总需求预期 300 万桶反弹的三分之一。美国银行表示，假设美伊达成和平协议，使通过霍尔木兹海峡的原油运输恢复到战前水平，国际基准期货 2027 年均价预计为每桶 70 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665768"
+  },
+  {
     "post": "Financial_Express/3665767",
     "datetime": "2026-11-30T20:49:02+00:00",
-    "views": "13",
+    "views": "22",
     "text": "OpenAI：正在调查 ChatGPT 错误率上升的问题。",
     "media_only": false,
     "image_url": null,
@@ -11,8 +47,8 @@
   {
     "post": "Financial_Express/3665766",
     "datetime": "2026-11-30T20:48:42+00:00",
-    "views": "16",
-    "text": "美国银行预计，随着全球石油储备的补充，2027 年油价将上涨 10 至 20 美元。",
+    "views": "26",
+    "text": "美国银行预计，随着全球补充库存，2027 年油价将出现 10 至 20 美元的溢价。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665766"
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3665764",
     "datetime": "2026-11-30T20:48:23+00:00",
-    "views": "17",
+    "views": "27",
     "text": "美国财长贝森特：伊朗里亚尔跌至历史低点，这是一个“里程碑”。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3665765",
     "datetime": "2026-11-30T20:48:23+00:00",
-    "views": "17",
+    "views": "27",
     "text": "罗宾汉计划于明年 1 月推出股票和 ETF 周末交易\n罗宾汉计划于明年 1 月推出股票和 ETF 周末交易。该公司此举是交易所和券商竞相为交易者提供股票不间断交易渠道的最新动作。这家券商平台曾在 9 月为其重度用户的 Hood 峰会首次披露将于明年推出周末交易。罗宾汉于 2023 年推出股票和交易所交易基金的 24/5 交易，此后成交量已超过 3000 亿美元。罗宾汉正与其他券商和交易所展开竞争，为投资者提供持续交易美股的渠道。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3665763",
     "datetime": "2026-11-30T20:48:22+00:00",
-    "views": "17",
+    "views": "27",
     "text": "美国 9 月汽油需求同比下降 1.24%，或减少 11.2 万桶/日，至 890 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3665762",
     "datetime": "2026-11-30T20:46:43+00:00",
-    "views": "23",
+    "views": "29",
     "text": "美国 9 月汽油需求较去年下降 1.24%，即每日减少 11.2 万桶，至每日 890 万桶。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3665761",
     "datetime": "2026-11-30T20:46:42+00:00",
-    "views": "23",
+    "views": "30",
     "text": "沙特民防部门：尼格兰市和扎赫兰南部省发布早期预警，提醒民众注意危险。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3665760",
     "datetime": "2026-11-30T20:46:02+00:00",
-    "views": "26",
+    "views": "32",
     "text": "美国去年花费 2.35 亿美元，向能源部无需到岗的员工发工资\n美国联邦审计机构披露，作为特朗普政府精简政府人员举措的一部分，美国去年支出逾 2.35 亿美元，为能源部居家待岗员工发薪。该项目名为延期离职计划，共有 3000 多名能源部员工参与，该部总员工数为 15791 人。按计划，承诺在 2025 年 9 月 30 日前辞职或退休的员工，可以进入行政休假状态，休假期间照常领取薪资与福利。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3665759",
     "datetime": "2026-11-30T20:45:02+00:00",
-    "views": "28",
+    "views": "34",
     "text": "印度跨国制药公司 Dr. Reddy's：恢复司美格鲁肽的商业供应。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3665757",
     "datetime": "2026-11-30T20:41:23+00:00",
-    "views": "64",
+    "views": "66",
     "text": "Robinhood Markets 股价上涨，最新涨 1.2%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3665758",
     "datetime": "2026-11-30T20:41:23+00:00",
-    "views": "64",
+    "views": "67",
     "text": "智利将于周二与美国国土安全部签署一系列安全相关协议。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3665756",
     "datetime": "2026-11-30T20:41:22+00:00",
-    "views": "63",
+    "views": "65",
     "text": "美国商品期货交易委员会（CFTC）：截至 2026 年 11 月 24 日当周，基金经理增加标普 500 指数 CME 净多头头寸 16,658 份合约，至 908,206 份。股票基金投机者削减标普 500 指数 CME 净空头头寸 13,593 份合约，至 197,038 份。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3665755",
     "datetime": "2026-11-30T20:40:22+00:00",
-    "views": "64",
+    "views": "65",
     "text": "美国财政部发布美财长与英国财政大臣二人会谈简报\n美财长贝森特与英国财政大臣希利会晤，财政部发布会谈摘要。贝森特与希利探讨美国农户、劳动者相关机遇，双方商议推进共同经济优先事项。",
     "media_only": false,
     "image_url": null,
@@ -31489,14 +31525,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662249"
-  },
-  {
-    "post": "Financial_Express/3662248",
-    "datetime": "2026-11-28T20:52:22+00:00",
-    "views": "92",
-    "text": "美国陆军寻求将下属军事基地转型为 AI 数据中心选址\n金十数据 11 月 29 日讯，美国陆军部本月初宣布，正向公共机构、非营利组织及私营企业征集方案，邀请其在陆军所属土地上开发数据中心及发电设施。美国陆军方面表示，包括布拉格堡（Fort Bragg）、拉克尔堡（Fort Rucker）和蓝草陆军仓库（Blue Grass Army Depot）在内的多个军事设施，均可提供长期租赁协议。陆军指出，他们更倾向于“发电设施与商业数据中心一体化”的项目，但竞标方也可选择“仅提出发电设施建设方案”。陆军部明确表示：“仅包含数据中心的提案将不予考虑。”在此次征集方案之前，美国陆军曾于 3 月宣布，已与两家公司达成“有条件协议”，由其在美国军事设施内建设并运营超大规模数据中心。\n🖕2",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662248"
   }
 ]
