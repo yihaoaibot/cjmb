@@ -1,8 +1,71 @@
 [
   {
+    "post": "Financial_Express/3665246",
+    "datetime": "2026-11-30T14:07:23+00:00",
+    "views": "1",
+    "text": "比特币跌破 59000 美元，日内跌 1.69%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665246"
+  },
+  {
+    "post": "Financial_Express/3665245",
+    "datetime": "2026-11-30T14:07:22+00:00",
+    "views": "1",
+    "text": "阿根廷液化天然气项目计划于 2030 年实现首次天然气生产。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665245"
+  },
+  {
+    "post": "Financial_Express/3665243",
+    "datetime": "2026-11-30T14:07:03+00:00",
+    "views": "2",
+    "text": "苹果(AAPL.O)：Siri 人工智能功能将在 iOS 27.2、iPadOS 27.2、macOS 27.2、watchOS 27.2、visionOS 27.2 及更高版本中支持六种语言。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665243"
+  },
+  {
+    "post": "Financial_Express/3665244",
+    "datetime": "2026-11-30T14:07:03+00:00",
+    "views": "2",
+    "text": "纽约期银日内跌 1%，现报 43.26 美元/盎司。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665244"
+  },
+  {
+    "post": "Financial_Express/3665241",
+    "datetime": "2026-11-30T14:06:43+00:00",
+    "views": "4",
+    "text": "Anthropic 在美国 AWS GovCloud 推出 Mythos 5.2 和 Opus 5.5。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665241"
+  },
+  {
+    "post": "Financial_Express/3665242",
+    "datetime": "2026-11-30T14:06:43+00:00",
+    "views": "4",
+    "text": "埃尼、YPF、XRG 宣布阿根廷液化天然气项目最终投资决定。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665242"
+  },
+  {
+    "post": "Financial_Express/3665240",
+    "datetime": "2026-11-30T14:06:23+00:00",
+    "views": "5",
+    "text": "苹果公司：SIRI AI 在 iOS 27.2、iPadOS 27.2、macOS 27.2、watchOS 27.2、visionOS 27.2 或更高版本中支持六种语言。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3665240"
+  },
+  {
     "post": "Financial_Express/3665239",
     "datetime": "2026-11-30T14:05:42+00:00",
-    "views": "3",
+    "views": "36",
     "text": "苹果 Siri 的 AI 回复将包含来源出版商的链接。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +74,7 @@
   {
     "post": "Financial_Express/3665237",
     "datetime": "2026-11-30T14:05:23+00:00",
-    "views": "4",
+    "views": "37",
     "text": "我国科技期刊总量达 5337 种 英文期刊增速突出\n记者 11 月 30 日从中国科协获悉，由中国科协学会服务中心近期组织编写的《中国科技期刊发展蓝皮书（2026）》显示，我国科技期刊总量从 2016 年的 5020 种增加到 2025 年的 5337 种；英文期刊增速突出，从 2016 年的 302 种增加到 2025 年的 556 种，增长了 84.11%。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -20,7 +83,7 @@
   {
     "post": "Financial_Express/3665238",
     "datetime": "2026-11-30T14:05:23+00:00",
-    "views": "4",
+    "views": "37",
     "text": "巴罗达银行：工会发出 12 月 3 日罢工通知。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +92,7 @@
   {
     "post": "Financial_Express/3665236",
     "datetime": "2026-11-30T14:05:22+00:00",
-    "views": "4",
+    "views": "37",
     "text": "巴黎上诉法院判处法国前总统萨科齐五年监禁。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +101,7 @@
   {
     "post": "Financial_Express/3665235",
     "datetime": "2026-11-30T14:04:45+00:00",
-    "views": "5",
+    "views": "38",
     "text": "现货黄金日内跌 1%，现报 3617.20 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +110,7 @@
   {
     "post": "Financial_Express/3665234",
     "datetime": "2026-11-30T14:04:44+00:00",
-    "views": "5",
+    "views": "38",
     "text": "白银连续主力合约日内跌 2%，现报 10218.00 元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +119,7 @@
   {
     "post": "Financial_Express/3665233",
     "datetime": "2026-11-30T14:04:43+00:00",
-    "views": "4",
+    "views": "37",
     "text": "现货黄金失守 3620 美元/盎司，日内跌 0.94%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +128,7 @@
   {
     "post": "Financial_Express/3665232",
     "datetime": "2026-11-30T14:04:23+00:00",
-    "views": "34",
+    "views": "37",
     "text": "安闻科技 IPO 申请 12 月 7 日上会\n金十数据 11 月 30 日讯，深圳证券交易所上市审核委员会定于 2026 年 12 月 7 日召开 2026 年第 64 次上市审核委员会审议会议。审议安闻科技集团股份有限公司的首发事项。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +137,7 @@
   {
     "post": "Financial_Express/3665231",
     "datetime": "2026-11-30T14:04:03+00:00",
-    "views": "34",
+    "views": "37",
     "text": "苹果公司：SIRI AI 目前处于测试阶段，需要一台启用了苹果智能功能的设备，并设置为支持的语言。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +146,7 @@
   {
     "post": "Financial_Express/3665229",
     "datetime": "2026-11-30T14:03:43+00:00",
-    "views": "35",
+    "views": "38",
     "text": "思科与亚马逊云服务推出面向智能体时代的安全运营解决方案。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +155,7 @@
   {
     "post": "Financial_Express/3665230",
     "datetime": "2026-11-30T14:03:43+00:00",
-    "views": "35",
+    "views": "38",
     "text": "突尼斯预计今年橄榄油产量将下降 40%，至 30 万吨。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +164,7 @@
   {
     "post": "Financial_Express/3665228",
     "datetime": "2026-11-30T14:03:42+00:00",
-    "views": "35",
+    "views": "37",
     "text": "苹果(AAPL.O)：相关合作使 Siri 人工智能能够引用广泛的最新新闻来源。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +173,7 @@
   {
     "post": "Financial_Express/3665227",
     "datetime": "2026-11-30T14:03:24+00:00",
-    "views": "35",
+    "views": "37",
     "text": "苹果公司：合作伙伴关系使 Siri 人工智能能够引用广泛的最新新闻来源。",
     "media_only": false,
     "image_url": null,
@@ -28483,41 +28546,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662063"
-  },
-  {
-    "post": "Financial_Express/3662062",
-    "datetime": "2026-11-28T14:08:02+00:00",
-    "views": "143",
-    "text": "英力士汽车（INEOS Automotive）被踢出英军轻型机动车（LMV）采购项目招标。\n👍1",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662062"
-  },
-  {
-    "post": "Financial_Express/3662061",
-    "datetime": "2026-11-28T14:07:22+00:00",
-    "views": "142",
-    "text": "沙特民防部门解除吉赞市的危险警报。\n👍1",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662061"
-  },
-  {
-    "post": "Financial_Express/3662060",
-    "datetime": "2026-11-28T14:07:02+00:00",
-    "views": "137",
-    "text": "英国海事贸易组织：此前武装人员登上一艘也门附近的货船，目前已离开该船，船员安全。\n👍1",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662060"
-  },
-  {
-    "post": "Financial_Express/3662059",
-    "datetime": "2026-11-28T14:06:42+00:00",
-    "views": "133",
-    "text": "沙特民防部门称吉赞市的危险已经过去。\n👍1",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662059"
   }
 ]
