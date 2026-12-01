@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3668266",
+    "datetime": "2026-12-01T13:32:02+00:00",
+    "views": "3",
+    "text": "谷歌在搜索和发现功能中推出“收藏”特性。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668266"
+  },
+  {
+    "post": "Financial_Express/3668264",
+    "datetime": "2026-12-01T13:31:23+00:00",
+    "views": "7",
+    "text": "WTI 原油日内涨 3%，现报 84.89 美元/桶。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668264"
+  },
+  {
+    "post": "Financial_Express/3668265",
+    "datetime": "2026-12-01T13:31:23+00:00",
+    "views": "7",
+    "text": "甲醇连续主力合约日内涨 2%，现报 3354.00 元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668265"
+  },
+  {
+    "post": "Financial_Express/3668263",
+    "datetime": "2026-12-01T13:31:22+00:00",
+    "views": "7",
+    "text": "纽约联储接受 12 月 1 日提交的 340.09 亿美元常备回购操作申请，全额成交。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668263"
+  },
+  {
+    "post": "Financial_Express/3668262",
+    "datetime": "2026-12-01T13:31:03+00:00",
+    "views": "9",
+    "text": "布伦特原油日内涨 3%，现报 93.18 美元/桶。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668262"
+  },
+  {
+    "post": "Financial_Express/3668261",
+    "datetime": "2026-12-01T13:31:02+00:00",
+    "views": "9",
+    "text": "Anthropic：后量子密码标准存在理论漏洞，但暂无即时风险\nAnthropic 于周一表示，尚未对外发布的 Claude 版本帮助研究人员发现了后量子密码体系中的理论缺陷，但该研究结论不会对当下的计算机系统构成直接威胁。这家前沿 AI 实验室在社交平台 X 上发文称，在论文与证明材料公开、供外界核验之前，已经把研究成果同步给外部密码学家以及美国政府。Tenable 亚太及日本区域现场首席技术官本・穆迪表示，这套攻击方法的算力成本极高，在当前参数配置下，尚无法威胁两大后量子密码标准。后量子安全标准的设计初衷，就是抵御未来量子计算机发起的破解攻击。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668261"
+  },
+  {
     "post": "Financial_Express/3668259",
     "datetime": "2026-12-01T13:30:23+00:00",
-    "views": "1",
+    "views": "9",
     "text": "英国央行官员布里登：政策在商业领域的作用方式有所不同。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3668260",
     "datetime": "2026-12-01T13:30:23+00:00",
-    "views": "1",
+    "views": "9",
     "text": "消息人士称，毛里塔尼亚海岸一艘移民船沉没，造成 100 多人死亡。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3668258",
     "datetime": "2026-12-01T13:30:22+00:00",
-    "views": "1",
+    "views": "9",
     "text": "航行警告！渤海到黄海执行军事任务\n金十数据 12 月 1 日讯，据中国海事局网站消息，大连海事局发布航行警告，12 月 2 日至 3 日每天 0 时至 14 时 30 分，渤海到黄海部分海域执行军事任务，禁止驶入。​​​",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3668257",
     "datetime": "2026-12-01T13:30:03+00:00",
-    "views": "4",
+    "views": "41",
     "text": "雷军：新一代 SU7 选配率超高、备受喜爱的「靛石绿」，12 月正式上线小米 YU7。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3668256",
     "datetime": "2026-12-01T13:30:02+00:00",
-    "views": "4",
+    "views": "10",
     "text": "黄仁勋拒绝回答记者现场大声提出的问题。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3668255",
     "datetime": "2026-12-01T13:29:42+00:00",
-    "views": "6",
+    "views": "12",
     "text": "英国政府召见俄罗斯临时代办。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3668254",
     "datetime": "2026-12-01T13:28:42+00:00",
-    "views": "9",
+    "views": "44",
     "text": "英国央行布里登：12 月加息仍有可能，但并非板上钉钉\n金十数据 12 月 1 日讯，英国央行副行长莎拉·布里登周二表示，在英国央行 11 月三年来首次加息后，央行可能很快需要再次上调利率，但这一决定尚未确定。布里登表示：“目前，我没有看到证据表明我们的政策应对落后于形势。”她补充说：“不过，在 12 月会议前，我会密切关注相关证据。目前，进一步上调英国央行基准利率仍是一个可能的选项，但并非板上钉钉。”上个月，布里登作为 8 比 1 多数派的一员，支持将英国央行基准利率上调 25 个基点至 4%。她当时表示，能源价格维持高位的时间越长，进一步收紧货币政策的可能性就越大。她周二再次重申了这一观点。布里登发表上述言论后，英镑兑美元和欧元汇率均小幅走软。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3668252",
     "datetime": "2026-12-01T13:27:43+00:00",
-    "views": "12",
+    "views": "46",
     "text": "关志鸥会见中国南水北调集团董事长汪安南总经理李孝振\n12 月 1 日，湖北省委书记关志鸥在武汉会见中国南水北调集团有限公司党组书记、董事长汪安南，党组副书记、总经理李孝振。关志鸥代表省委、省政府对汪安南、李孝振一行表示欢迎。他说，南水北调工程事关战略全局、长远发展和人民福祉。作为南水北调中线工程核心水源区所在地，湖北正深入学习贯彻习近平总书记关于湖北工作的重要讲话和指示批示精神，聚焦丹江口库区高水平保护，持续深化流域综合治理，积极推进主体功能区制度创新先行先试，确保“一泓清水永续北上”。希望中国南水北调集团充分发挥央企优势，在丹江口水库水质保护、现代水网建设、生态产业发展等方面与湖北深化合作，共同扛牢中线工程水源区保护重大政治责任。我们将不断优化营商环境，为企业在鄂发展提供更优服务。（湖北发布）",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3668253",
     "datetime": "2026-12-01T13:27:43+00:00",
-    "views": "12",
+    "views": "45",
     "text": "英国央行官员布里登：房地产市场和住房市场明显受到冲击，货币政策正在对这一领域形成压制。",
     "media_only": false,
     "image_url": null,
@@ -83,8 +137,8 @@
   {
     "post": "Financial_Express/3668251",
     "datetime": "2026-12-01T13:27:42+00:00",
-    "views": "12",
-    "text": "英伟达 CEO 黄仁勋抵达美国国会山，准备接受问询。",
+    "views": "45",
+    "text": "黄仁勋抵达美国国会山\n金十数据 12 月 1 日讯，英伟达 CEO 黄仁勋抵达美国国会山，准备接受问询。此前美国众议院外交事务委员会主席马斯特表示，听证会预计将持续约 7 小时。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3668251"
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3668250",
     "datetime": "2026-12-01T13:27:03+00:00",
-    "views": "43",
+    "views": "44",
     "text": "美国众议员米克斯：希望黄仁勋向我们介绍美国商务部的行动。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3668248",
     "datetime": "2026-12-01T13:26:42+00:00",
-    "views": "46",
+    "views": "47",
     "text": "美国众议院外交事务委员会主席马斯特：听证会预计持续约 7 小时。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3668247",
     "datetime": "2026-12-01T13:26:03+00:00",
-    "views": "46",
+    "views": "47",
     "text": "美国天然气期货涨超 3.00%，现报 3.485 美元/百万英热。",
     "media_only": false,
     "image_url": null,
