@@ -1,8 +1,143 @@
 [
   {
+    "post": "Financial_Express/3667521",
+    "datetime": "2026-12-01T10:06:43+00:00",
+    "views": "2",
+    "text": "美股英伟达盘前涨超 3.09%，现报 157.26 美元，总市值为 3.79 万亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667521"
+  },
+  {
+    "post": "Financial_Express/3667522",
+    "datetime": "2026-12-01T10:06:43+00:00",
+    "views": "2",
+    "text": "Cerebras 与英伟达合作加速智能体推理。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667522"
+  },
+  {
+    "post": "Financial_Express/3667520",
+    "datetime": "2026-12-01T10:06:22+00:00",
+    "views": "5",
+    "text": "CrowdStrike 正在评估 NVIDIA Groq 3 LPX，用于 Falcon Guardian 中的 SafeMind 安全模型。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667520"
+  },
+  {
+    "post": "Financial_Express/3667519",
+    "datetime": "2026-12-01T10:06:03+00:00",
+    "views": "6",
+    "text": "萤石网络：阡陌青荷协议转让 5%股份过户完成，浙资运营持股 5%\n萤石网络公告，公司持股 5%以上股东杭州阡陌青荷股权投资合伙企业（有限合伙）此前披露拟以 27.04 元/股向浙江省国有资本运营有限公司协议转让公司 39375000 股股份，占公司股份总数的 5.00%，转让总价款为 10.65 亿元。本次协议转让已取得上海证券交易所合规性确认，并于 2026 年 12 月 1 日取得中国证券登记结算有限责任公司出具的《证券过户登记确认书》，过户日期为 2026 年 11 月 30 日，过户登记手续已办理完毕。转让完成后，阡陌青荷持股比例由 32.00%降至 27.00%，浙资运营持股 5.00%，本次转让不涉及公司控制权变更。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667519"
+  },
+  {
+    "post": "Financial_Express/3667518",
+    "datetime": "2026-12-01T10:06:02+00:00",
+    "views": "5",
+    "text": "天孚通信：截至 11 月 30 日已累计回购 102 万股 耗资 1.26 亿元\n天孚通信(300394.SZ)公告称，截至 2026 年 11 月 30 日，公司通过集中竞价方式累计回购股份 102 万股，占总股本的 0.0935%，成交总金额为 1.26 亿元。本次回购符合既定方案，回购股份将用于注销并减少注册资本。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667518"
+  },
+  {
+    "post": "Financial_Express/3667517",
+    "datetime": "2026-12-01T10:05:43+00:00",
+    "views": "8",
+    "text": "英伟达宣布新一代 Nemotron 4 开源 AI 模型系列，首款模型将于 2027 年初发布\n12 月 1 日，英伟达宣布推出面向企业级 AI 智能体的新一代 Nemotron 4 开源多模态模型系列，首款模型 Nemotron 4 Super 预计于 2027 年初发布，随后将推出 Ultra 和 Lightning 版本。该系列采用全新架构，能够在处理长时间、复杂任务时保持运行效率，并提高单块 GPU 可服务的用户数量。其中，Nemotron 4 Super 在编程、数学及多语言基准测试中的吞吐量最高可提升至 5 倍。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667517"
+  },
+  {
+    "post": "Financial_Express/3667516",
+    "datetime": "2026-12-01T10:05:42+00:00",
+    "views": "8",
+    "text": "新洁能：已累计回购 111.25 万股，支付 3999.5 万元\n新洁能公告，公司此前审议通过回购方案，回购资金总额不低于 3500 万元且不超过 4500 万元，回购价格不超过 50 元/股，用于员工持股计划或股权激励。2026 年 11 月，公司通过集中竞价交易方式回购股份 111.25 万股，占总股本 4.15 亿股的比例为 0.27%，成交最高价 37.8 元/股，最低价 32 元/股，支付资金总额 3999.5 万元。截至 2026 年 11 月 30 日，累计已回购 111.25 万股，占总股本比例 0.27%，累计支付 3999.5 万元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667516"
+  },
+  {
+    "post": "Financial_Express/3667514",
+    "datetime": "2026-12-01T10:05:23+00:00",
+    "views": "7",
+    "text": "Cerebras 与英伟达合作加速智能体干扰，盘前股价上涨 4.2%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667514"
+  },
+  {
+    "post": "Financial_Express/3667515",
+    "datetime": "2026-12-01T10:05:23+00:00",
+    "views": "7",
+    "text": "CrowdStrike 与 NVIDIA 为 Falcon Guardian 带来高性能 AI 推理。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667515"
+  },
+  {
+    "post": "Financial_Express/3667513",
+    "datetime": "2026-12-01T10:05:22+00:00",
+    "views": "7",
+    "text": "仁宝计划推出基于英伟达 Vera RTX PRO 服务器的新型企业系统。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667513"
+  },
+  {
+    "post": "Financial_Express/3667512",
+    "datetime": "2026-12-01T10:05:02+00:00",
+    "views": "7",
+    "text": "英伟达推出 Model Risk Bench 联合微软构建 AI 模型风险评估体系\n英伟达推出 Model Risk Bench 模型风险评估工具套件。该工具基于英伟达与微软共同开展的风险管理和评估工作，并结合行业生态伙伴的贡献，帮助开发者和企业评估 AI 模型风险及潜在缓解措施。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667512"
+  },
+  {
+    "post": "Financial_Express/3667511",
+    "datetime": "2026-12-01T10:04:44+00:00",
+    "views": "10",
+    "text": "中科蓝讯：累计回购公司股份 54.78 万股，支付 3043.46 万元\n中科蓝讯公告，公司于 2026 年 10 月 28 日审议通过回购方案，拟使用自有资金或自筹资金以集中竞价方式回购公司股份，回购金额不低于 5000 万元且不超过 1 亿元，回购价格不超过 124.89 元/股，回购股份用于员工持股计划或股权激励。截至 2026 年 11 月 30 日，公司累计回购公司股份 54.78 万股，占公司目前总股本比例为 0.31%，回购成交最高价 62.78 元/股，最低价 48.9 元/股，支付资金总额 3043.46 万元（不含交易佣金等费用）。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667511"
+  },
+  {
+    "post": "Financial_Express/3667509",
+    "datetime": "2026-12-01T10:04:43+00:00",
+    "views": "7",
+    "text": "英伟达：开发者可以根据自己工作流程中的示例对 NEMOTRON 3.5 决策模型进行后训练，使其适应自身需求。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667509"
+  },
+  {
+    "post": "Financial_Express/3667510",
+    "datetime": "2026-12-01T10:04:43+00:00",
+    "views": "7",
+    "text": "英伟达 GeoNeMo 助力开发者打造智能体，加快从地面到太空的地理空间情报处理\n英伟达 GeoNeMo 是一款全新开源工具包，帮助开发者构建地理空间基础模型与智能体，提升地面与在轨环境下的卫星数据分析速度。该工具包内置智能体能力组件与配套工具、cuGeo、cuRF 等面向地理空间与雷达处理的加速库，同时提供参考架构、模型微调工具，用于将基础模型适配到专业地理空间 AI 任务。越来越多航天企业、科研机构与初创公司正在基于英伟达技术搭建下一代在轨服务与遥感能力。Loft Orbital、Aethero 等厂商采用英伟达 Jetson 边缘平台承载太空计算业务，应用场景包含高光谱监测、图像解析、野火观测。英伟达同时和 Clay、Overture Maps Foundation、Taylor Geospatial 等非营利组织合作推进开源地理空间科学：训练对地观测开源模型、提供全球地图数据、加速测绘领域研究。英伟达初创孵化计划（NVIDIA Inception）成员企业，包括 Array Labs、Atomic Maps、FireScore.Ai、Globeholder AI、Legend AI、SAND、Wherobots，也在探索使用 GeoNeMo 开发地理空间智能体、对地观测以及位置服务应用。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667510"
+  },
+  {
+    "post": "Financial_Express/3667508",
+    "datetime": "2026-12-01T10:04:42+00:00",
+    "views": "7",
+    "text": "IBM：我们的目标是到 2029 年实现对大多数相关量子风险的抵御能力。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667508"
+  },
+  {
     "post": "Financial_Express/3667507",
     "datetime": "2026-12-01T10:04:22+00:00",
-    "views": "2",
+    "views": "7",
     "text": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +146,7 @@
   {
     "post": "Financial_Express/3667505",
     "datetime": "2026-12-01T10:04:03+00:00",
-    "views": "2",
+    "views": "7",
     "text": "美银全球研究将诺和诺德目标价从 350 丹麦克朗下调至 285 丹麦克朗。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +155,7 @@
   {
     "post": "Financial_Express/3667506",
     "datetime": "2026-12-01T10:04:03+00:00",
-    "views": "2",
+    "views": "7",
     "text": "芯朋微：累计回购公司股份 30.72 万股，支付 1468.51 万元\n芯朋微公告，公司于 2026 年 10 月 26 日审议通过回购方案，拟以不低于人民币 1500 万元、不超过人民币 3000 万元回购公司股份，回购价格不超过人民币 114.42 元/股，回购股份用于维护公司价值及股东权益。截至 2026 年 11 月 30 日，公司通过集中竞价交易方式累计回购公司股份 30.72 万股，占公司总股本的比例为 0.23%，回购成交最高价 50 元/股，最低价 44.76 元/股，支付资金总额 1468.51 万元（不含印花税、交易佣金等交易费用）。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +164,7 @@
   {
     "post": "Financial_Express/3667504",
     "datetime": "2026-12-01T10:04:02+00:00",
-    "views": "2",
+    "views": "6",
     "text": "美银全球研究将诺和诺德评级从中性下调至跑输大盘。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +173,7 @@
   {
     "post": "Financial_Express/3667503",
     "datetime": "2026-12-01T10:03:43+00:00",
-    "views": "4",
+    "views": "6",
     "text": "英伟达：公司及合作伙伴开设新工厂，支持超过 30 万个美国制造业岗位。",
     "media_only": false,
     "image_url": null,
