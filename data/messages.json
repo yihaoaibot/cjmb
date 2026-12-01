@@ -1,8 +1,107 @@
 [
   {
+    "post": "Financial_Express/3668057",
+    "datetime": "2026-12-01T12:27:02+00:00",
+    "views": "3",
+    "text": "商务部新闻发言人就美国发布中国商业风险提示答记者问\n金十数据 12 月 1 日讯，商务部新闻发言人表示，中方敦促美方停止出台对中国的单边限制措施，停止对中国的恶意抹黑，积极构建基于尊重、公平、对等的中美建设性战略稳定关系，为两国企业发展营造公平、稳定、可预期的发展环境。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668057"
+  },
+  {
+    "post": "Financial_Express/3668055",
+    "datetime": "2026-12-01T12:26:42+00:00",
+    "views": "6",
+    "text": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速\nDeepseek 正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668055"
+  },
+  {
+    "post": "Financial_Express/3668056",
+    "datetime": "2026-12-01T12:26:42+00:00",
+    "views": "6",
+    "text": "前程无忧《2026 企业 AI 应用概况调查》：近 95%企业已引入 AI，但深度应用不到三成\n12 月 1 日消息，前程无忧调研显示，中国企业 AI 普及率已达高位：尚未使用 AI 的企业仅占 5.13%，近 95%的企业已不同程度开启 AI 应用。但高普及率背后是显著的深度不均，绝大多数企业仍处于应用的“浅水区”。在应用阶段分布上，40.56%的企业停留在“少数员工自行尝试”，23.18%处于“部分部门常态化使用”。真正跨越组织壁垒、进入深度应用阶段的企业合计仅为 31.13%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668056"
+  },
+  {
+    "post": "Financial_Express/3668053",
+    "datetime": "2026-12-01T12:26:23+00:00",
+    "views": "13",
+    "text": "瑞银(UBS.N)CEO Ermotti：瑞士的提案并不相称，且具有针对性。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668053"
+  },
+  {
+    "post": "Financial_Express/3668054",
+    "datetime": "2026-12-01T12:26:23+00:00",
+    "views": "12",
+    "text": "埃尔莫蒂：瑞士的提案不相称且具有针对性。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668054"
+  },
+  {
+    "post": "Financial_Express/3668052",
+    "datetime": "2026-12-01T12:26:22+00:00",
+    "views": "13",
+    "text": "瑞银(UBS.N)CEO Ermotti：并不反对资本改革本身。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668052"
+  },
+  {
+    "post": "Financial_Express/3668051",
+    "datetime": "2026-12-01T12:26:02+00:00",
+    "views": "16",
+    "text": "美光在韩招聘 HBM 研发人员 挖角三星、SK 海力士\n美国存储芯片厂商美光科技已经开始在首尔招聘高带宽内存（HBM）方向核心研发人员。美光韩国子公司以往主要从事销售与客户支持，此次直接招聘设计、验证工程师，且人员向美国总部汇报，这一不同寻常的举措被视作直接瞄准三星电子与 SK 海力士。美光在首尔放出 3 个 HBM 关键岗位：HBM 首席设计架构师、HBM 信号与电源完整性（SIPI）高级工程师、静电放电（ESD）与闩锁资深工程师。其中 HBM 首席设计架构师，负责下一代 HBM 先进架构研究，以及 DRAM 核心数字、模拟电路设计。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668051"
+  },
+  {
+    "post": "Financial_Express/3668049",
+    "datetime": "2026-12-01T12:25:42+00:00",
+    "views": "19",
+    "text": "内塔尼亚胡办公室称有关报道为假新闻。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668049"
+  },
+  {
+    "post": "Financial_Express/3668050",
+    "datetime": "2026-12-01T12:25:42+00:00",
+    "views": "18",
+    "text": "埃尔莫蒂：本身不反对资本改革。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668050"
+  },
+  {
+    "post": "Financial_Express/3668047",
+    "datetime": "2026-12-01T12:25:23+00:00",
+    "views": "18",
+    "text": "瑞银(UBS.N)CEO Ermotti：未对任期设定任何时间表。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668047"
+  },
+  {
+    "post": "Financial_Express/3668048",
+    "datetime": "2026-12-01T12:25:23+00:00",
+    "views": "18",
+    "text": "印尼财政部：印尼通过伊斯兰债券拍卖筹集 10 万亿印尼盾。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668048"
+  },
+  {
     "post": "Financial_Express/3668046",
     "datetime": "2026-12-01T12:25:03+00:00",
-    "views": "2",
+    "views": "24",
     "text": "瑞银首席执行官埃尔莫蒂表示，不会对任期设定任何时间表。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +110,7 @@
   {
     "post": "Financial_Express/3668044",
     "datetime": "2026-12-01T12:24:43+00:00",
-    "views": "8",
+    "views": "26",
     "text": "瑞银(UBS.N)CEO Ermotti：将在需要的情况下继续担任 CEO。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +119,7 @@
   {
     "post": "Financial_Express/3668045",
     "datetime": "2026-12-01T12:24:43+00:00",
-    "views": "8",
+    "views": "27",
     "text": "瑞银首席执行官埃尔莫蒂表示，将根据需要继续担任首席执行官。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +128,7 @@
   {
     "post": "Financial_Express/3668043",
     "datetime": "2026-12-01T12:24:42+00:00",
-    "views": "8",
+    "views": "25",
     "text": "俄罗斯外交部：丹麦驻俄罗斯临时代办因俄罗斯驻哥本哈根武官被驱逐一事，被召见至俄罗斯外交部。作为反制措施，丹麦驻俄罗斯大使馆的武官必须在一周内离境。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +137,7 @@
   {
     "post": "Financial_Express/3668042",
     "datetime": "2026-12-01T12:24:22+00:00",
-    "views": "12",
+    "views": "28",
     "text": "全球基金在交易日前净买入价值 1015 亿卢比的印度股票。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +146,7 @@
   {
     "post": "Financial_Express/3668041",
     "datetime": "2026-12-01T12:24:03+00:00",
-    "views": "17",
+    "views": "33",
     "text": "报道称内塔尼亚胡在遭美国拒绝后放弃对伊朗的打击。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +155,7 @@
   {
     "post": "Financial_Express/3668040",
     "datetime": "2026-12-01T12:23:22+00:00",
-    "views": "23",
+    "views": "36",
     "text": "美股盘前要闻速递\n\n①三大股指期货齐涨，道指期货涨 0.12%，标普 500 指数期货涨 0.53%，纳指期货涨 0.90%。\n②德国 DAX 指数涨 0.73%，英国富时 100 指数涨 0.27%，法国 CAC40 指数涨 0.42%，欧洲斯托克 50 指数涨 0.54%。\n③WTI 原油涨 1.65%、报 83.76 美元/桶，布伦特原油涨 1.88%、报 92.14 美元/桶。\n④黄仁勋今日赴国会接受闭门问询，周四公开听证成关键。\n⑤美媒称 SpaceX 被踢出“金穹”天基拦截器项目。\n⑥卡塔尔外交部 12 月 1 日表示，卡方正努力推动美国与伊朗恢复谈判。\n⑦英伟达美股盘前涨超 4%，消息面上，英伟达发布多篇新闻稿和博客公布 AI 推理、开源模型、太空计算、机器人、能源、医疗、量子计算及美国本土制造等多个领域的合作新项目。宣布与 Cerebras 达成多年战略合作，联合 SpaceX 推出面向太空数据中心的 Vera Rubin NVL72 计算平台，宣布将于 2027 年发布 Nemotron 4 开源模型，与康宁、美光、台积电等多家合作伙伴在美国新建工厂。\n⑧Cerebras 美股盘前涨近 20%。消息面上，与英伟达达成多年战略合作，联合开发 AI 智能体推理系统。\n⑨SpaceX 盘前涨近 2%。消息面上，SpaceX 联合英伟达推出面向太空数据中心的 Vera Rubin NVL72 计算平台。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +164,7 @@
   {
     "post": "Financial_Express/3668039",
     "datetime": "2026-12-01T12:23:02+00:00",
-    "views": "26",
+    "views": "34",
     "text": "蔚来李斌：汽车行业将是 AI 最大的应用产业 蔚来 AI Native CBU 变革已显成效\n金十数据 12 月 1 日讯，12 月 1 日，蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，智能电动汽车是规模最大、价值最高的物理 AI 产品，汽车行业也将是 AI 最大的应用产业，目前蔚来这场 AI Native CBU 变革，已经落地研发、供应链、用户服务等场景并显现成效。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +173,7 @@
   {
     "post": "Financial_Express/3668038",
     "datetime": "2026-12-01T12:22:42+00:00",
-    "views": "28",
+    "views": "35",
     "text": "俄罗斯驱逐丹麦国防武官作为报复。",
     "media_only": false,
     "image_url": null,
