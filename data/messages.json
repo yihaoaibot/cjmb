@@ -1,8 +1,98 @@
 [
   {
+    "post": "Financial_Express/3667507",
+    "datetime": "2026-12-01T10:04:22+00:00",
+    "views": "2",
+    "text": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667507"
+  },
+  {
+    "post": "Financial_Express/3667505",
+    "datetime": "2026-12-01T10:04:03+00:00",
+    "views": "2",
+    "text": "美银全球研究将诺和诺德目标价从 350 丹麦克朗下调至 285 丹麦克朗。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667505"
+  },
+  {
+    "post": "Financial_Express/3667506",
+    "datetime": "2026-12-01T10:04:03+00:00",
+    "views": "2",
+    "text": "芯朋微：累计回购公司股份 30.72 万股，支付 1468.51 万元\n芯朋微公告，公司于 2026 年 10 月 26 日审议通过回购方案，拟以不低于人民币 1500 万元、不超过人民币 3000 万元回购公司股份，回购价格不超过人民币 114.42 元/股，回购股份用于维护公司价值及股东权益。截至 2026 年 11 月 30 日，公司通过集中竞价交易方式累计回购公司股份 30.72 万股，占公司总股本的比例为 0.23%，回购成交最高价 50 元/股，最低价 44.76 元/股，支付资金总额 1468.51 万元（不含印花税、交易佣金等交易费用）。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667506"
+  },
+  {
+    "post": "Financial_Express/3667504",
+    "datetime": "2026-12-01T10:04:02+00:00",
+    "views": "2",
+    "text": "美银全球研究将诺和诺德评级从中性下调至跑输大盘。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667504"
+  },
+  {
+    "post": "Financial_Express/3667503",
+    "datetime": "2026-12-01T10:03:43+00:00",
+    "views": "4",
+    "text": "英伟达：公司及合作伙伴开设新工厂，支持超过 30 万个美国制造业岗位。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667503"
+  },
+  {
+    "post": "Financial_Express/3667502",
+    "datetime": "2026-12-01T10:03:42+00:00",
+    "views": "4",
+    "text": "英伟达：解决方案将于今年在 Cerebras Cloud 中提供；客户数据中心部署正在进行中。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667502"
+  },
+  {
+    "post": "Financial_Express/3667500",
+    "datetime": "2026-12-01T10:03:22+00:00",
+    "views": "5",
+    "text": "英伟达：初始部署将英伟达 GB300 NVL72 与由英伟达 DYNAMO 协调的 CEREBRAS CS-3 系统配对。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667500"
+  },
+  {
+    "post": "Financial_Express/3667501",
+    "datetime": "2026-12-01T10:03:22+00:00",
+    "views": "5",
+    "text": "英伟达： 初始部署将英伟达 GB300 NVL72 与由英伟达 DYNAMO 协调的 CEREBRAS CS-3 系统配对。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667501"
+  },
+  {
+    "post": "Financial_Express/3667499",
+    "datetime": "2026-12-01T10:03:03+00:00",
+    "views": "9",
+    "text": "英伟达： Nemotron 3.5 决策模型计划于 12 月中旬发布。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667499"
+  },
+  {
+    "post": "Financial_Express/3667498",
+    "datetime": "2026-12-01T10:03:02+00:00",
+    "views": "9",
+    "text": "英伟达： CODONFM 5B 现已推出。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667498"
+  },
+  {
     "post": "Financial_Express/3667496",
     "datetime": "2026-12-01T10:02:43+00:00",
-    "views": "4",
+    "views": "9",
     "text": "英伟达公司：同时更新开放模型和工具，以用于特定行业用例。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +101,7 @@
   {
     "post": "Financial_Express/3667497",
     "datetime": "2026-12-01T10:02:43+00:00",
-    "views": "4",
+    "views": "9",
     "text": "英伟达： KYBER GALAXY SYSTEMS 将与低地球轨道上 100% 太阳能供电的 SpaceX 卫星集成。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +110,7 @@
   {
     "post": "Financial_Express/3667495",
     "datetime": "2026-12-01T10:02:42+00:00",
-    "views": "4",
+    "views": "9",
     "text": "英伟达：与 SpaceX 合作，将 Vera Rubin 加速计算系统送入轨道。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +119,7 @@
   {
     "post": "Financial_Express/3667494",
     "datetime": "2026-12-01T10:02:22+00:00",
-    "views": "5",
+    "views": "9",
     "text": "英伟达：英伟达 NEMOTRON™ 4 SUPER 将率先在全新 NEMOTRON 4 开源模型家族中亮相，预计于 2027 年初发布。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +128,7 @@
   {
     "post": "Financial_Express/3667493",
     "datetime": "2026-12-01T10:02:03+00:00",
-    "views": "6",
+    "views": "10",
     "text": "英伟达盘前拉升，现涨 2%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +137,7 @@
   {
     "post": "Financial_Express/3667492",
     "datetime": "2026-12-01T10:02:02+00:00",
-    "views": "6",
+    "views": "10",
     "text": "英伟达： 康宁将在美国新建三家工厂，创造超过 3000 个就业岗位。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +146,7 @@
   {
     "post": "Financial_Express/3667491",
     "datetime": "2026-12-01T10:01:43+00:00",
-    "views": "6",
+    "views": "40",
     "text": "英伟达：台积电将在美国创造 6000 个就业岗位；安靠将在亚利桑那州 CAMAMKORPUS 雇用 3500 人。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +155,7 @@
   {
     "post": "Financial_Express/3667490",
     "datetime": "2026-12-01T10:01:42+00:00",
-    "views": "6",
+    "views": "9",
     "text": "英伟达：德州仪器投资 600 亿美元建设美国芯片工厂，支持 6 万个就业岗位。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +164,7 @@
   {
     "post": "Financial_Express/3667489",
     "datetime": "2026-12-01T10:01:23+00:00",
-    "views": "6",
+    "views": "9",
     "text": "报道：特朗普认真考虑美国政府入股英伟达，但尚未与公司展开讨论这一设想\n12 月 1 日，多名白宫高级官员及顾问透露，特朗普在持续支持黄仁勋重返英伟达的同时，已提出由美国政府收购英伟达部分股权的设想。尽管特朗普经常考虑如何让美国纳税人从寻求政府支持的私营企业中获得投资回报，但上述官员强调，特朗普此次有关入股英伟达的表态是认真的。不过，特朗普尚未与英伟达方面讨论这一设想。与此同时，白宫正密切关注黄仁勋本周出席国会听证会的情况。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +173,7 @@
   {
     "post": "Financial_Express/3667488",
     "datetime": "2026-12-01T10:01:22+00:00",
-    "views": "6",
+    "views": "8",
     "text": "英伟达：合作伙伴计划在美国投资高达 5000 亿美元建设计算基础设施。",
     "media_only": false,
     "image_url": null,
@@ -43936,23 +44026,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662587"
-  },
-  {
-    "post": "Financial_Express/3662586",
-    "datetime": "2026-11-29T10:04:42+00:00",
-    "views": "95",
-    "text": "埃森科特与内塔尼亚胡的会晤已结束。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662586"
-  },
-  {
-    "post": "Financial_Express/3662585",
-    "datetime": "2026-11-29T10:04:02+00:00",
-    "views": "96",
-    "text": "代表称，欧佩克+将在 2027 年初维持原油产量配额不变\n据两名要求匿名的代表透露，欧佩克+（OPEC+）已达成原则性协议，将在第一季度维持原油产量配额不变。沙特阿拉伯及其合作伙伴定于周日晚些时候通过一系列线上会议批准该计划。受伊朗战争持续带来的干扰影响，原油市场的前景依然不明朗。与此同时，石油输出国组织及其合作伙伴正在敲定一项备受争议的外部评估，以核实各成员国在技术上的最大产油量。冻结配额的决定表明，尽管近期波斯湾出口国的石油流量已成功恢复至战前水平，但美伊冲突仍在持续制约着这些国家的出口。由于该联盟的大多数成员国目前都在满负荷生产，这项协议不太可能对实际供应产生太大影响。与此同时，各方对一项为期一年的外部产能评估结果存在分歧，伊拉克拒绝了该评估为其设定的产量上限。此前，正是对欧佩克+产量上限的不满，促使阿联酋在今年早些时候退出了该联盟。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662585"
   }
 ]
