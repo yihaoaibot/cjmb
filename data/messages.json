@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3668082",
+    "datetime": "2026-12-01T12:34:43+00:00",
+    "views": "1",
+    "text": "优邦科技：披露 IPO 相关股份锁定等投资者保护承诺\n优邦科技公告称，公司拟首次公开发行股票并在创业板上市，披露多项与投资者保护相关的承诺。控股股东、实控人、董监高及相关股东作出股份流通限制和自愿锁定承诺：控股股东等主体首发前股份锁定期为 36 个月，部分董监高股东锁定期为 12 个月；锁定期满后减持价格不低于发行价，上市后 6 个月内股价连续 20 个交易日或期末收盘价低于发行价的，锁定期自动延长 6 个月；上市后三年净利润较上市前一年下滑超 50%的，对应延长锁定期。同时还披露业绩下滑延长锁定期、持股减持意向、稳定股价预案等 8 类承诺，违规减持所得归公司所有。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668082"
+  },
+  {
+    "post": "Financial_Express/3668081",
+    "datetime": "2026-12-01T12:34:42+00:00",
+    "views": "1",
+    "text": "优邦科技：多方出具 IPO 相关承诺函\n优邦科技公告称，公司拟首次公开发行股票并在深圳证券交易所创业板上市，公司控股股东、实控人郑建中、实控人一致行动人、持股 5%以上股东、董事及高级管理人员等多方分别出具规范和减少关联交易的承诺函，承诺将遵守关联交易相关规定，避免和减少关联交易，不可避免的关联交易将遵循公允原则，违反承诺致公司损失的将承担赔偿责任，违规收益归公司所有。此外，控股股东、实控人还出具避免资金占用承诺函，公司及相关方出具未履行承诺时的约束措施承诺函。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668081"
+  },
+  {
+    "post": "Financial_Express/3668080",
+    "datetime": "2026-12-01T12:33:22+00:00",
+    "views": "4",
+    "text": "埃森科特与团结党达成联合组阁协议 以组建新一届以色列政府\n金十数据 12 月 1 日讯，据埃森科特领导的以色列正直党表示，埃森科特已与由前总理纳夫塔利·贝内特和亚伊尔·拉皮德领导的中右翼政党“团结党”达成联合执政协议，旨在组建新一届以色列政府。至此，埃森科特已与包括团结党在内的三个政党达成联合组阁协议，但仍未获得议会多数席位。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668080"
+  },
+  {
     "post": "Financial_Express/3668079",
     "datetime": "2026-12-01T12:33:02+00:00",
-    "views": "1",
+    "views": "4",
     "text": "美国 10 年期国债收益率回升至 5%以上，日内上涨 7.5 个基点。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3668078",
     "datetime": "2026-12-01T12:32:42+00:00",
-    "views": "3",
+    "views": "5",
     "text": "纽约期金日内涨 1%，现报 3702.70 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3668076",
     "datetime": "2026-12-01T12:32:23+00:00",
-    "views": "6",
+    "views": "8",
     "text": "纽约期金突破 3700 美元/盎司，日内涨 0.93%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3668077",
     "datetime": "2026-12-01T12:32:23+00:00",
-    "views": "5",
+    "views": "7",
     "text": "现货黄金突破 3670 美元/盎司，日内涨 1.28%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3668075",
     "datetime": "2026-12-01T12:31:43+00:00",
-    "views": "12",
+    "views": "14",
     "text": "据俄罗斯媒体 12 月 1 日报道，俄外交部表示，丹麦驻俄罗斯大使馆武官须在一周内离开俄领土。（新华国际）",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3668074",
     "datetime": "2026-12-01T12:31:42+00:00",
-    "views": "12",
+    "views": "14",
     "text": "Adobe Analytics：美国消费者“网络星期一”在线总支出中，电子产品、服装和家具占比超过一半。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3668073",
     "datetime": "2026-12-01T12:31:02+00:00",
-    "views": "18",
+    "views": "20",
     "text": "DeepSeek 开源生产级升腾推理代码：国产算力换挡提速\n金十数据 12 月 1 日讯，DeepSeek 正式开源 DeepInfer 在华为升腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。基于本次已完成的优化，DeepInfer 在华为升腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1Flash 的大规模用户流量。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3668072",
     "datetime": "2026-12-01T12:30:43+00:00",
-    "views": "24",
+    "views": "25",
     "text": "强生公司：ICOTYDE（ICOTROKINRA）研究在首次克罗恩病数据读出中达到主要终点，约 70%的",
     "media_only": false,
     "image_url": null,
@@ -48517,14 +48544,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662656"
-  },
-  {
-    "post": "Financial_Express/3662655",
-    "datetime": "2026-11-29T12:34:23+00:00",
-    "views": "177",
-    "text": "猎奇智能：披露创业板 IPO 网上摇号中签结果\n猎奇智能公告称，公司首次公开发行 1375.00 万股 A 股并在创业板上市的申请已获深交所上市委审议通过及中国证监会同意注册。本次网上发行中签摇号仪式已在公证监督下完成，中签号码共 9625 个，每个中签号码可认购 500 股公司股票。网上中签投资者需于 2026 年 11 月 30 日（T+2 日）确保资金账户有足额新股认购资金，不足部分视为放弃认购，放弃认购股份由保荐人（主承销商）国泰海通包销。\n👍1",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662655"
   }
 ]
