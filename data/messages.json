@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3666512",
+    "datetime": "2026-12-01T05:18:22+00:00",
+    "views": "2",
+    "text": "星展银行将印度 2027 财年经济增长预期从 7.3%上调至 7.7%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3666512"
+  },
+  {
+    "post": "Financial_Express/3666511",
+    "datetime": "2026-12-01T05:16:42+00:00",
+    "views": "7",
+    "text": "据英国金融时报，私募股权集团 Cinven 在 22 亿美元债务交易中试图将律师事务所吉布森·邓恩列入黑名单。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3666511"
+  },
+  {
     "post": "Financial_Express/3666510",
     "datetime": "2026-12-01T05:16:22+00:00",
-    "views": "3",
+    "views": "39",
     "text": "英伟达在以色列扩建 AI 基础设施\n当地时间 11 月 30 日，美国芯片制造商英伟达宣布，联合多家合作伙伴在以色列扩建人工智能基础设施，计划到 2030 年在新建 AI 工厂内部署超 20 万颗 GPU。 根据计划，四家合作方——Crusoe（美国）、Highrise AI（加拿大）、Nebius（荷兰）和 SDS AI（以色列）——将采购英伟达芯片及配套网络设备、软件，分阶段落地以色列算力集群。其中，SDS AI 计划在 2027 年内累计部署 30240 颗英伟达 Rubin GPU，并在 2029 年前将 GPU 总量扩展至 10 万颗。(央视财经)",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3666508",
     "datetime": "2026-12-01T05:14:43+00:00",
-    "views": "9",
+    "views": "44",
     "text": "A 股白酒板块午后震荡反弹，皇台酒业封板涨停，古井贡酒、贵州茅台、金种子酒、今世缘、舍得酒业跟涨。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3666509",
     "datetime": "2026-12-01T05:14:43+00:00",
-    "views": "9",
+    "views": "44",
     "text": "澳大利亚 S&P/ASX 200 指数收盘上涨 0.8%，至 8998.20 点。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3666507",
     "datetime": "2026-12-01T05:14:02+00:00",
-    "views": "11",
+    "views": "46",
     "text": "A 股煤炭开采加工板块午后再度拉升，安泰集团触及涨停，郑州煤电、晋控煤业、陕西煤业、中煤能源跟涨。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3666505",
     "datetime": "2026-12-01T05:13:22+00:00",
-    "views": "13",
+    "views": "47",
     "text": "印尼统计局：预计 2026 年稻米产量为 3304 万吨，此前预估为 3311 万吨。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3666506",
     "datetime": "2026-12-01T05:13:22+00:00",
-    "views": "12",
+    "views": "47",
     "text": "A 股科创 50 指数午后跌超 4%，创业板指跌近 3%，北证 50 指数跌 3.6%，深证成指跌 1.6%，上证指数跌 0.8%，影视院线、文化传媒、短剧游戏等板块跌幅居前。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3666504",
     "datetime": "2026-12-01T05:12:02+00:00",
-    "views": "46",
+    "views": "50",
     "text": "白酒板块短线拉升，皇台酒业涨停\n白酒板块短线拉升，皇台酒业涨停，金徽酒、酒鬼酒、舍得酒业、金种子酒、山西汾酒等纷纷走高。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3666503",
     "datetime": "2026-12-01T05:11:42+00:00",
-    "views": "46",
+    "views": "80",
     "text": "科创 50 日内跌幅达 4.05%，成分股中，盛美上海跌 9.36%，华海清科跌 7.95%，寒武纪跌 7.60%，生益电子跌 6.64%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3666502",
     "datetime": "2026-12-01T05:11:02+00:00",
-    "views": "81",
+    "views": "84",
     "text": "OpenAI 的 200 亿美元融资遇阻，上市计划推迟至明年上半年\n金十数据 12 月 1 日讯，据英国金融时报报道吗，尽管 OpenAI 已调低目标估值和拟募资金额，这轮 200 亿美元的融资仍难以完成。这家 ChatGPT 开发商 9 月原计划以至少 1.4 万亿美元的估值融资 300 亿美元，但由于投资者需求不旺，被迫调低目标。目前，OpenAI 仍寻求以 1.25 万亿美元的估值融资最多 200 亿美元，但已延长投资者参与本轮融资的期限。竞争对手 Anthropic 上月完成史上规模最大的 IPO，募资逾 1,000 亿美元，这无疑让 OpenAI 的融资困境更令人忧虑。OpenAI 于 6 月提交上市申请，原预计今年挂牌，但已将上市计划推迟至明年上半年。据推测，OpenAI 最不愿看到的是，自己成为 Uber 身后的 Lyft，或可口可乐身后的百事可乐。不过，现在就认定 OpenAI 已错过成为行业领头羊的时机，还为时过早。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3666501",
     "datetime": "2026-12-01T05:09:42+00:00",
-    "views": "51",
+    "views": "84",
     "text": "青山控股据悉计划出售所持印尼 WEDA BAY 铝冶炼项目股权。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3666500",
     "datetime": "2026-12-01T05:09:02+00:00",
-    "views": "54",
+    "views": "85",
     "text": "OpenAI 投资者愈发质疑其估值及现金需求 难以完成其 200 亿美元融资轮\n据英国《金融时报》报道，由于投资者对人工智能巨头的巨额估值与现金消耗速度疑虑加剧，OpenAI 的资本计划正面临严峻考验。OpenAI 已将原定于今年底进行的首次公开募股（IPO）推迟至 2027 年上半年。OpenAI 此前已将本轮融资目标从 300 亿美元下调至 200 亿美元；目前公司仍在努力凑齐这 200 亿美元，并不得不延长了投资者的参与期限。同时，知情人士透露，除非市场对 AI 的投资情绪迅速好转，否则 OpenAI 明年上市时可能被迫接受低于目前 1.25 万亿美元目标的估值。随着算力与基础设施开支激增，OpenAI 目前每月现金消耗高达数十亿美元，内部预计到 2030 年累计负自由现金流恐达近 2,800 亿美元。为缓解资金压力，公司正同步探索私募新渠道及债务市场；但因尚未获得主要评级机构的信用评级，预计未来的发债融资成本将相当高昂。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3666498",
     "datetime": "2026-12-01T05:05:22+00:00",
-    "views": "59",
+    "views": "89",
     "text": "影视院线板块重挫\n影视院线板块重挫，文投控股跌超 6%，百纳千成、慈文传媒、金逸影视、华智数媒等跟跌。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3666494",
     "datetime": "2026-12-01T05:02:02+00:00",
-    "views": "87",
+    "views": "88",
     "text": "据英国《金融时报》：OpenAI 投资者对其估值和现金需求的疑虑日益加深，OpenAI 难以完成 200 亿美元融资轮。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3666493",
     "datetime": "2026-12-01T05:01:42+00:00",
-    "views": "88",
+    "views": "89",
     "text": "日本 11 月国内汽车销量（不含微型车）同比下降 2.6%。",
     "media_only": false,
     "image_url": null,
