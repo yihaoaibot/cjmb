@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3668983",
+    "datetime": "2026-12-01T19:14:22+00:00",
+    "views": "1",
+    "text": "谷歌推出 CellGemma，这是一款用于预测细胞反应的开放模型。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668983"
+  },
+  {
+    "post": "Financial_Express/3668982",
+    "datetime": "2026-12-01T19:13:22+00:00",
+    "views": "5",
+    "text": "OpenAI：已修复 Chat 和 Dots 相关问题。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668982"
+  },
+  {
+    "post": "Financial_Express/3668981",
+    "datetime": "2026-12-01T19:12:42+00:00",
+    "views": "5",
+    "text": "黎巴嫩军方发表声明称，一名士兵在贝鲁特抗议活动中被车辆撞击后身亡。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668981"
+  },
+  {
     "post": "Financial_Express/3668980",
     "datetime": "2026-12-01T19:12:22+00:00",
-    "views": "1",
+    "views": "5",
     "text": "美国众议院投票推进能源基础设施许可法案。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3668979",
     "datetime": "2026-12-01T19:12:02+00:00",
-    "views": "1",
+    "views": "5",
     "text": "OpenAI：已部署修复程序，解决 Chat 和 Dots 的问题。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3668978",
     "datetime": "2026-12-01T19:10:22+00:00",
-    "views": "1",
+    "views": "35",
     "text": "伊朗国防部长：若敌方低估伊朗防御能力将为此付出代价\n金十数据 12 月 2 日讯，伊朗国防部长阿赫拉基在视察一家国防工业生产中心时，检查了不同代际导弹系统、生产进度、战略储备及项目进展。他表示，衡量伊朗防御能力的标准是战场实际情况和持续生产能力，而非敌方的舆论宣传。如果敌方低估了伊朗的防御能力，这一错误判断将由战场现实来纠正，而非通过口头解释。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3668977",
     "datetime": "2026-12-01T19:06:02+00:00",
-    "views": "69",
+    "views": "73",
     "text": "在岸人民币兑美元（CNY）北京时间 03:00 收报 6.6632 元，较周一夜盘收盘跌 104 点。成交量 372.04 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3668976",
     "datetime": "2026-12-01T19:05:42+00:00",
-    "views": "41",
+    "views": "75",
     "text": "亚马逊将部署速度更快的 AI 芯片 与 Cerebras 展开竞争\n亚马逊正在部署一款旨在加快答案生成速度的新版人工智能(AI)芯片，深化在支撑 AI 运行的硬件领域的布局。亚马逊云科技(AWS)周二表示，正推出一套芯片组合，将其专为训练和运行 AI 模型而设计的 Trainium3 半导体与一款专门用于快速生成回答的新芯片搭配使用。这一被称为解码(decode)的过程依赖充足的片上内存。这套名为 Trainium3SR 的新芯片组合在运行亚马逊的一款模型时，生成词元的速度达到传统芯片配置的五倍。这款新硬件使亚马逊与新兴 AI 芯片专业厂商 Cerebras Systems Inc.的竞争进一步加剧。Cerebras 生产一种被广泛使用的解码芯片。今年早些时候，Cerebras 宣布与亚马逊达成合作，在 AWS 数据中心将其芯片与 Trainium 硬件搭配使用。亚马逊表示，Cerebras 仍是其重要合作伙伴。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3668975",
     "datetime": "2026-12-01T19:05:02+00:00",
-    "views": "44",
+    "views": "77",
     "text": "纳斯达克 100 指数涨幅扩大至 1.5%，刷新日高。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3668973",
     "datetime": "2026-12-01T19:04:22+00:00",
-    "views": "49",
+    "views": "51",
     "text": "10 月巴西石油产量达到 449 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3668974",
     "datetime": "2026-12-01T19:04:22+00:00",
-    "views": "49",
+    "views": "51",
     "text": "10 月巴西石油产量环比下降 4.7%，终结连续多月创纪录势头。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3668972",
     "datetime": "2026-12-01T19:04:02+00:00",
-    "views": "52",
+    "views": "53",
     "text": "10 月巴西石油产量环比下降 4.7%，终结了此前连续创月度新高的纪录。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3668971",
     "datetime": "2026-12-01T19:01:02+00:00",
-    "views": "67",
+    "views": "68",
     "text": "恒指期货夜盘收跌 0.62%，报 22679 点，低水 122 点。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3668970",
     "datetime": "2026-12-01T19:00:22+00:00",
-    "views": "69",
+    "views": "70",
     "text": "恒指期货夜盘收跌 0.65%，报 22672.68 点，低水 128.21 点。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3668969",
     "datetime": "2026-12-01T18:54:42+00:00",
-    "views": "76",
+    "views": "77",
     "text": "古特雷斯称不会留任联合国秘书长\n当地时间 12 月 1 日，联合国秘书长古特雷斯接受采访时表示，如果安理会未能在年底前选出下任联合国秘书长，他也不会留任。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3668968",
     "datetime": "2026-12-01T18:54:22+00:00",
-    "views": "74",
+    "views": "75",
     "text": "美国国务卿鲁比奥：任何国家若发现其领空受到威胁，都有权击落这些物体。",
     "media_only": false,
     "image_url": null,
@@ -55114,14 +55141,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3662815"
-  },
-  {
-    "post": "Financial_Express/3662814",
-    "datetime": "2026-11-29T19:14:03+00:00",
-    "views": "80",
-    "text": "沙特领导的联军：我们已针对“胡塞武装”企图袭击平民及民用目标的行径，采取了军事回应。我们摧毁了 19 个用于协助发射弹道导弹和无人机的目标。我们摧毁了 5 个与“胡塞武装”在拉斯伊萨港（Ras Issa）的关键资产及作战能力相关的目标。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3662814"
   }
 ]
