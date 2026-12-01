@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3668963",
+    "datetime": "2026-12-01T18:50:02+00:00",
+    "views": "1",
+    "text": "俄罗斯克里姆林宫发言人佩斯科夫：俄方已等待一段时间与欧洲代表对话，以了解其在乌克兰问题上的立场；俄方目前仍未能完全理解欧方的态度。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668963"
+  },
+  {
+    "post": "Financial_Express/3668962",
+    "datetime": "2026-12-01T18:49:43+00:00",
+    "views": "2",
+    "text": "美国国务卿鲁比奥就英伟达首席执行官黄仁勋相关言论表示，英伟达已明确表态，将全力配合任何关于是否存在芯片转移行为的调查。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668962"
+  },
+  {
+    "post": "Financial_Express/3668961",
+    "datetime": "2026-12-01T18:49:42+00:00",
+    "views": "2",
+    "text": "美国国务卿鲁比奥：（关于黄仁勋）英伟达(NVDA.O)明确表示，将全面配合任何有关芯片的调查。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668961"
+  },
+  {
     "post": "Financial_Express/3668960",
     "datetime": "2026-12-01T18:48:42+00:00",
-    "views": "1",
+    "views": "3",
     "text": "消息人士称，巴西和加拿大将寻求在南方共同市场贸易集团框架之外达成双边贸易协定。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3668959",
     "datetime": "2026-12-01T18:47:02+00:00",
-    "views": "1",
+    "views": "3",
     "text": "消息人士称，巴西和加拿大将在南方共同市场贸易集团之外寻求达成双边贸易协议。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3668958",
     "datetime": "2026-12-01T18:46:22+00:00",
-    "views": "3",
+    "views": "4",
     "text": "OpenAI 预计 2026 年现金消耗 450 亿美元\nOpenAI 在 2026 年下半年支出大幅加速，预计今年现金消耗将达到 450 亿美元，明年还将再消耗 400 亿美元。OpenAI 预计明年营收将从今年的水平增长至约 1050 亿美元，实现三倍增长。截至第三季度末，OpenAI 资产负债表上的现金储备超过 1000 亿美元。OpenAI 正投入资金用于高成本的硬件项目，包括开发其定制芯片 Jalapeno 以及一款正在研发中的消费级产品。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3668957",
     "datetime": "2026-12-01T18:45:03+00:00",
-    "views": "3",
+    "views": "34",
     "text": "美国副总统万斯：在美国，没有任何机器人会剥夺你自由发言的权利。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3668956",
     "datetime": "2026-12-01T18:45:02+00:00",
-    "views": "3",
+    "views": "34",
     "text": "报道：OpenAI 今年现金消耗预计高达 450 亿美元 较此前预测增加 80%\n金十数据 12 月 2 日讯，据 The Information 援引知情人士透露，OpenAI 今年现金消耗预计将达到 450 亿美元，远高于年初预计的 250 亿美元，2027 年还将消耗约 400 亿美元。公司支出在下半年大幅加速，第三季度计入股权薪酬后的亏损达到 135 亿美元。巨额现金消耗主要来自算力采购、基础设施建设及硬件研发。尽管 OpenAI 预计今年营收将达到 350 亿美元，2027 年进一步增至 1050 亿美元，但持续扩大的资金消耗正增加其融资压力，也可能影响其按当前 1.25 万亿美元估值上市的计划。知情人士称，截至第三季度末，OpenAI 账面现金超过 1000 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3668955",
     "datetime": "2026-12-01T18:41:02+00:00",
-    "views": "67",
+    "views": "68",
     "text": "美国副总统万斯：掌权者非常擅长将对自己有利的东西伪装成对所有人都有利的东西。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3668954",
     "datetime": "2026-12-01T18:40:43+00:00",
-    "views": "67",
+    "views": "68",
     "text": "OpenAI：正投入巨资推进硬件研发。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3668953",
     "datetime": "2026-12-01T18:40:42+00:00",
-    "views": "67",
+    "views": "68",
     "text": "据 The Information：OpenAI 预计 2027 年营收将增长至目前的三倍，达到 1050 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3668952",
     "datetime": "2026-12-01T18:40:03+00:00",
-    "views": "67",
+    "views": "68",
     "text": "OpenAI 在 2026 年下半年的支出加速，导致该公司今年的现金消耗预计将达到 450 亿美元，明年还将再消耗 400 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3668951",
     "datetime": "2026-12-01T18:40:02+00:00",
-    "views": "67",
+    "views": "68",
     "text": "据 The Information：OpenAI 预计今年现金消耗将飙升至 450 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3668950",
     "datetime": "2026-12-01T18:39:42+00:00",
-    "views": "67",
+    "views": "68",
     "text": "OpenAI 预计 2027 年营收约为 1050 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3668949",
     "datetime": "2026-12-01T18:38:43+00:00",
-    "views": "68",
+    "views": "69",
     "text": "OpenAI 预计今年现金消耗将激增至 450 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3668948",
     "datetime": "2026-12-01T18:38:42+00:00",
-    "views": "68",
+    "views": "69",
     "text": "美国副总统万斯：医疗保健和劳工议题未来必须成为共和党的核心关切。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3668947",
     "datetime": "2026-12-01T18:36:42+00:00",
-    "views": "67",
+    "views": "98",
     "text": "秘鲁索尔兑美元汇率下跌 0.14%，收盘报 3.473/3.475。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3668946",
     "datetime": "2026-12-01T18:35:42+00:00",
-    "views": "98",
+    "views": "99",
     "text": "伊朗议长卡利巴夫：敌方目前未发动军事攻击并非因缺乏实力或能力。美军航母、护卫舰及作为美国力量支柱的全球最强海军均已部署于该地区。美方无法发动有效打击，原因在于此类行动将难以奏效。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3668944",
     "datetime": "2026-12-01T18:35:02+00:00",
-    "views": "68",
+    "views": "99",
     "text": "美国副总统万斯：总统特朗普在椭圆形办公室告诉多名共和党议员，我们必须解决美国的医疗问题。然而他们的回应是，这是“民主党人的议题”，如果介入就会在中期选举中惨败。但结果是我们依然惨败。因此，我们或许应该听从总统的建议；更重要的是，我们应该倾听美国民众的声音，抓住机会应对医疗危机。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3668943",
     "datetime": "2026-12-01T18:30:42+00:00",
-    "views": "101",
+    "views": "102",
     "text": "美国副总统万斯：任何新技术都将导致就业领域出现动荡。",
     "media_only": false,
     "image_url": null,
