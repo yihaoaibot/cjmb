@@ -1,8 +1,89 @@
 [
   {
+    "post": "Financial_Express/3667541",
+    "datetime": "2026-12-01T10:10:43+00:00",
+    "views": "4",
+    "text": "英伟达与 Cerebras 达成多年战略合作，联合开发 AI 智能体推理系统\n12 月 1 日，英伟达与 Cerebras 宣布达成多年战略合作，将英伟达 GPU 及 Dynamo 推理软件与 Cerebras 晶圆级芯片相结合，通过分离 AI 推理过程中的提示词处理和 Token 生成环节，提高推理速度及单位功耗下的吞吐量。首套联合方案将由英伟达 GB300 NVL72 系统负责提示词处理，Cerebras CS-3 系统负责高速 Token 生成，并通过英伟达 Dynamo 软件统一调度。该方案将于年内通过 Cerebras Cloud 提供服务，目前已开始在客户数据中心部署。根据双方 2027 年技术路线图，合作将进一步扩展至英伟达 Vera Rubin NVL72 及 Cerebras CS-4、CS-5 系统，同时探索通过 NVLink Fusion 及 MGX 开放式机架架构，将 Cerebras 晶圆级芯片与英伟达计算基础设施进一步整合。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667541"
+  },
+  {
+    "post": "Financial_Express/3667540",
+    "datetime": "2026-12-01T10:10:42+00:00",
+    "views": "4",
+    "text": "Persistent 推出与微软 Foundry 集成的前沿部署工程计划，以加速企业智能体 AI 的应用。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667540"
+  },
+  {
+    "post": "Financial_Express/3667538",
+    "datetime": "2026-12-01T10:10:23+00:00",
+    "views": "5",
+    "text": "英伟达强化本地开源 AI 栈：硬件、安全运行时、模型同步更新\n英伟达最新的本地 AI 硬件，包括 RTX Spark、DGX Spark 以及 DGX Station，让企业可以安全、经济地运行开源模型，根据自身需求微调模型，并使用自有数据进行重训练。而 OpenShell 这类工具，则支持用户安全部署和运行智能体。在华盛顿 GTC 大会上，英伟达为这套技术栈的每一层都带来了全新能力： OpenShell 支持智能体在严格的安全管控下以沙箱模式运行；这款开源安全智能体运行时，将落地于 Perplexity 的 Portable Computer 以及 ServiceNow 的 Arc 桌面智能体。 依托英伟达 Sync 集群助手，DGX Spark 集群现已支持最多 8 台设备组网，可在本地运行 Muse Spark Open 这类前沿超大模型。 RTX Spark 笔记本新增 Ubuntu、Omarchy 实验版系统支持。 多款强力新开源模型赋能智能体，涵盖 Nemotron 4 Super、Nemotron 3.5 Decision、Thinking Machines 的 Inkling 2 Mini 以及 Meta 的 Muse Spark Open。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667538"
+  },
+  {
+    "post": "Financial_Express/3667539",
+    "datetime": "2026-12-01T10:10:23+00:00",
+    "views": "5",
+    "text": "英伟达推出两项数据中心认证 涵盖供电冷却及机架安装\n英伟达推出两项新的数据中心职业认证，分别为 AI 电力与冷却助理认证（NVIDIA AI Power and Cooling Associate）以及 AI 机架与互连专业认证（NVIDIA AI Rack and Interconnect Professional），涉及数据中心电气系统、冷却系统、机架安装、高密度布线及故障排查。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667539"
+  },
+  {
+    "post": "Financial_Express/3667537",
+    "datetime": "2026-12-01T10:10:02+00:00",
+    "views": "3",
+    "text": "英伟达推出 Aerial Sense 开源技术 利用 5G 和 6G 信号实现无线感知\n英伟达推出开源技术组合 NVIDIA Aerial Sense，利用 5G 及未来 6G 无线信号检测、追踪和定位物体，无需专用雷达硬件，推动无线网络向实体 AI 应用平台发展。Aerial Sense 包含软件、开发工具、数据集及示例应用，帮助开发者构建和评估无线感知服务。该技术采用包括神经网络动目标指示（Neural MTI）在内的 AI 技术，用于检测和追踪移动目标。英伟达估计，与未采用加速技术的感知与通信融合方法相比，该技术可将目标检测准确率提高至最高 1.4 倍。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667537"
+  },
+  {
+    "post": "Financial_Express/3667535",
+    "datetime": "2026-12-01T10:09:23+00:00",
+    "views": "5",
+    "text": "英伟达联合开源社区，实现 RTX Spark 的 Linux 支持。首批提供两个实验发行版供反馈：Canonical Ubuntu、Omarchy（面向智能体优先的操作系统）。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667535"
+  },
+  {
+    "post": "Financial_Express/3667536",
+    "datetime": "2026-12-01T10:09:23+00:00",
+    "views": "5",
+    "text": "东方证券：发行股份购买资产新增 22.89 亿股完成登记\n东方证券公告，公司此前披露拟通过发行股份及支付现金方式购买上海证券 100%股权。本次交易标的资产过户手续已办理完毕，上海证券已成为公司全资子公司。公司已于 2026 年 11 月 30 日办理完毕新增股份登记，新增 A 股股份 22.89 亿股，发行价格 10.29 元/股，登记后公司股份总数为 107.85 亿股。截至公告日，公司尚未完成对交易对方现金对价的支付。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667536"
+  },
+  {
+    "post": "Financial_Express/3667534",
+    "datetime": "2026-12-01T10:09:22+00:00",
+    "views": "5",
+    "text": "英伟达 Sync 应用简化 DGX Spark 集群搭建流程，本次更新后，最多支持 8 台 DGX Spark 组网。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667534"
+  },
+  {
+    "post": "Financial_Express/3667533",
+    "datetime": "2026-12-01T10:09:02+00:00",
+    "views": "8",
+    "text": "中柬 “金龙 - 2026” 联演：协同砺兵 厚植铁杆友谊\n连日来，中柬“金龙-2026” 联演适应性训练正按计划有序展开，参演双方围绕街区清剿、人质营救、卫生救护等课目进行联合训练，互相交流战术战法，不断增进了解，夯实训练基础。 在柬埔寨王家军联合军官学院训练场上，一场街区清剿演练正在展开。中柬双方参演官兵混合编组，交替掩护、逐屋搜索，破门、突入、控制、搜剿依次推进。中方参演战士李祥斌表示，训练中双方虽然语言不通，但一个手势、一个眼神就能配合到位，几天合练下来，彼此越来越默契。 海上方向，中柬双方官兵围绕系离泊、绳结、旗语通信、卫生救护、舰艇损管训练 等内容进行深入交流，互学互促，共同提升。双方还互相参观舰艇，解放军先进装备、规整舱室和官兵良好风貌令柬方参演官兵印象深刻，坦言感受到中国海军的开放和自信，期待双方进一步深化海上交流协作，增进互信。（南部战区）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3667533"
+  },
+  {
     "post": "Financial_Express/3667532",
     "datetime": "2026-12-01T10:08:42+00:00",
-    "views": "2",
+    "views": "8",
     "text": "曼恩斯特：金芙蓉基金新增 8000 万元有限合伙人\n曼恩斯特公告，公司全资子公司曼恩创投此前以现金方式认缴出资 5900 万元，与专业机构共同设立金芙蓉基金。近日，金芙蓉基金新增有限合伙人湖南兴湘新兴产业投资基金合伙企业（有限合伙），认缴出资 8000 万元，基金认缴出资总额由 7.89 亿元增加至 8.69 亿元；曼恩创投认缴出资额及各项权利保持不变，认缴出资比例由 7.48%调整至 6.79%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +92,7 @@
   {
     "post": "Financial_Express/3667531",
     "datetime": "2026-12-01T10:08:23+00:00",
-    "views": "3",
+    "views": "7",
     "text": "黄仁勋 2025 年参观马来西亚搭载 Blackwell 芯片的数据中心。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +101,7 @@
   {
     "post": "Financial_Express/3667528",
     "datetime": "2026-12-01T10:07:43+00:00",
-    "views": "7",
+    "views": "39",
     "text": "金海通：股价异动，向不特定对象发行可转债已获证监会注册批复\n金海通公告，公司股票于 2026 年 11 月 27 日、2026 年 11 月 30 日、2026 年 12 月 1 日连续 3 个交易日内日收盘价格涨幅偏离值累计超过 20%，属于股票交易异常波动情形。经自查，公司目前生产经营正常，近期经营情况及内外部经营环境没有发生重大变化。公司本次向不特定对象发行可转换公司债券事项已取得中国证监会同意注册的批复。除前述事项外，公司、控股股东及实际控制人均不存在应披露而未披露的重大事项。截至 2026 年 12 月 1 日收盘，公司股票收盘价格为 230.71 元/股，静态市盈率为 113.7 倍、滚动市盈率为 53.48 倍，市净率为 10.24 倍，高于同行业平均水平。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +110,7 @@
   {
     "post": "Financial_Express/3667527",
     "datetime": "2026-12-01T10:07:42+00:00",
-    "views": "6",
+    "views": "38",
     "text": "英伟达发布多项生命科学 AI 合作\n英伟达今日宣布，将和美国高级健康研究计划局（ARPA‑H）开展合作，支持其自主干预与机器人项目。该项目研发机器人方案，把专科介入治疗送到患者身边。本次合作将让 ARPA‑H 各团队使用英伟达医疗 Isaac 平台，这套工具可在实体试验之前完成机器人训练与测试。牛顿物理引擎以及 NVIDIA Isaac Lab 框架提供 GPU 加速、基于物理仿真的框架，支持开发者大规模使用强化学习训练、评估机器人策略。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +119,7 @@
   {
     "post": "Financial_Express/3667526",
     "datetime": "2026-12-01T10:07:23+00:00",
-    "views": "6",
+    "views": "8",
     "text": "英伟达：英伟达开放模型已在 Hugging Face、OpenRouter 及其他平台上线。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +128,7 @@
   {
     "post": "Financial_Express/3667525",
     "datetime": "2026-12-01T10:07:22+00:00",
-    "views": "6",
+    "views": "38",
     "text": "英伟达宣布量子纠错技术取得突破，Groq 3 LPX 可减少逾 20%的物理量子比特需求\n12 月 1 日，英伟达宣布，原本面向 AI 推理设计的 Groq 3 LPX 系统在量子纠错领域取得突破，可将量子纠错解码准确率最高提升至原来的 5 倍，处理速度提升至近 14 倍。量子纠错解码的准确率和延迟一直是制约量子计算规模化应用的主要瓶颈之一。英伟达研究显示，采用 Groq 3 LPX 进行解码，可将运行具有实际价值的量子计算应用所需的物理量子比特数量减少逾 20%，从而降低量子计算机的建设成本和硬件需求，并助力美国能源部实现 2028 年建成具有实际科研价值的量子计算机的目标。此外，Groq 3 LPX 具备灵活的可编程能力，研究人员无需重新定制硬件即可采用新的量子纠错算法。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +137,7 @@
   {
     "post": "Financial_Express/3667524",
     "datetime": "2026-12-01T10:07:03+00:00",
-    "views": "6",
+    "views": "38",
     "text": "英伟达推出 cuPlasma 计算库 加速核聚变研究及新能源开发\n英伟达宣布扩大其参与美国能源部“Genesis Mission”计划的工作，推出全新的 CUDA-X 计算库 cuPlasma，用于模拟等离子体对磁场和辐射的响应，以加快核聚变研究中的计算进程。该工具由英伟达联合 Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室及普林斯顿等离子体物理实验室共同开发，旨在帮助科研人员更快模拟和研究核聚变所涉及的极端物理条件。此次合作是英伟达参与美国能源部 Genesis Mission 计划的一部分，旨在向美国高校、国家实验室及产业界提供计算技术和工程支持。该计划也建立在英伟达未来五年向美国科学研究投入 10 亿美元的承诺之上。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +146,7 @@
   {
     "post": "Financial_Express/3667523",
     "datetime": "2026-12-01T10:07:02+00:00",
-    "views": "6",
+    "views": "8",
     "text": "工信部：前 10 个月集成电路设计收入同比增长 22.4%\n工信部发布数据，前 10 个月，软件产品收入同比增长 4.8%，占全行业收入比重为 20.8%。其中，基础软件产品收入同比增长 7.7%，工业软件产品收入同比增长 7.4%。前 10 个月，信息技术服务收入同比增长 9%，占全行业收入的 69.4%。其中，云计算、大数据服务共实现收入同比增长 10.2%，占信息技术服务收入的 17.9%；集成电路设计收入同比增长 22.4%；电子商务平台技术服务收入同比增长 4.1%。前 10 个月，信息安全产品和服务收入同比增长 5.2%。嵌入式系统软件收入同比增长 9.5%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +155,7 @@
   {
     "post": "Financial_Express/3667521",
     "datetime": "2026-12-01T10:06:43+00:00",
-    "views": "5",
+    "views": "37",
     "text": "美股英伟达盘前涨超 3.09%，现报 157.26 美元，总市值为 3.79 万亿美元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +164,7 @@
   {
     "post": "Financial_Express/3667522",
     "datetime": "2026-12-01T10:06:43+00:00",
-    "views": "5",
+    "views": "37",
     "text": "Cerebras 与英伟达合作加速智能体推理。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +173,7 @@
   {
     "post": "Financial_Express/3667520",
     "datetime": "2026-12-01T10:06:22+00:00",
-    "views": "7",
+    "views": "39",
     "text": "CrowdStrike 正在评估 NVIDIA Groq 3 LPX，用于 Falcon Guardian 中的 SafeMind 安全模型。",
     "media_only": false,
     "image_url": null,
