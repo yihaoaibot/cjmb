@@ -1,8 +1,80 @@
 [
   {
+    "post": "Financial_Express/3668873",
+    "datetime": "2026-12-01T17:48:03+00:00",
+    "views": "3",
+    "text": "亚马逊：Ergo 模型在 Amazon Bedrock 平台的定价为每百万输入 token 1 美元，每百万输出 token 3 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668873"
+  },
+  {
+    "post": "Financial_Express/3668874",
+    "datetime": "2026-12-01T17:48:03+00:00",
+    "views": "3",
+    "text": "亚马逊：推出 Amazon Ergo，这是一款面向软件工程与智能体工作流的前沿开放权重 AI 模型。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668874"
+  },
+  {
+    "post": "Financial_Express/3668871",
+    "datetime": "2026-12-01T17:48:02+00:00",
+    "views": "3",
+    "text": "亚马逊(AMZN.O)：推出 Amazon Ergo，这是一款面向软件工程和智能体工作流的前沿开放权重 AI 模型。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668871"
+  },
+  {
+    "post": "Financial_Express/3668872",
+    "datetime": "2026-12-01T17:48:02+00:00",
+    "views": "3",
+    "text": "亚马逊：Ergo Turbo 模式在 Trainium3SR 芯片上实现每秒 2200 个输出令牌，目前提供有限预览，定价方案待后续公布。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668872"
+  },
+  {
+    "post": "Financial_Express/3668870",
+    "datetime": "2026-12-01T17:47:43+00:00",
+    "views": "5",
+    "text": "亚马逊：Trainium4 芯片将于 2027 年下半年上市。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668870"
+  },
+  {
+    "post": "Financial_Express/3668869",
+    "datetime": "2026-12-01T17:47:42+00:00",
+    "views": "5",
+    "text": "亚马逊：推出 Trainium3SR，该系统将 Trainium3 与基于 SRAM 的芯片配对，以加快人工智能推理速度。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668869"
+  },
+  {
+    "post": "Financial_Express/3668868",
+    "datetime": "2026-12-01T17:47:02+00:00",
+    "views": "9",
+    "text": "亚马逊(AMZN.O)将部署更快的 AI 芯片，与 Cerebras 竞争。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668868"
+  },
+  {
+    "post": "Financial_Express/3668867",
+    "datetime": "2026-12-01T17:46:22+00:00",
+    "views": "10",
+    "text": "亚马逊在年度大会上发布新的开源权重 AI 模型及速度更快的芯片。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3668867"
+  },
+  {
     "post": "Financial_Express/3668866",
     "datetime": "2026-12-01T17:46:03+00:00",
-    "views": "6",
+    "views": "14",
     "text": "美国财政部表示，未要求银行忽视合规。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +83,7 @@
   {
     "post": "Financial_Express/3668865",
     "datetime": "2026-12-01T17:45:23+00:00",
-    "views": "10",
+    "views": "47",
     "text": "亚马逊将部署速度更快的 AI 芯片，与 Cerebras 展开竞争。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +92,7 @@
   {
     "post": "Financial_Express/3668864",
     "datetime": "2026-12-01T17:45:22+00:00",
-    "views": "10",
+    "views": "47",
     "text": "阿塞拜疆总统阿利耶夫：（对美国总统特朗普）当你再次当选总统，终结另一桩不公、在选举被窃取后重返白宫时，正如一位阿塞拜疆记者对你所说的那样，你再次展现了你的领导力。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +101,7 @@
   {
     "post": "Financial_Express/3668863",
     "datetime": "2026-12-01T17:44:22+00:00",
-    "views": "16",
+    "views": "52",
     "text": "Anthropic 股价超过 111.5 美元的 IPO 发行价，最新上涨 5%，报 111.8 美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +110,7 @@
   {
     "post": "Financial_Express/3668862",
     "datetime": "2026-12-01T17:43:42+00:00",
-    "views": "51",
+    "views": "56",
     "text": "美国纽约联邦储备银行和花旗集团等银行对部分与委内瑞拉相关的交易向美国政府发出警告，并对美方要求处理部分委内瑞拉资金的做法持谨慎态度。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +119,7 @@
   {
     "post": "Financial_Express/3668861",
     "datetime": "2026-12-01T17:40:22+00:00",
-    "views": "59",
+    "views": "92",
     "text": "美国的银行曾向政府警告部分涉委内瑞拉交易。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +128,7 @@
   {
     "post": "Financial_Express/3668860",
     "datetime": "2026-12-01T17:40:02+00:00",
-    "views": "60",
+    "views": "93",
     "text": "特朗普称美国与阿塞拜疆合作宪章包含能源、矿产及 AI 合作内容。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +137,7 @@
   {
     "post": "Financial_Express/3668859",
     "datetime": "2026-12-01T17:38:22+00:00",
-    "views": "96",
+    "views": "99",
     "text": "美国总统特朗普：俄罗斯和乌克兰局势严峻。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +146,7 @@
   {
     "post": "Financial_Express/3668858",
     "datetime": "2026-12-01T17:38:02+00:00",
-    "views": "96",
+    "views": "99",
     "text": "美国总统特朗普：俄罗斯与乌克兰局势棘手。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +155,7 @@
   {
     "post": "Financial_Express/3668857",
     "datetime": "2026-12-01T17:37:42+00:00",
-    "views": "96",
+    "views": "99",
     "text": "美国的银行对政府要求其处理部分委内瑞拉资金的提议持抵触态度。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +164,7 @@
   {
     "post": "Financial_Express/3668856",
     "datetime": "2026-12-01T17:35:42+00:00",
-    "views": "99",
+    "views": "102",
     "text": "MSCI：丹格特炼油厂将于 12 月 15 日起被纳入 MSCI 全球标准指数的大盘股部分。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +173,7 @@
   {
     "post": "Financial_Express/3668855",
     "datetime": "2026-12-01T17:32:42+00:00",
-    "views": "144",
+    "views": "147",
     "text": "Anthropic 触及 IPO 开盘价 111.5 美元，股价上涨 4.5%。",
     "media_only": false,
     "image_url": null,
