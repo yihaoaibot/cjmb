@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3672003",
     "datetime": "2026-12-02T21:31:42+00:00",
-    "views": "1",
+    "views": "3",
     "text": "美国卫生部长肯尼迪：如果加工食品含有添加色素、无营养价值的甜味剂或化学防腐剂，就属于加工食品。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3672002",
     "datetime": "2026-12-02T21:30:42+00:00",
-    "views": "6",
+    "views": "8",
     "text": "美国卫生部长肯尼迪：如果加工食品含有添加色素、非营养性甜味剂或化学防腐剂，则属于加工食品。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3672001",
     "datetime": "2026-12-02T21:28:42+00:00",
-    "views": "16",
+    "views": "17",
     "text": "标普将万豪度假酒店的评级上调至“BB-”，展望稳定。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3672000",
     "datetime": "2026-12-02T21:27:42+00:00",
-    "views": "22",
+    "views": "23",
     "text": "美国证券交易委员会文件显示，雅诗兰黛首席执行官斯蒂芬·德拉法弗里于 12 月 1 日以每股 117.16 美元的价格在公开市场出售了 6000 股公司 A 类普通股。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3671999",
     "datetime": "2026-12-02T21:27:23+00:00",
-    "views": "23",
+    "views": "24",
     "text": "美国总统特朗普周二致电参议院民主党领袖舒默，双方讨论了政策事务。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +47,7 @@
   {
     "post": "Financial_Express/3671998",
     "datetime": "2026-12-02T21:27:22+00:00",
-    "views": "23",
+    "views": "24",
     "text": "美国参议院民主党核心议员正对英伟达的营收披露情况展开调查。",
     "media_only": false,
     "image_url": null,
@@ -55294,23 +55294,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665826"
-  },
-  {
-    "post": "Financial_Express/3665825",
-    "datetime": "2026-11-30T21:34:22+00:00",
-    "views": "70",
-    "text": "美国众议院外交事务委员会主席马斯特：芯片制造商应优先向美国公司销售，不赞成英伟达董事会重新接纳黄仁勋。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665825"
-  },
-  {
-    "post": "Financial_Express/3665824",
-    "datetime": "2026-11-30T21:34:02+00:00",
-    "views": "69",
-    "text": "SpaceX 将在得州大型数据中心采用 Bloom Energy 能源系统\n金十数据 12 月 1 日讯，据一份提交给美国得克萨斯州监管机构的空气质量许可申请，SpaceX(SPCX.O)计划采用 Bloom Energy 公司的能源系统，为其位于得克萨斯州的一座超级计算设施供电。SpaceX 在许可申请中表示，该设施位于星际基地（Starbase），计划部署的 Bloom 燃料电池总装机容量约为 4.3 吉瓦，相当于四座以上传统核反应堆的发电能力。SpaceX 在许可申请中披露，新数据中心将用于训练一款人工智能模型，该模型将服务于公司计划部署的“星际思维”（Starmind）轨道数据中心卫星网络。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665824"
   }
 ]
