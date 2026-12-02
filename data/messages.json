@@ -1,8 +1,80 @@
 [
   {
+    "post": "Financial_Express/3671880",
+    "datetime": "2026-12-02T19:21:43+00:00",
+    "views": "9",
+    "text": "Perplexity：攻击者未访问任何内部服务、客户隐私数据或凭证。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671880"
+  },
+  {
+    "post": "Financial_Express/3671881",
+    "datetime": "2026-12-02T19:21:43+00:00",
+    "views": "9",
+    "text": "Perplexity：10 月下旬至 11 月初，一名攻击者利用由大语言模型驱动的自主智能体针对该公司基础设施发起攻击，以窃取云服务及人工智能服务凭证。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671881"
+  },
+  {
+    "post": "Financial_Express/3671879",
+    "datetime": "2026-12-02T19:21:42+00:00",
+    "views": "9",
+    "text": "Perplexity：发现并控制了一个自主 AI 代理，该代理试图探测 Perplexity 系统以获取云服务和 AI 服务凭证。我们拦截了所有攻击尝试，并将探测行为追踪至攻击者的服务器，在那里我们发现另有兩家公司正遭受攻击。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671879"
+  },
+  {
+    "post": "Financial_Express/3671877",
+    "datetime": "2026-12-02T19:21:03+00:00",
+    "views": "23",
+    "text": "Perplexity：已检测并遏制一个自主 AI 代理探测其系统以获取云服务及 AI 服务凭证的行为。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671877"
+  },
+  {
+    "post": "Financial_Express/3671878",
+    "datetime": "2026-12-02T19:21:03+00:00",
+    "views": "23",
+    "text": "Perplexity：拦截了所有攻击尝试，并将探测请求溯源至攻击者服务器，发现另有两家公司正遭受攻击。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671878"
+  },
+  {
+    "post": "Financial_Express/3671876",
+    "datetime": "2026-12-02T19:21:02+00:00",
+    "views": "23",
+    "text": "消息人士：以情报部门长官反对由以方单独打击伊朗\n金十数据 12 月 3 日讯，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。消息称，戈夫曼虽然认为伊朗构成的威胁严重且迫在眉睫，但仍主张这一局势不足以支撑以色列单方面采取军事行动。他认为，在缺乏美方参与的情况下发动打击，所带来的战略损害将超过军事行动可能取得的潜在收益。此前，以色列国防军总参谋长扎米尔一直被外界视为唯一反对立即对伊朗动武的以方高级安全官员，戈夫曼的表态表明两人在“对伊动武必须与美方充分协调”这一立场上趋于一致。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671876"
+  },
+  {
+    "post": "Financial_Express/3671875",
+    "datetime": "2026-12-02T19:20:42+00:00",
+    "views": "25",
+    "text": "Perplexity：计算机发现一个自主 AI 代理试图从 Perplexity 窃取云凭证。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671875"
+  },
+  {
+    "post": "Financial_Express/3671874",
+    "datetime": "2026-12-02T19:20:22+00:00",
+    "views": "27",
+    "text": "消息人士：以情报部门长官反对由以方单独打击伊朗\n当地时间 2 日晚间，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。（央视新闻）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671874"
+  },
+  {
     "post": "Financial_Express/3671873",
     "datetime": "2026-12-02T19:17:02+00:00",
-    "views": "42",
+    "views": "52",
     "text": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门——此前的法案因力度不够且未涵盖政府其他部门，遭到两党反对。约翰逊表示，在将新法案提交全院表决前，他需要先与议员们讨论其中的条款。当被问及是否认为特朗普总统会签署一项涵盖行政部门的法案，他回答“会”。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +83,7 @@
   {
     "post": "Financial_Express/3671872",
     "datetime": "2026-12-02T19:16:43+00:00",
-    "views": "47",
+    "views": "55",
     "text": "消息人士称，埃克森美孚在签署谅解备忘录后考察委内瑞拉大型重油项目。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +92,7 @@
   {
     "post": "Financial_Express/3671871",
     "datetime": "2026-12-02T19:16:42+00:00",
-    "views": "47",
+    "views": "55",
     "text": "消息人士：埃克森美孚石油(XOM.N)在签署谅解备忘录后考察委内瑞拉大型重油项目。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +101,7 @@
   {
     "post": "Financial_Express/3671870",
     "datetime": "2026-12-02T19:13:22+00:00",
-    "views": "68",
+    "views": "73",
     "text": "Meta 接近与谷歌-黑石合资企业达成租赁 AI 芯片协议，该交易价值预计达数百亿美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +110,7 @@
   {
     "post": "Financial_Express/3671869",
     "datetime": "2026-12-02T19:12:02+00:00",
-    "views": "77",
+    "views": "82",
     "text": "美国司法部长称未就潜在的非法芯片销售问题调查英伟达\n美国司法部长 Todd Blanche 表示，英伟达并非司法部任何有关潜在非法芯片销售调查的对象。Blanche 在接受采访时表示，司法部正在进行多项调查，但调查对象并非英伟达，该公司是“良好的企业公民”。他说：“英伟达不是调查对象，过去也从来不是。我不是在预测未来。谁知道我们将来会发现什么。”",
     "media_only": false,
     "image_url": null,
@@ -47,7 +119,7 @@
   {
     "post": "Financial_Express/3671868",
     "datetime": "2026-12-02T19:09:02+00:00",
-    "views": "93",
+    "views": "97",
     "text": "Meta Platforms(META.O)同时接近与谷歌云敲定算力协议。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +128,7 @@
   {
     "post": "Financial_Express/3671867",
     "datetime": "2026-12-02T19:08:22+00:00",
-    "views": "95",
+    "views": "98",
     "text": "恒指期货夜盘收涨 0.04%，报 22702 点，高水 7439 点。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +137,7 @@
   {
     "post": "Financial_Express/3671866",
     "datetime": "2026-12-02T19:07:22+00:00",
-    "views": "98",
+    "views": "101",
     "text": "Meta Platforms(META.O)接近与 Crux AI 达成数十亿美元芯片租赁协议。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +146,7 @@
   {
     "post": "Financial_Express/3671864",
     "datetime": "2026-12-02T19:06:03+00:00",
-    "views": "102",
+    "views": "105",
     "text": "纳斯达克中国金龙指数涨超 0.5%，MAAS 涨 27.53%，新氧涨 14.25%，霸王茶姬涨 9.53%，爱奇艺涨 5.35%，阿特斯涨 4.72%。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +155,7 @@
   {
     "post": "Financial_Express/3671865",
     "datetime": "2026-12-02T19:06:03+00:00",
-    "views": "101",
+    "views": "104",
     "text": "Meta 接近与谷歌云达成算力容量协议。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +164,7 @@
   {
     "post": "Financial_Express/3671863",
     "datetime": "2026-12-02T19:06:02+00:00",
-    "views": "100",
+    "views": "103",
     "text": "Meta 接近与 Crux AI 达成数十亿美元芯片租赁协议。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +173,7 @@
   {
     "post": "Financial_Express/3671862",
     "datetime": "2026-12-02T19:05:02+00:00",
-    "views": "106",
+    "views": "110",
     "text": "J.B. Hunt 高管在高盛会议上表示，燃料成本对专属合同服务利润率构成超过 100 个基点的逆风。",
     "media_only": false,
     "image_url": null,
@@ -55357,32 +55429,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665690"
-  },
-  {
-    "post": "Financial_Express/3665689",
-    "datetime": "2026-11-30T19:22:23+00:00",
-    "views": "88",
-    "text": "沙特领导的联军：袭击造成有限火灾，未对行动造成影响，也无人员伤亡。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665689"
-  },
-  {
-    "post": "Financial_Express/3665688",
-    "datetime": "2026-11-30T19:22:22+00:00",
-    "views": "86",
-    "text": "沙特领导的联军：胡塞武装对哈米斯穆谢特的天然气设施发动了无人机袭击。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665688"
-  },
-  {
-    "post": "Financial_Express/3665687",
-    "datetime": "2026-11-30T19:21:42+00:00",
-    "views": "87",
-    "text": "沙特领导的联军：位于哈米斯穆沙伊特的一处天然气设施遭到了也门胡塞武装的无人机袭击。袭击造成有限火情，未对运营造成影响，也无人员受伤。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665687"
   }
 ]
