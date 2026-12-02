@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3671892",
+    "datetime": "2026-12-02T19:27:03+00:00",
+    "views": "10",
+    "text": "哥伦比亚政府向国会提交财政改革法案。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671892"
+  },
+  {
+    "post": "Financial_Express/3671891",
+    "datetime": "2026-12-02T19:27:02+00:00",
+    "views": "10",
+    "text": "哥伦比亚财政改革法案提议取消财富税。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671891"
+  },
+  {
     "post": "Financial_Express/3671890",
     "datetime": "2026-12-02T19:26:03+00:00",
-    "views": "1",
+    "views": "17",
     "text": "巴基斯坦联合银行：在美国财政部因伊朗交易对该银行采取行动后，致力于与巴基斯坦国家银行、阿联酋中央银行和美国当局进行接触。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3671889",
     "datetime": "2026-12-02T19:26:02+00:00",
-    "views": "1",
+    "views": "18",
     "text": "Perplexity：此次行动的目标是获取能够通过 Amazon Bedrock 调用前沿模型的云凭证或服务令牌。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3671887",
     "datetime": "2026-12-02T19:25:43+00:00",
-    "views": "6",
+    "views": "21",
     "text": "巴基斯坦联合银行：继续支持其阿联酋分行的运营。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3671888",
     "datetime": "2026-12-02T19:25:43+00:00",
-    "views": "5",
+    "views": "21",
     "text": "巴基斯坦联合银行：计划在适用的咨询期内提交全面回应。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3671885",
     "datetime": "2026-12-02T19:25:42+00:00",
-    "views": "6",
+    "views": "21",
     "text": "巴基斯坦联合银行：在美国财政部因伊朗交易对该行采取行动后，该行承诺与巴基斯坦国家银行、阿联酋中央银行和美国当局进行接触。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3671886",
     "datetime": "2026-12-02T19:25:42+00:00",
-    "views": "6",
+    "views": "21",
     "text": "巴基斯坦联合银行：拟在适用咨询期内提交全面回应。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3671884",
     "datetime": "2026-12-02T19:25:02+00:00",
-    "views": "9",
+    "views": "23",
     "text": "Meta 接近与谷歌和黑石支持的算力公司达成 AI 芯片租赁协议\nMeta 接近与 Crux AI 达成协议，租用这家由黑石集团和谷歌支持的计算服务公司的人工智能芯片。这笔交易的总价值预计将达数百亿美元。Meta 还接近与谷歌云达成另一项算力租赁协议，价值也可能达到数百亿美元。与 Crux AI 的交易涉及从这家合资企业租用约 375 兆瓦的算力容量。Meta 正在洽谈一项为期五年的租赁协议，租用谷歌的张量处理单元(TPU)。这是一种专为高强度计算设计的芯片。两项交易的条款仍在谈判中，可能发生变化。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3671882",
     "datetime": "2026-12-02T19:22:22+00:00",
-    "views": "42",
+    "views": "48",
     "text": "Perplexity：10 月底至 11 月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3671883",
     "datetime": "2026-12-02T19:22:22+00:00",
-    "views": "42",
+    "views": "48",
     "text": "惠誉撤销新墨西哥天然气公司评级。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3671880",
     "datetime": "2026-12-02T19:21:43+00:00",
-    "views": "45",
+    "views": "49",
     "text": "Perplexity：攻击者未访问任何内部服务、客户隐私数据或凭证。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3671881",
     "datetime": "2026-12-02T19:21:43+00:00",
-    "views": "45",
+    "views": "51",
     "text": "Perplexity：10 月下旬至 11 月初，一名攻击者利用由大语言模型驱动的自主智能体针对该公司基础设施发起攻击，以窃取云服务及人工智能服务凭证。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3671879",
     "datetime": "2026-12-02T19:21:42+00:00",
-    "views": "46",
+    "views": "49",
     "text": "Perplexity：发现并控制了一个自主 AI 代理，该代理试图探测 Perplexity 系统以获取云服务和 AI 服务凭证。我们拦截了所有攻击尝试，并将探测行为追踪至攻击者的服务器，在那里我们发现另有两家公司正遭受攻击。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3671877",
     "datetime": "2026-12-02T19:21:03+00:00",
-    "views": "51",
+    "views": "54",
     "text": "Perplexity：已检测并遏制一个自主 AI 代理探测其系统以获取云服务及 AI 服务凭证的行为。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3671878",
     "datetime": "2026-12-02T19:21:03+00:00",
-    "views": "51",
+    "views": "54",
     "text": "Perplexity：拦截了所有攻击尝试，并将探测请求溯源至攻击者服务器，发现另有两家公司正遭受攻击。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3671876",
     "datetime": "2026-12-02T19:21:02+00:00",
-    "views": "50",
+    "views": "53",
     "text": "消息人士：以情报部门长官反对由以方单独打击伊朗\n金十数据 12 月 3 日讯，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。消息称，戈夫曼虽然认为伊朗构成的威胁严重且迫在眉睫，但仍主张这一局势不足以支撑以色列单方面采取军事行动。他认为，在缺乏美方参与的情况下发动打击，所带来的战略损害将超过军事行动可能取得的潜在收益。此前，以色列国防军总参谋长扎米尔一直被外界视为唯一反对立即对伊朗动武的以方高级安全官员，戈夫曼的表态表明两人在“对伊动武必须与美方充分协调”这一立场上趋于一致。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3671875",
     "datetime": "2026-12-02T19:20:42+00:00",
-    "views": "45",
+    "views": "50",
     "text": "Perplexity：计算机发现一个自主 AI 代理试图从 Perplexity 窃取云凭证。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3671874",
     "datetime": "2026-12-02T19:20:22+00:00",
-    "views": "44",
+    "views": "49",
     "text": "消息人士：以情报部门长官反对由以方单独打击伊朗\n当地时间 2 日晚间，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3671873",
     "datetime": "2026-12-02T19:17:02+00:00",
-    "views": "64",
+    "views": "69",
     "text": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门——此前的法案因力度不够且未涵盖政府其他部门，遭到两党反对。约翰逊表示，在将新法案提交全院表决前，他需要先与议员们讨论其中的条款。当被问及是否认为特朗普总统会签署一项涵盖行政部门的法案，他回答“会”。",
     "media_only": false,
     "image_url": null,
@@ -55474,14 +55492,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665694"
-  },
-  {
-    "post": "Financial_Express/3665693",
-    "datetime": "2026-11-30T19:27:42+00:00",
-    "views": "85",
-    "text": "加拿大、乌克兰等九国正式启动防务银行\n加拿大财政部 11 月 30 日发表声明说，加拿大、乌克兰等九国当天在卢森堡签署协定，正式启动“防务、安全与韧性银行”。声明称，“防务、安全与韧性银行”预计将于 2027 年正式投入运营，授权资本为 1000 亿欧元（约合 1087 亿美元），目标信用评级为 AAA 级，旨在大规模调动国际资本，降低融资成本，帮助参与防务供应链的中小企业发展。（新华社）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665693"
   }
 ]
