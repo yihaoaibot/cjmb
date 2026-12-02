@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3669334",
+    "datetime": "2026-12-02T00:32:02+00:00",
+    "views": "2",
+    "text": "日本 2 年期国债收益率上涨 5.5 个基点，至 1.865%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3669334"
+  },
+  {
+    "post": "Financial_Express/3669333",
+    "datetime": "2026-12-02T00:31:43+00:00",
+    "views": "3",
+    "text": "日经 225 指数涨幅达 2.00%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3669333"
+  },
+  {
+    "post": "Financial_Express/3669332",
+    "datetime": "2026-12-02T00:31:42+00:00",
+    "views": "3",
+    "text": "OpenAI 总裁兼联合创始人布罗克曼：我们很高兴能与亚马逊云服务(AWS)进一步深化合作。在 Bedrock 上运行不到 6 个月的时间里，OpenAI 模型的增长速度就超过了任何其他服务商。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3669332"
+  },
+  {
     "post": "Financial_Express/3669331",
     "datetime": "2026-12-02T00:30:42+00:00",
-    "views": "1",
+    "views": "5",
     "text": "澳大利亚第三季度 GDP 环比增长 0.3%，预估为 0.5%。澳大利亚第三季度 GDP 同比增长 1.9%，预估为 2.1%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3669330",
     "datetime": "2026-12-02T00:30:22+00:00",
-    "views": "3",
+    "views": "5",
     "text": "澳大利亚第三季度 GDP 季率 0.3%，预期 0.50%，前值 0.40%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3669329",
     "datetime": "2026-12-02T00:30:02+00:00",
-    "views": "5",
+    "views": "8",
     "text": "OpenAI：正式推出 GPT-6.2 Cyber\n金十数据 12 月 2 日讯，OpenAI：GPT-6.2 Cyber 是我们推出的全新模型，具备前所未有的网络安全能力，且词元（token）使用效率更高。为了帮助网络安全团队充分发挥这些能力，作为我们与亚马逊云服务(AWS)扩大合作伙伴关系的一部分，我们将为关键基础服务领域的网络安全应用场景提供最高 2500 万美元的 AWS 云服务抵扣额度。我们的团队还将通过双方联合推出的前沿部署工程服务，直接与客户合作，为客户提供技术支持。符合条件的客户将可通过 OpenAI API、Codex 和 Amazon Bedrock 提前体验 GPT-6.2 Cyber。对于 Amazon Bedrock 平台，此次提前开放使用权限是在现有服务基础上的进一步扩展，包括通过 Daybreak Red 提供的 GPT-6 Cyber，以及通过 Daybreak Blue 提供的 GPT-6 Sol 和 GPT-6 Luna。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3669328",
     "datetime": "2026-12-02T00:29:23+00:00",
-    "views": "5",
+    "views": "36",
     "text": "据韩联社，韩国将削减 17.5 万亿韩元国债净发行量。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3669327",
     "datetime": "2026-12-02T00:29:22+00:00",
-    "views": "5",
+    "views": "36",
     "text": "OpenAI 总裁兼联合创始人布罗克曼：我们扩大与亚马逊云服务(AWS)的合作，特别是在网络安全方面。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3669326",
     "datetime": "2026-12-02T00:28:42+00:00",
-    "views": "5",
+    "views": "36",
     "text": "海曦智科技配售新 H 股。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3669325",
     "datetime": "2026-12-02T00:28:22+00:00",
-    "views": "5",
+    "views": "36",
     "text": "我国人工智能核心产业规模超 1.2 万亿元\n记者从正在北京举行的“人工智能+”产业生态大会上了解到，“人工智能+制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。目前，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业，推广一批高价值场景和典型应用，发挥国家人工智能基金引导作用，带动社会资本加大投入。",
     "media_only": false,
     "image_url": null,
@@ -102,7 +129,7 @@
     "post": "Financial_Express/3669320",
     "datetime": "2026-12-02T00:25:42+00:00",
     "views": "36",
-    "text": "OpenAI：GPT-6.2 Cyber 是我们的全新模型，具备前所未有的网络安全能力，并能更高效地使用 token。为帮助安全团队将这些能力投入实际应用，我们正资助最高达 2500 万美元的 AWS 额度，用于关键服务行业的网络安全场景，作为我们与 AWS 扩大合作的一部分。我们的团队还将通过联合前沿部署工程服务，直接与客户合作。",
+    "text": "OpenAI：正式推出 GPT-6.2 Cyber\nOpenAI：GPT-6.2 Cyber 是我们的全新模型，具备前所未有的网络安全能力，并能更高效地使用 token。为帮助安全团队将这些能力投入实际应用，我们正资助最高达 2500 万美元的 AWS 额度，用于关键服务行业的网络安全场景，作为我们与 AWS 扩大合作的一部分。我们的团队还将通过联合前沿部署工程服务，直接与客户合作，为客户提供技术支持。符合条件的客户将可通过 OpenAI API、Codex 和 Amazon Bedrock 提前体验 GPT-6.2 Cyber。对于 Amazon Bedrock 平台，此次提前开放使用权限是在现有服务基础上的进一步扩展，包括通过 Daybreak Red 提供的 GPT-6 Cyber，以及通过 Daybreak Blue 提供的 GPT-6 Sol 和 GPT-6 Luna。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3669320"
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3669317",
     "datetime": "2026-12-02T00:24:22+00:00",
-    "views": "46",
+    "views": "47",
     "text": "韩国国会将于周三对 2027 年预算案进行投票表决。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3669316",
     "datetime": "2026-12-02T00:24:03+00:00",
-    "views": "48",
+    "views": "49",
     "text": "韩联社报道：韩国执政党与反对党就 2027 年预算达成一致。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3669315",
     "datetime": "2026-12-02T00:24:02+00:00",
-    "views": "48",
+    "views": "49",
     "text": "前加拿大贸易官员警告：仓促与美国达成协议，可能损害加拿大利益\n金十数据 12 月 2 日讯，曾在特朗普第一任期内代表加拿大政府参与谈判的史蒂夫·维鲁尔（Steve Verheul）警告称，如果加拿大在明年 1 月民主党重新控制美国国会之前，急于与特朗普政府达成贸易协议，可能会白白浪费自己在对美贸易谈判中宝贵的筹码。加拿大与美国近期已经恢复贸易谈判。此前，双方谈判在今年夏季破裂。目前，有部分官员表示，两国距离达成协议已经不远。他在周二表示：“如果我们在未来几周内达成协议，可能会非常危险，因为我认为，我们届时确实面临接受关税的风险。”他表示，如果加拿大签署一份包含部分关税的协议，就等于开创了一个先例，即在《美墨加协定》正式启动审查之前，加拿大已经接受了美国征收关税的做法。他警告称：“短期协议意味着，我们与美国的长期关系很可能会变得更加不平等。”",
     "media_only": false,
     "image_url": null,
@@ -55879,95 +55906,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3663083"
-  },
-  {
-    "post": "Financial_Express/3663082",
-    "datetime": "2026-11-30T00:32:42+00:00",
-    "views": "35",
-    "text": "中国外汇交易中心（CFETS）：11 月 27 日人民币汇率指数按周涨 0.29 至 105.27。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663082"
-  },
-  {
-    "post": "Financial_Express/3663080",
-    "datetime": "2026-11-30T00:32:23+00:00",
-    "views": "35",
-    "text": "中信证券：预计 2027 年国产芯片将满足更多大型模型的训练和推理需求\n金十数据 11 月 30 日讯，中信证券研报称，当前，市场对于国产大模型的分歧持续加大，主要是受外部算力链扰动、海外模型技术瓶颈及国内新模型发布放缓影响。但产业逻辑依旧支撑，一方面，预计 12 月起新一代国产模型将加速发布；另一方面，国模配国芯预计将加快迭代，预计 2027 年国产芯片将满足更多大型模型的训练和推理需求。叠加当前国模公司估值水平，对板块中期表现保持乐观态度。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663080"
-  },
-  {
-    "post": "Financial_Express/3663081",
-    "datetime": "2026-11-30T00:32:23+00:00",
-    "views": "36",
-    "text": "新华时评：稳市场才能更好稳预期强信心\n新华社发布评论文章，资本市场牵动数亿投资者，事关经济发展大局。11 月 27 日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。稳住市场，就是稳住预期，对巩固经济稳中向好态势意义重大。会议明确提出“资本市场事关经济发展大局”，对资本市场定位清晰。企业直接融资渠道是否畅通，科技创新、先进制造能否获得持续资金活水，与资本市场密切相关；全国有 2 亿多股民、8 亿多基民、5000 多家上市公司，资本市场平稳运行关系千家万户千行百业。资本市场是宏观经济的“晴雨表”，是社会预期的“风向标”。通过资本市场的平稳健康发展，切实反映中国经济稳中向好的基本面，才能更好筑牢信心、稳定预期。 （新华社）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663081"
-  },
-  {
-    "post": "Financial_Express/3663078",
-    "datetime": "2026-11-30T00:32:22+00:00",
-    "views": "34",
-    "text": "澳大利亚第三季度企业获利年率 7.8%，前值 7.4%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663078"
-  },
-  {
-    "post": "Financial_Express/3663079",
-    "datetime": "2026-11-30T00:32:22+00:00",
-    "views": "35",
-    "text": "澳大利亚第三季度季调后企业库存年率 0.8%，前值-0.4%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663079"
-  },
-  {
-    "post": "Financial_Express/3663076",
-    "datetime": "2026-11-30T00:31:42+00:00",
-    "views": "34",
-    "text": "澳大利亚第三季度季调后企业库存季率 0.4%，预期-0.4%，前值-0.20%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663076"
-  },
-  {
-    "post": "Financial_Express/3663077",
-    "datetime": "2026-11-30T00:31:42+00:00",
-    "views": "34",
-    "text": "中信证券：银行板块适度休整有助于带来更优配置窗口\n中信证券研报称，《中国金融稳定报告（2026）》显示，重点领域化险成效持续显现、银行业整体风险持续收敛，特别是中小银行整合提速后，“红区”银行数量及资产占比进一步下降。展望来看，“防风险、强监管、促高质量发展”工作主线明确，金融市场与金融机构稳定性有望持续巩固夯实。上周市场风偏变化，资金流出板块，降低了“银行股短时持续上行”带来的潜在股价波动压力；板块适度休整有助于带来更优的配置窗口，银行板块业绩高确定性与高股息的底仓价值仍有利于稳定低波型资金配置。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663077"
-  },
-  {
-    "post": "Financial_Express/3663075",
-    "datetime": "2026-11-30T00:31:23+00:00",
-    "views": "34",
-    "text": "法拉第未来生态联盟机器人生态系统（FFR）宣布，其旗下的法拉第未来全能智能（FF OmniMind）在第二届 RoboColiseum 机器人竞赛中荣获总冠军，并计划与加州某公立学区举办机器人交付及战略合作仪式。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663075"
-  },
-  {
-    "post": "Financial_Express/3663073",
-    "datetime": "2026-11-30T00:31:22+00:00",
-    "views": "34",
-    "text": "澳大利亚 10 月私营企业贷款月率 0.4%，预期 0.60%，前值 0.60%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663073"
-  },
-  {
-    "post": "Financial_Express/3663074",
-    "datetime": "2026-11-30T00:31:22+00:00",
-    "views": "34",
-    "text": "澳大利亚 10 月私营企业贷款年率 8.1%，前值 8.40%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3663074"
   }
 ]
