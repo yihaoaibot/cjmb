@@ -1,8 +1,71 @@
 [
   {
+    "post": "Financial_Express/3671403",
+    "datetime": "2026-12-02T14:10:02+00:00",
+    "views": "1",
+    "text": "谷歌(GOOG.O)：已获得批准，可通过云计算和人工智能服务处理北约受限级别的数据与工作负载。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671403"
+  },
+  {
+    "post": "Financial_Express/3671404",
+    "datetime": "2026-12-02T14:10:02+00:00",
+    "views": "1",
+    "text": "谷歌：其云服务与 AI 服务获准处理北约受限工作负载。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671404"
+  },
+  {
+    "post": "Financial_Express/3671401",
+    "datetime": "2026-12-02T14:09:43+00:00",
+    "views": "1",
+    "text": "加拿大对美首席贸易谈判代表：必须认真对待美国总统特朗普的任何表态，包括可能在明年 1 月 1 日加征 50%关税。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671401"
+  },
+  {
+    "post": "Financial_Express/3671402",
+    "datetime": "2026-12-02T14:09:43+00:00",
+    "views": "2",
+    "text": "通用汽车首席财务官在瑞银会议上表示，随着新电池化学技术的应用，公司预计两年内每辆电动汽车可节省数千美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671402"
+  },
+  {
+    "post": "Financial_Express/3671400",
+    "datetime": "2026-12-02T14:09:23+00:00",
+    "views": "1",
+    "text": "加拿大首席美国贸易谈判代表表示，必须认真对待特朗普的任何言论，包括 1 月 1 日可能征收的 50%关税。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671400"
+  },
+  {
+    "post": "Financial_Express/3671399",
+    "datetime": "2026-12-02T14:08:42+00:00",
+    "views": "8",
+    "text": "花旗调整美联储利率预测，预计 12 月和 1 月将加息。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671399"
+  },
+  {
+    "post": "Financial_Express/3671398",
+    "datetime": "2026-12-02T14:08:23+00:00",
+    "views": "38",
+    "text": "瑞银将可口可乐欧洲太平洋合作伙伴公司（CCEP.O）的目标价从 115 美元上调至 120 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671398"
+  },
+  {
     "post": "Financial_Express/3671396",
     "datetime": "2026-12-02T14:08:03+00:00",
-    "views": "1",
+    "views": "39",
     "text": "美国人工智能初创公司 Groq：计划于 2027 年利用英伟达最新的 Groq 3 LPX 和 Vera Rubin 系统扩大业务规模。拥有 10 亿美元股权融资，且无任何债务。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +74,7 @@
   {
     "post": "Financial_Express/3671397",
     "datetime": "2026-12-02T14:08:03+00:00",
-    "views": "1",
+    "views": "39",
     "text": "日本财务大臣片山皋月将与美国财长贝森特讨论日元疲软问题。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +83,7 @@
   {
     "post": "Financial_Express/3671395",
     "datetime": "2026-12-02T14:07:24+00:00",
-    "views": "2",
+    "views": "37",
     "text": "Lyft 在纽约、波士顿、拉斯维加斯和西雅图新增机场穿梭巴士服务。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +92,7 @@
   {
     "post": "Financial_Express/3671394",
     "datetime": "2026-12-02T14:07:23+00:00",
-    "views": "1",
+    "views": "39",
     "text": "日本财务大臣片山皋月与美国财政部长贝森特将于周四举行会谈。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +101,7 @@
   {
     "post": "Financial_Express/3671392",
     "datetime": "2026-12-02T14:07:03+00:00",
-    "views": "4",
+    "views": "40",
     "text": "英特尔(INTC.O)盘前跌幅手指按至 0.2%，报道称 Terafab 已与英特尔就利用英特尔晶圆代工厂生产特斯拉人工智能芯片进行了磋商。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +110,7 @@
   {
     "post": "Financial_Express/3671393",
     "datetime": "2026-12-02T14:07:03+00:00",
-    "views": "4",
+    "views": "40",
     "text": "黄仁勋在意外访问国会山后离开。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +119,7 @@
   {
     "post": "Financial_Express/3671391",
     "datetime": "2026-12-02T14:06:23+00:00",
-    "views": "36",
+    "views": "41",
     "text": "亚马逊：在 Amazon Bedrock 中推出 Claude 托管智能体预览版。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +128,7 @@
   {
     "post": "Financial_Express/3671390",
     "datetime": "2026-12-02T14:05:43+00:00",
-    "views": "39",
+    "views": "72",
     "text": "俄罗斯外交部：最后阶段的无人机由乌克兰军人从利比亚西部与北约成员国军队联合指挥。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +137,7 @@
   {
     "post": "Financial_Express/3671389",
     "datetime": "2026-12-02T14:05:42+00:00",
-    "views": "39",
+    "views": "72",
     "text": "亚马逊(AMZN.O)：亚马逊云服务(AWS)与 Anthropic 扩大合作，帮助更多机构扩大人工智能应用。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +146,7 @@
   {
     "post": "Financial_Express/3671388",
     "datetime": "2026-12-02T14:05:24+00:00",
-    "views": "39",
+    "views": "72",
     "text": "英特尔股价盘前收窄跌幅。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +155,7 @@
   {
     "post": "Financial_Express/3671387",
     "datetime": "2026-12-02T14:05:03+00:00",
-    "views": "36",
+    "views": "69",
     "text": "亚马逊通过 Amazon Bedrock，将 Anthropic 的 Claude 模型部署至 AWS AI 工厂本地环境。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +164,7 @@
   {
     "post": "Financial_Express/3671385",
     "datetime": "2026-12-02T14:04:44+00:00",
-    "views": "34",
+    "views": "66",
     "text": "深圳气温追平 12 月上旬历史极值\n据深圳发布，深圳今日（12 月 2 日）最高气温追平 12 月上旬历史纪录。今日最高气温 29.8℃，与 1953 年和 2001 年并列为 12 月上旬最高值，为 12 月历史第二高值。12 月历史最高气温 30.8℃，出现在 2023 年 12 月 15 日。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +173,7 @@
   {
     "post": "Financial_Express/3671386",
     "datetime": "2026-12-02T14:04:44+00:00",
-    "views": "34",
+    "views": "64",
     "text": "亚马逊：AWS 与 Anthropic 扩大合作，帮助更多组织扩大对 AI 的使用。",
     "media_only": false,
     "image_url": null,
@@ -54934,68 +54997,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665255"
-  },
-  {
-    "post": "Financial_Express/3665254",
-    "datetime": "2026-11-30T14:10:22+00:00",
-    "views": "38",
-    "text": "乌克兰能源部长：2026 年，乌克兰能源支持基金已收到超过 8.68 亿欧元的捐款。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665254"
-  },
-  {
-    "post": "Financial_Express/3665253",
-    "datetime": "2026-11-30T14:10:02+00:00",
-    "views": "69",
-    "text": "海光 DCU 支持中国电信星辰新模型\n据海光信息消息，近日，海光 DCU 平台完成对中国电信星辰语义大模型系列新一代模型 Xing4.1-Preview 的“0-Day”适配，在模型开源当日即完成端到端部署与推理验证，为企业和开发者基于国产算力开展模型评估与应用开发提供支持。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665253"
-  },
-  {
-    "post": "Financial_Express/3665252",
-    "datetime": "2026-11-30T14:09:43+00:00",
-    "views": "70",
-    "text": "纽约期金失守 3640 美元/盎司，日内跌 0.78%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665252"
-  },
-  {
-    "post": "Financial_Express/3665251",
-    "datetime": "2026-11-30T14:09:02+00:00",
-    "views": "70",
-    "text": "Anthropic 在亚马逊云科技的美国政府云（GovCloud US）平台上推出 Mythos 5.2 和 Opus 5.5 模型。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665251"
-  },
-  {
-    "post": "Financial_Express/3665249",
-    "datetime": "2026-11-30T14:08:23+00:00",
-    "views": "70",
-    "text": "2 连板 ST 科蓝：2020 年、2022 年年报存在虚假记载将被实施其他风险警示 股票简称由“科蓝软件”变更为“ST 科蓝”\n科蓝软件(300663.SZ)公告称，公司收到证监会北京证监局《行政处罚事先告知书》，认定公司 2020 年、2022 年年报存在虚假记载，股票交易将被实施其他风险警示。公司股票及可转债于 12 月 1 日停牌一天，12 月 2 日复牌，股票简称由“科蓝软件”变更为“ST 科蓝”，日涨跌幅限制不变，仍为 20%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665249"
-  },
-  {
-    "post": "Financial_Express/3665250",
-    "datetime": "2026-11-30T14:08:23+00:00",
-    "views": "70",
-    "text": "美国运输安全管理局（TSA）：自 2025 年 11 月以来，美国航空旅客人数在周日首次突破单日 300 万大关。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665250"
-  },
-  {
-    "post": "Financial_Express/3665248",
-    "datetime": "2026-11-30T14:08:22+00:00",
-    "views": "68",
-    "text": "美国运输安全管理局（TSA）：美国航空旅客人数上周日首次突破单日 300 万人次，这是自 2025 年 11 月以来首次达到这一水平。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665248"
   }
 ]
