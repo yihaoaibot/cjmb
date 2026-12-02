@@ -1,8 +1,71 @@
 [
   {
+    "post": "Financial_Express/3671471",
+    "datetime": "2026-12-02T14:33:43+00:00",
+    "views": "2",
+    "text": "安进股价上涨 3%；富国银行将其评级从“持股观望”上调至“增持”。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671471"
+  },
+  {
+    "post": "Financial_Express/3671470",
+    "datetime": "2026-12-02T14:33:42+00:00",
+    "views": "2",
+    "text": "英伟达股价在连续三个交易日小幅上涨后下跌 2.6%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671470"
+  },
+  {
+    "post": "Financial_Express/3671469",
+    "datetime": "2026-12-02T14:33:03+00:00",
+    "views": "3",
+    "text": "ASTERA LABS 股价下跌 5.8%，此前 CREDO TECHNOLOGY 公布季度业绩。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671469"
+  },
+  {
+    "post": "Financial_Express/3671468",
+    "datetime": "2026-12-02T14:33:02+00:00",
+    "views": "3",
+    "text": "费城半导体指数开盘下跌 1.9%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671468"
+  },
+  {
+    "post": "Financial_Express/3671467",
+    "datetime": "2026-12-02T14:31:44+00:00",
+    "views": "37",
+    "text": "MONGODB 股价下跌 14%，创 9 月 28 日以来最大跌幅。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671467"
+  },
+  {
+    "post": "Financial_Express/3671465",
+    "datetime": "2026-12-02T14:31:43+00:00",
+    "views": "37",
+    "text": "Rocket Companies 开盘上涨 6.4%，此前该公司获纳入标普 500 指数。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671465"
+  },
+  {
+    "post": "Financial_Express/3671466",
+    "datetime": "2026-12-02T14:31:43+00:00",
+    "views": "37",
+    "text": "GITLAB 股价开盘飙升 23%，创下 9 月以来最大涨幅。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671466"
+  },
+  {
     "post": "Financial_Express/3671464",
     "datetime": "2026-12-02T14:31:42+00:00",
-    "views": "1",
+    "views": "38",
     "text": "Gitlab(GTLB.O)开盘大涨 23%，为去年 9 月以来最大涨幅。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +74,7 @@
   {
     "post": "Financial_Express/3671463",
     "datetime": "2026-12-02T14:31:22+00:00",
-    "views": "1",
+    "views": "38",
     "text": "MongoDB 第三季度业绩公布后，股价下跌 10.5%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +83,7 @@
   {
     "post": "Financial_Express/3671461",
     "datetime": "2026-12-02T14:31:11+00:00",
-    "views": "2",
+    "views": "37",
     "text": "美股太空概念股盘初普跌\nSpaceX 跌 0.84%，Rocket Lab 跌 0.92%，Planet Labs 跌 1.33%，AST SpaceMobile 跌 2.62%，Intuitive Machines 跌 2.80%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +92,7 @@
   {
     "post": "Financial_Express/3671462",
     "datetime": "2026-12-02T14:31:11+00:00",
-    "views": "2",
+    "views": "38",
     "text": "美股生物科技板块盘初普涨\n礼来涨 1.01%，强生涨 0.50%，Moderna 涨 1.66%，诺和诺德跌 0.71%，艾伯维涨 0.88%，默沙东涨 1.23%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +101,7 @@
   {
     "post": "Financial_Express/3671458",
     "datetime": "2026-12-02T14:31:04+00:00",
-    "views": "2",
+    "views": "36",
     "text": "美股光通信股开盘普跌\nLumentum 跌 3.99%，康宁跌 1.84%，Coherent 跌 1.93%，应用光电跌 4.08%，Ciena 跌 2.11%，博通跌 0.33%，迈威尔科技跌 4.56%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +110,7 @@
   {
     "post": "Financial_Express/3671459",
     "datetime": "2026-12-02T14:31:04+00:00",
-    "views": "2",
+    "views": "36",
     "text": "美股存储板块盘初普跌\n美光跌 0.42%，闪迪跌 4.79%，SK 海力士涨 0.01%，西部数据跌 0.28%，希捷科技跌 0.70%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +119,7 @@
   {
     "post": "Financial_Express/3671460",
     "datetime": "2026-12-02T14:31:04+00:00",
-    "views": "2",
+    "views": "36",
     "text": "美股算力云相关股票盘初普跌\n甲骨文跌 1.68%，CoreWeave 跌 1.95%，Nebius 跌 2.44%，IREN 跌 2.22%，Applied Digital 跌 2.32%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +128,7 @@
   {
     "post": "Financial_Express/3671457",
     "datetime": "2026-12-02T14:31:03+00:00",
-    "views": "1",
+    "views": "35",
     "text": "美股开盘：三大股指涨跌不一\n道指涨 0.22%，标普 500 指数跌 0.07%，纳指跌 0.38%。美国网存跌 8.43%，Astera Labs Inc 跌 6.89%，闪迪跌 4.71%，科斯塔涨 3.33%，环汇有限公司涨 2.29%，Verisk Analytics 涨 2.12%。“七姐妹”方面：亚马逊涨 1.23%，Meta Platforms 涨 0.53%，微软涨 0.01%，苹果跌 0.14%，谷歌跌 0.26%，特斯拉跌 0.83%，英伟达跌 2.26%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +137,7 @@
   {
     "post": "Financial_Express/3671455",
     "datetime": "2026-12-02T14:30:44+00:00",
-    "views": "1",
+    "views": "34",
     "text": "ROCKET 公司股价开盘上涨 6.4%，此前该公司被纳入标普 500 指数。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +146,7 @@
   {
     "post": "Financial_Express/3671456",
     "datetime": "2026-12-02T14:30:44+00:00",
-    "views": "1",
+    "views": "35",
     "text": "OpenAI 向美国和欧洲的 ChatGPT Plus 用户推出 Dots 智能体。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +155,7 @@
   {
     "post": "Financial_Express/3671453",
     "datetime": "2026-12-02T14:30:43+00:00",
-    "views": "1",
+    "views": "34",
     "text": "美股开盘，道指涨 0.2%，标普 500 指数跌 0.1%，纳指跌 0.4%。迈威尔科技(MRVL.O)下跌 5.8%，Q4 指引低于分析师最高预期。明星科技股涨跌不一，Anthropic(ANT.O)跌 2.8%，美光科技(MU.O)跌 0.7%，英伟达(NVDA.O)跌 2%，亚马逊(AMZN.O)涨 1.2%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +164,7 @@
   {
     "post": "Financial_Express/3671454",
     "datetime": "2026-12-02T14:30:43+00:00",
-    "views": "1",
+    "views": "34",
     "text": "多伦多股指 .GSPTSE 开盘上涨 135.09 点，或 0.39%，至 35,126.85 点。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +173,7 @@
   {
     "post": "Financial_Express/3671452",
     "datetime": "2026-12-02T14:30:22+00:00",
-    "views": "31",
+    "views": "34",
     "text": "OpenAI 扩大 Dots 智能体访问权限，与 Meta 展开竞争。",
     "media_only": false,
     "image_url": null,
@@ -54853,113 +54916,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665332"
-  },
-  {
-    "post": "Financial_Express/3665331",
-    "datetime": "2026-11-30T14:34:22+00:00",
-    "views": "37",
-    "text": "欧洲央行行长拉加德：未来几个月融资成本将拖累经济增长。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665331"
-  },
-  {
-    "post": "Financial_Express/3665330",
-    "datetime": "2026-11-30T14:34:03+00:00",
-    "views": "37",
-    "text": "Candel Therapeutics 股价下跌 48%，因美国食品药品监督管理局表示，该公司前列腺癌治疗药物的上市申请不足以支持申报。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665330"
-  },
-  {
-    "post": "Financial_Express/3665329",
-    "datetime": "2026-11-30T14:34:02+00:00",
-    "views": "37",
-    "text": "伊朗入冬面临能源短缺，德黑兰拟分时停电\n金十数据 11 月 30 日讯，伊朗半官方媒体迈赫尔通讯社周一报道，随着冬季到来，伊朗正设法应对能源短缺。德黑兰配电公司计划在首都全市分时停电，每次两小时。迈赫尔通讯社援引该公司称，停电安排分为四个时段，每个时段两小时。居民可通过网站、即时通信应用或电话热线查询停电时间表。该公司还表示，对安装智能电表的高用电量用户，如果他们在收到警告后 15 分钟内仍未减少用电，公司可远程切断供电。用电量降下来后，可在一小时内恢复供电。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665329"
-  },
-  {
-    "post": "Financial_Express/3665328",
-    "datetime": "2026-11-30T14:33:43+00:00",
-    "views": "37",
-    "text": "ZENAS BIOPHARMA 股价下跌 1.4%，此前其中期试验显示其狼疮药物未表现出显著疗效。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665328"
-  },
-  {
-    "post": "Financial_Express/3665327",
-    "datetime": "2026-11-30T14:33:42+00:00",
-    "views": "37",
-    "text": "英国首相伯纳姆：（就养老金部门遭黑客攻击）有迹象显示，此次攻击是利用人工智能工具得以实施的。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665327"
-  },
-  {
-    "post": "Financial_Express/3665325",
-    "datetime": "2026-11-30T14:33:23+00:00",
-    "views": "37",
-    "text": "欧洲央行行长拉加德：通胀风险偏向上行，增长风险偏向下行。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665325"
-  },
-  {
-    "post": "Financial_Express/3665326",
-    "datetime": "2026-11-30T14:33:23+00:00",
-    "views": "37",
-    "text": "高盛上涨 1.4%，此前瑞银集团将高盛评级从“中性”上调至“买入”，并将目标价从 1000 美元上调至 1010 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665326"
-  },
-  {
-    "post": "Financial_Express/3665324",
-    "datetime": "2026-11-30T14:33:22+00:00",
-    "views": "37",
-    "text": "高盛(GS.N)上涨 1.4%，此前瑞银集团将高盛评级从“中性”上调至“买入”，并将目标价从 1000 美元上调至 1010 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665324"
-  },
-  {
-    "post": "Financial_Express/3665323",
-    "datetime": "2026-11-30T14:33:04+00:00",
-    "views": "37",
-    "text": "欧洲央行行长拉加德：前景仍充满不确定性。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665323"
-  },
-  {
-    "post": "Financial_Express/3665321",
-    "datetime": "2026-11-30T14:33:03+00:00",
-    "views": "36",
-    "text": "英国首相伯纳姆就养老金部门遭黑客攻击一事表示：有迹象表明，此次攻击是借助人工智能工具实施的。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665321"
-  },
-  {
-    "post": "Financial_Express/3665322",
-    "datetime": "2026-11-30T14:33:03+00:00",
-    "views": "36",
-    "text": "莫桑比克央行将 MIMO 银行间利率维持在 9.25%不变。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665322"
-  },
-  {
-    "post": "Financial_Express/3665320",
-    "datetime": "2026-11-30T14:33:02+00:00",
-    "views": "36",
-    "text": "欧洲央行行长拉加德：截至第二季度的利润率指标显示，单位利润在总成本上升过程中发挥了缓冲作用。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665320"
   }
 ]
