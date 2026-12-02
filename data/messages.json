@@ -1,9 +1,27 @@
 [
   {
+    "post": "Financial_Express/3671300",
+    "datetime": "2026-12-02T13:41:42+00:00",
+    "views": "1",
+    "text": "美股盘前要闻一览\n\n（一）主要资产行情\n1、美国三大股指期货中仅纳指下跌，道指期货涨 0.71%，标普 500 指数期货涨 0.3%，纳指期货跌 0.19%。\n2、国际油价：WTI 原油涨 0.92%，报 87.22 美元/桶；布伦特原油涨 0.57%，报 95.36 美元/桶。\n3、美债收益率涨跌不一，美国 2 年期国债收益率升 2.5 个基点至 4.858%，10 年期国债收益率持平于 5.056%，30 年期国债收益率降 1.1 个基点至 5.403%。\n\n（二）盘前重要消息\n5、美国当地时间 12 月 1 日，伯克希尔·哈撒韦公司宣布，公司名誉董事长沃伦·巴菲特（Warren E. Buffett）于今日安详离世，享年 96 岁。\n6、美国 11 月 ADP 就业人数增加 7.6 万人，低于市场预期的 8.0 万人，前值 8.6 万人。数据发布后，市场对美联储在 12 个月\n7、花旗集团周三表示，预计美联储将在本月加息后，于明年 1 月再次加息 25 个基点。花旗指出，近期一系列强于预期的经济数据以及股市趋于稳定，是其作出这一预期的依据。花旗此前预测美联储 2027 年不会加息。\n\n（三）市场热点板块\n8、大型科技股多数下跌，英伟达跌约 2.5%，Anthropic 跌 2.3%，台积电跌 1.8%，SpaceX 跌 1.7%，苹果涨 0.6%，微软涨 0.5%。\n9、AI 芯片板块普跌，博通跌超 2%，美光科技、AMD 跌约 3%，闪迪跌超 5%。黄仁勋在美国国会接受问询后，市场继续关注英伟达面临的风险。\n10、光通信及 AI 互联板块集体走低，Credo 跌超 10%，迈威尔科技、Lumentum、Coherent 均明显下跌。迈威尔科技公布最新财报并上调 2028 财年营收预期，但市场仍对其收购 Lumentum 的交易存在担忧。\n\n（四）盘前异动个股\n11、GitLab 美股盘前涨超 27%。消息面上，公司第三财季营收同比增长 20.2%至 2.936 亿美元，调整后每股收益为 0.24 美元，均超市场预期，并上调 2027 财年全年业绩指引。\n12、MongoDB 美股盘前跌超 10%。消息面上，公司第三财季财报营收增速放缓。\n13、Rocket Companies 涨超 6%，消息面上，标普道琼斯指数公司宣布，该公司将于 12 月 4 日美股开盘前被纳入标普 500 指数。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671300"
+  },
+  {
+    "post": "Financial_Express/3671299",
+    "datetime": "2026-12-02T13:40:22+00:00",
+    "views": "1",
+    "text": "钯金期货日内涨 7%，现报 956.50 美元/盎司。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671299"
+  },
+  {
     "post": "Financial_Express/3671298",
     "datetime": "2026-12-02T13:39:44+00:00",
-    "views": "1",
-    "text": "英伟达总法律顾问特特抵达国会山。",
+    "views": "3",
+    "text": "英伟达总法律顾问泰特抵达国会山。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671298"
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3671295",
     "datetime": "2026-12-02T13:39:43+00:00",
-    "views": "1",
+    "views": "3",
     "text": "币安：在开始追回黑客攻击中被冻结的资产时，我们已收到 BitGo 提供的资金。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3671296",
     "datetime": "2026-12-02T13:39:43+00:00",
-    "views": "1",
+    "views": "33",
     "text": "白银连续主力合约日内涨 3%，现报 10532.00 元。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3671297",
     "datetime": "2026-12-02T13:39:43+00:00",
-    "views": "1",
+    "views": "3",
     "text": "现货白银日内涨 3%，现报 44.51 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3671294",
     "datetime": "2026-12-02T13:39:42+00:00",
-    "views": "1",
+    "views": "4",
     "text": "纽约期金突破 3690 美元/盎司，日内涨 1.72%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3671293",
     "datetime": "2026-12-02T13:39:22+00:00",
-    "views": "1",
+    "views": "5",
     "text": "纽约期银日内涨 3%，现报 44.58 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3671292",
     "datetime": "2026-12-02T13:38:43+00:00",
-    "views": "5",
+    "views": "7",
     "text": "玻璃连续主力合约日内涨 2%，现报 895.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3671291",
     "datetime": "2026-12-02T13:38:22+00:00",
-    "views": "8",
+    "views": "39",
     "text": "现货黄金突破 3660 美元/盎司，日内涨 1.50%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3671290",
     "datetime": "2026-12-02T13:37:22+00:00",
-    "views": "39",
+    "views": "42",
     "text": "霍尔木兹海峡一液化天然气运输船遭不明飞行物袭击\n英国海上贸易行动办公室当地时间 12 月 2 日发布消息称，该机构收到一份经核实的报告，一液化天然气运输船在驶离霍尔木兹海峡期间遭不明飞行物袭击。报告显示，船员目前安全，船只受损情况及此次事件是否造成环境影响尚不明确。英国海上贸易行动办公室提醒过往船只提高警惕，谨慎通行，并及时报告任何可疑活动。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -83,8 +101,8 @@
   {
     "post": "Financial_Express/3671288",
     "datetime": "2026-12-02T13:36:42+00:00",
-    "views": "42",
-    "text": "据福克斯新闻：英伟达 CEO 黄仁勋周三现身国会山。",
+    "views": "43",
+    "text": "黄仁勋周三再度现身国会山\n金十数据 12 月 2 日讯，据福克斯新闻记者报道，英伟达 CEO 黄仁勋在昨日接受长达 12 小时的证词问询后，周三现身国会山。此次行程并未列入预定安排，目前尚不清楚黄仁勋为何再次返回国会山。不过，英伟达总法律顾问蒂姆·泰特今天将出席听证并作证。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671288"
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3671289",
     "datetime": "2026-12-02T13:36:42+00:00",
-    "views": "42",
+    "views": "43",
     "text": "纯碱连续主力合约日内涨 3%，现报 1027.00 元。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3671287",
     "datetime": "2026-12-02T13:36:22+00:00",
-    "views": "45",
+    "views": "46",
     "text": "黄仁勋周三现身国会山。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3671286",
     "datetime": "2026-12-02T13:35:43+00:00",
-    "views": "48",
+    "views": "78",
     "text": "Boxabl 将人工智能融入其组织架构，以转型为 AI 原生企业。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3671285",
     "datetime": "2026-12-02T13:35:42+00:00",
-    "views": "46",
+    "views": "77",
     "text": "美国 11 月 ADP 就业增加 7.6 万人，就业市场仍显韧性\n美国 11 月私营部门就业人数增加 7.6 万，略低于预期的 8 万。10 月增幅由 8.6 万下修至 6.7 万。11 月新增就业主要来自服务业，该行业增加 7.3 万，其中教育和医疗服务业增加 4 万。制造业就业减少 5000 人。整体薪资同比增幅由 4.7%升至 4.8%，留任员工薪资增幅维持在 4.4%，跳槽员工薪资增幅升至 7.7%。ADP 首席经济学家 Nela Richardson 表示：“就业市场正沿着熟悉的轨迹运行，短期来看这是件好事。从长期来看，我们希望看到劳动力市场展现出更多活力。”市场分析师指出，这是一份表现不错的就业报告，凸显出就业市场的韧性，尽管尚未出现加速增长。下周，美联储可能会简短讨论就业市场状况，因为目前没有证据表明就业市场正在放缓。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3671284",
     "datetime": "2026-12-02T13:35:22+00:00",
-    "views": "46",
+    "views": "47",
     "text": "钯金期货日内涨 6%，现报 947.50 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3671282",
     "datetime": "2026-12-02T13:34:42+00:00",
-    "views": "48",
+    "views": "49",
     "text": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”\n金十数据 12 月 2 日讯，俄罗斯外交部发言人扎哈罗娃在 12 月 2 日的例行记者会上表示，欧盟正在协调的援乌新贷款规定，若基辅方面从俄方获得“赔偿”，或因违反民主原则、确认存在腐败事实，就须偿还贷款。对此，她表示，俄罗斯不打算向乌克兰支付任何赔偿，同时认为，欧盟不会承认基辅违反民主原则和存在腐败行为。",
     "media_only": false,
     "image_url": null,
@@ -164,7 +182,7 @@
   {
     "post": "Financial_Express/3671281",
     "datetime": "2026-12-02T13:34:03+00:00",
-    "views": "48",
+    "views": "49",
     "text": "白银连续主力合约日内涨 2%，现报 10431.00 元。",
     "media_only": false,
     "image_url": null,
@@ -54880,86 +54898,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665162"
-  },
-  {
-    "post": "Financial_Express/3665161",
-    "datetime": "2026-11-30T13:42:22+00:00",
-    "views": "33",
-    "text": "西门子能源：合同价值反映了未来 7 年的预期订单。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665161"
-  },
-  {
-    "post": "Financial_Express/3665160",
-    "datetime": "2026-11-30T13:42:02+00:00",
-    "views": "33",
-    "text": "Anthropic CEO 呼吁加强前沿 AI 监管，公司已推迟下一代模型训练\nAnthropic 首席执行官达里奥·阿莫代伊（Dario Amodei）近日发表文章《We Must Pace the Frontier, Part 2》，呼吁通过立法控制前沿人工智能的发展速度，防止 AI 能力增长超出人类的安全管控能力。阿莫代伊提出五项监管原则，包括强制风险评估、独立测试与审计、引入具有员工级访问权限的外部评估员、限制 AI 递归自我改进，以及根据安全保障水平控制模型训练和部署。他建议对新模型参与下一代前沿模型能力研发设置初期约 60 至 90 天的等待期。阿莫代伊透露，Anthropic 已将下一代前沿模型的预训练从今年 11 月推迟至明年 1 月，延迟至少六周，以加强模型对齐和安全防护。公司还将试行 14 天的自我改进研究等待期，并正将超过 100 名技术人员转向 AI 安全相关工作。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665160"
-  },
-  {
-    "post": "Financial_Express/3665159",
-    "datetime": "2026-11-30T13:41:43+00:00",
-    "views": "33",
-    "text": "西门子能源将向达曼工厂投资约 1.4 亿欧元，以支持交付并满足不断增长的需求。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665159"
-  },
-  {
-    "post": "Financial_Express/3665158",
-    "datetime": "2026-11-30T13:41:42+00:00",
-    "views": "33",
-    "text": "墨西哥托纳拉附近发生 6.8 级地震。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665158"
-  },
-  {
-    "post": "Financial_Express/3665157",
-    "datetime": "2026-11-30T13:41:23+00:00",
-    "views": "33",
-    "text": "Anthropic 盘前涨幅收窄至 3.8%，此前一度涨超 6%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665157"
-  },
-  {
-    "post": "Financial_Express/3665156",
-    "datetime": "2026-11-30T13:41:04+00:00",
-    "views": "32",
-    "text": "倍轻松：实控人部分股份被司法冻结及质押\n倍轻松公告称，公司控股股东、实控人马学军所持 183 万股公司股份被上海市闵行区人民法院司法冻结，占其直接和间接控制公司股份比例的 4.31%，占公司总股本的 2.15%，冻结期限为 2026 年 11 月 27 日至 2029 年 11 月 26 日。截至公告披露日，马学军累计被冻结股份 644.16 万股，占其直接和间接控制股份比例的 15.18%，占公司总股本的 7.58%；其直接持有公司股份被质押 800 万股，占其直接和间接控制股份比例的 18.85%，占公司总股本的 9.41%。本次股份冻结系马学军个人合同纠纷财产保全所致，质押资金用于化解其个人债务，均不会导致公司控制权变更，不会对公司生产经营产生重大不利影响。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665156"
-  },
-  {
-    "post": "Financial_Express/3665155",
-    "datetime": "2026-11-30T13:41:03+00:00",
-    "views": "32",
-    "text": "Anthropic(ANT.O)盘前涨幅收窄至 3.8%，此前一度涨超 6%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665155"
-  },
-  {
-    "post": "Financial_Express/3665154",
-    "datetime": "2026-11-30T13:40:43+00:00",
-    "views": "32",
-    "text": "倍轻松：副总经理高铜良因个人原因辞任\n倍轻松公告称，公司董事会近日收到副总经理高铜良递交的书面辞任报告，高铜良因个人原因申请辞去公司副总经理职务，辞任后不再担任公司任何职务，辞任报告自送达董事会之日起生效，其辞任不会影响公司相关工作的正常开展。截至公告披露日，高铜良未直接持有公司股份。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665154"
-  },
-  {
-    "post": "Financial_Express/3665153",
-    "datetime": "2026-11-30T13:40:42+00:00",
-    "views": "32",
-    "text": "西门子能源将向沙特阿拉伯供应超高压变压器和电抗器。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665153"
   }
 ]
