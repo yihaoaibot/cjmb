@@ -1,5 +1,77 @@
 [
   {
+    "post": "Financial_Express/3671307",
+    "datetime": "2026-12-02T13:44:03+00:00",
+    "views": "1",
+    "text": "据福克斯新闻：黄仁勋的发言人表示：“他在那（国会山），但现在不能透露任何信息。”",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671307"
+  },
+  {
+    "post": "Financial_Express/3671308",
+    "datetime": "2026-12-02T13:44:03+00:00",
+    "views": "1",
+    "text": "黄仁勋发言人证实他正在国会山。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671308"
+  },
+  {
+    "post": "Financial_Express/3671306",
+    "datetime": "2026-12-02T13:43:43+00:00",
+    "views": "1",
+    "text": "现货黄金突破 3670 美元/盎司，日内涨 1.77%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671306"
+  },
+  {
+    "post": "Financial_Express/3671303",
+    "datetime": "2026-12-02T13:43:42+00:00",
+    "views": "1",
+    "text": "德国外长：我们将视需要持续支持乌克兰，且这一支持不会仅限于冬季。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671303"
+  },
+  {
+    "post": "Financial_Express/3671304",
+    "datetime": "2026-12-02T13:43:42+00:00",
+    "views": "1",
+    "text": "巴西能源部长：政府将于下周二举行会议，以寻找关于经销商 Enel Rio de Janeiro 特许经营权续期的解决方案。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671304"
+  },
+  {
+    "post": "Financial_Express/3671305",
+    "datetime": "2026-12-02T13:43:42+00:00",
+    "views": "1",
+    "text": "伦锡日内涨幅扩大至 4.00%，现报 42720.00 美元/吨。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671305"
+  },
+  {
+    "post": "Financial_Express/3671302",
+    "datetime": "2026-12-02T13:43:02+00:00",
+    "views": "1",
+    "text": "德国外长：我们将根据需要持续向乌克兰提供支持，且这一支持不会仅限于冬季。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671302"
+  },
+  {
+    "post": "Financial_Express/3671301",
+    "datetime": "2026-12-02T13:42:22+00:00",
+    "views": "1",
+    "text": "媒体商业内幕（Business Insider）表示将裁减约 25%的员工。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3671301"
+  },
+  {
     "post": "Financial_Express/3671300",
     "datetime": "2026-12-02T13:41:42+00:00",
     "views": "1",
@@ -11,7 +83,7 @@
   {
     "post": "Financial_Express/3671299",
     "datetime": "2026-12-02T13:40:22+00:00",
-    "views": "1",
+    "views": "31",
     "text": "钯金期货日内涨 7%，现报 956.50 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +92,7 @@
   {
     "post": "Financial_Express/3671298",
     "datetime": "2026-12-02T13:39:44+00:00",
-    "views": "3",
+    "views": "33",
     "text": "英伟达总法律顾问泰特抵达国会山。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +101,7 @@
   {
     "post": "Financial_Express/3671295",
     "datetime": "2026-12-02T13:39:43+00:00",
-    "views": "3",
+    "views": "33",
     "text": "币安：在开始追回黑客攻击中被冻结的资产时，我们已收到 BitGo 提供的资金。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +119,7 @@
   {
     "post": "Financial_Express/3671297",
     "datetime": "2026-12-02T13:39:43+00:00",
-    "views": "3",
+    "views": "33",
     "text": "现货白银日内涨 3%，现报 44.51 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +128,7 @@
   {
     "post": "Financial_Express/3671294",
     "datetime": "2026-12-02T13:39:42+00:00",
-    "views": "4",
+    "views": "34",
     "text": "纽约期金突破 3690 美元/盎司，日内涨 1.72%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +137,7 @@
   {
     "post": "Financial_Express/3671293",
     "datetime": "2026-12-02T13:39:22+00:00",
-    "views": "5",
+    "views": "35",
     "text": "纽约期银日内涨 3%，现报 44.58 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +146,7 @@
   {
     "post": "Financial_Express/3671292",
     "datetime": "2026-12-02T13:38:43+00:00",
-    "views": "7",
+    "views": "37",
     "text": "玻璃连续主力合约日内涨 2%，现报 895.00 元。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +164,7 @@
   {
     "post": "Financial_Express/3671290",
     "datetime": "2026-12-02T13:37:22+00:00",
-    "views": "42",
+    "views": "72",
     "text": "霍尔木兹海峡一液化天然气运输船遭不明飞行物袭击\n英国海上贸易行动办公室当地时间 12 月 2 日发布消息称，该机构收到一份经核实的报告，一液化天然气运输船在驶离霍尔木兹海峡期间遭不明飞行物袭击。报告显示，船员目前安全，船只受损情况及此次事件是否造成环境影响尚不明确。英国海上贸易行动办公室提醒过往船只提高警惕，谨慎通行，并及时报告任何可疑活动。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -110,7 +182,7 @@
   {
     "post": "Financial_Express/3671289",
     "datetime": "2026-12-02T13:36:42+00:00",
-    "views": "43",
+    "views": "73",
     "text": "纯碱连续主力合约日内涨 3%，现报 1027.00 元。",
     "media_only": false,
     "image_url": null,
@@ -54889,14 +54961,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3665163"
-  },
-  {
-    "post": "Financial_Express/3665162",
-    "datetime": "2026-11-30T13:43:43+00:00",
-    "views": "35",
-    "text": "欧盟委员会主席冯德莱恩：祝贺克里斯特松连任瑞典首相！我非常期待继续我们的合作。为了加强欧洲的安全与竞争力。为了向乌克兰提供有力且可预测的支持。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3665162"
   }
 ]
