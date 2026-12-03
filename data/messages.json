@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3674760",
+    "datetime": "2026-12-03T18:02:42+00:00",
+    "views": "4",
+    "text": "壳牌（Shell）完成对 Hunlock Creek 发电厂的收购。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674760"
+  },
+  {
     "post": "Financial_Express/3674759",
     "datetime": "2026-12-03T18:01:02+00:00",
-    "views": "15",
+    "views": "47",
     "text": "AI 初创公司 Cognition 在新一轮融资获得 780 亿美元估值。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3674758",
     "datetime": "2026-12-03T18:00:22+00:00",
-    "views": "19",
+    "views": "51",
     "text": "人工智能编程初创公司 Cognition 在新一轮融资中估值达 780 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3674757",
     "datetime": "2026-12-03T17:59:42+00:00",
-    "views": "50",
+    "views": "52",
     "text": "美国参议院民主党领袖舒默：今天对英伟达(NVDA.O)CEO 黄仁勋来说只是开始。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3674754",
     "datetime": "2026-12-03T17:55:02+00:00",
-    "views": "62",
+    "views": "92",
     "text": "思科(CSCO.O)涨至盘中高点，涨幅扩大至 10%。",
     "media_only": false,
     "image_url": null,
@@ -52558,14 +52567,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3668903"
-  },
-  {
-    "post": "Financial_Express/3668902",
-    "datetime": "2026-12-01T18:04:02+00:00",
-    "views": "92",
-    "text": "Visa(V.N)：DPS Credit 将于 2027 年在北美全面推出。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668902"
   }
 ]
