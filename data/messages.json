@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3674640",
+    "datetime": "2026-12-03T16:38:22+00:00",
+    "views": "1",
+    "text": "纳斯达克中国金龙指数日内跌幅扩大至 2%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674640"
+  },
+  {
+    "post": "Financial_Express/3674641",
+    "datetime": "2026-12-03T16:38:22+00:00",
+    "views": "1",
+    "text": "明晟公司 MSCI 北欧国家指数涨 0.5%，连续第六个交易日走高，报 412.65 点，创将近一年来收盘新高。在十个板块中，北欧工业板块涨幅最大。诺基亚涨 5.2%，在一众北欧个股里领跑。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674641"
+  },
+  {
+    "post": "Financial_Express/3674639",
+    "datetime": "2026-12-03T16:37:42+00:00",
+    "views": "6",
+    "text": "亚马逊云服务(AWS)：2026 年的 AI 漏洞利用中，超过 70%此前从未被发现。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674639"
+  },
+  {
+    "post": "Financial_Express/3674637",
+    "datetime": "2026-12-03T16:37:03+00:00",
+    "views": "8",
+    "text": "亚马逊云服务(AWS)：2026 年前三季度，AI 漏洞利用尝试增加了约 800%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674637"
+  },
+  {
+    "post": "Financial_Express/3674638",
+    "datetime": "2026-12-03T16:37:03+00:00",
+    "views": "7",
+    "text": "英伟达 CEO 黄仁勋：随着公司不断发展，我们持续增加董事会成员。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674638"
+  },
+  {
+    "post": "Financial_Express/3674636",
+    "datetime": "2026-12-03T16:36:22+00:00",
+    "views": "12",
+    "text": "葡萄牙储蓄总行据悉将竞购法国巴黎银行的 Cetelem 业务。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674636"
+  },
+  {
     "post": "Financial_Express/3674635",
     "datetime": "2026-12-03T16:35:42+00:00",
-    "views": "5",
+    "views": "45",
     "text": "委内瑞拉前总统候选人冈萨雷斯表示他将于周四回国。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3674634",
     "datetime": "2026-12-03T16:35:22+00:00",
-    "views": "7",
+    "views": "46",
     "text": "AWS：2026 年第一季度至第三季度，针对 AI 的漏洞利用尝试增加约 800%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3674633",
     "datetime": "2026-12-03T16:34:42+00:00",
-    "views": "10",
+    "views": "49",
     "text": "英国富时 100 指数上涨 0.06%；德国 DAX 指数上涨 0.1%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3674631",
     "datetime": "2026-12-03T16:34:23+00:00",
-    "views": "11",
+    "views": "49",
     "text": "欧洲斯托克指数上涨 0.25%；欧元区蓝筹股上涨 0.22%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3674632",
     "datetime": "2026-12-03T16:34:23+00:00",
-    "views": "11",
+    "views": "49",
     "text": "法国 CAC40 指数上涨 0.2%；西班牙 IBEX 指数下跌 0.29%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3674630",
     "datetime": "2026-12-03T16:34:22+00:00",
-    "views": "11",
+    "views": "49",
     "text": "马来西亚国家石油公司苏里南勘探与生产公司：在苏里南海上 52 号区块的 Kiskadee-1 探井发现石油。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3674629",
     "datetime": "2026-12-03T16:33:02+00:00",
-    "views": "44",
+    "views": "52",
     "text": "德国外长瓦德富尔：拒绝说明俄罗斯是否将德国驻基辅大使馆作为目标，俄罗斯至少已承认这种情况可能发生。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3674627",
     "datetime": "2026-12-03T16:32:43+00:00",
-    "views": "45",
+    "views": "53",
     "text": "美国至 12 月 3 日 8 周国债竞拍-得标利率配置百分比 17.4%，前值 6.12%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3674628",
     "datetime": "2026-12-03T16:32:43+00:00",
-    "views": "45",
+    "views": "53",
     "text": "德国外交部长瓦德菲尔：拒绝透露俄罗斯是否将德国驻基辅大使馆作为目标，称俄罗斯至少已接受可能发生这种情况。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3674626",
     "datetime": "2026-12-03T16:32:42+00:00",
-    "views": "45",
+    "views": "53",
     "text": "美国至 12 月 3 日 8 周国债竞拍-投标倍数 2.79，前值 2.86。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3674625",
     "datetime": "2026-12-03T16:32:23+00:00",
-    "views": "47",
+    "views": "53",
     "text": "美国至 12 月 3 日 4 周国债竞拍-得标利率配置百分比 68.93%，前值 97.61%。美国至 12 月 3 日 4 周国债竞拍-得标利率 4.1%，前值 4.12%。美国至 12 月 3 日 4 周国债竞拍-投标倍数 2.96，前值 2.64。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3674624",
     "datetime": "2026-12-03T16:32:22+00:00",
-    "views": "45",
+    "views": "51",
     "text": "美国至 12 月 3 日 8 周国债竞拍-得标利率 4.16%，前值 4.12%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3674622",
     "datetime": "2026-12-03T16:32:03+00:00",
-    "views": "46",
+    "views": "52",
     "text": "美国至 12 月 3 日 4 周国债竞拍-得标利率 4.1%，前值 4.12%。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3674623",
     "datetime": "2026-12-03T16:32:03+00:00",
-    "views": "46",
+    "views": "52",
     "text": "美国至 12 月 3 日 4 周国债竞拍-投标倍数 2.96，前值 2.64。",
     "media_only": false,
     "image_url": null,
@@ -52882,77 +52936,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3668742"
-  },
-  {
-    "post": "Financial_Express/3668741",
-    "datetime": "2026-12-01T16:38:24+00:00",
-    "views": "98",
-    "text": "美国总统特朗普：必须让黄仁勋“重返业务”。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668741"
-  },
-  {
-    "post": "Financial_Express/3668739",
-    "datetime": "2026-12-01T16:38:23+00:00",
-    "views": "64",
-    "text": "美国总统特朗普：（就以色列大选）目前尚无人知晓谁将赢得选举，虽然目前没人能确定结果，但以色列正直党领导人艾森科特似乎略微领先，最终结果仍有待观察。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668739"
-  },
-  {
-    "post": "Financial_Express/3668740",
-    "datetime": "2026-12-01T16:38:23+00:00",
-    "views": "98",
-    "text": "美国总统特朗普：黄仁勋的表态在我看来非常真实。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668740"
-  },
-  {
-    "post": "Financial_Express/3668738",
-    "datetime": "2026-12-01T16:38:22+00:00",
-    "views": "66",
-    "text": "美国总统特朗普谈英伟达(NVDA.O)干预：我们阻止了一场市场崩盘。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668738"
-  },
-  {
-    "post": "Financial_Express/3668737",
-    "datetime": "2026-12-01T16:37:22+00:00",
-    "views": "97",
-    "text": "美国总统特朗普就英伟达干预事件表态：我们阻止了市场崩盘。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668737"
-  },
-  {
-    "post": "Financial_Express/3668735",
-    "datetime": "2026-12-01T16:37:03+00:00",
-    "views": "99",
-    "text": "美国总统特朗普：黄仁勋告诉我，有两款“不可思议”的芯片即将推出。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668735"
-  },
-  {
-    "post": "Financial_Express/3668736",
-    "datetime": "2026-12-01T16:37:03+00:00",
-    "views": "97",
-    "text": "Snap 股价上涨 10%，创 8 月以来最大盘中涨幅。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668736"
-  },
-  {
-    "post": "Financial_Express/3668734",
-    "datetime": "2026-12-01T16:37:02+00:00",
-    "views": "63",
-    "text": "美国总统特朗普：与黄仁勋讨论了即将推出的芯片。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668734"
   }
 ]
