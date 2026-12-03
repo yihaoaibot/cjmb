@@ -1,8 +1,143 @@
 [
   {
+    "post": "Financial_Express/3673249",
+    "datetime": "2026-12-03T09:01:23+00:00",
+    "views": "2",
+    "text": "美国标普 500 E-MINI 期货下跌 0.38%，纳斯达克期货下跌 0.24%，道琼斯期货下跌 0.59%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673249"
+  },
+  {
+    "post": "Financial_Express/3673250",
+    "datetime": "2026-12-03T09:01:23+00:00",
+    "views": "2",
+    "text": "Salesforce 第四季度营收预期弱于预期，盘前股价下跌 10.6%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673250"
+  },
+  {
+    "post": "Financial_Express/3673248",
+    "datetime": "2026-12-03T09:01:22+00:00",
+    "views": "2",
+    "text": "地平线发布人形机器人全身控制模型 HoloMotion-2\n金十数据 12 月 3 日讯，地平线机器人实验室于 12 月 1 日发布人形机器人全身控制模型 HoloMotion-2。该模型可根据部分身体部位在关键时刻的位置和姿态要求，生成全身动作。此前三周内，该实验室还公布了面向空间感知的 LoFT 和面向跨本体操作的 HoloBrain-0.5。据地平线技术报告，HoloMotion-2 已与操作模型 HoloBrain-0.5 在宇树 G1 人形机器人上开展联合测试，前者负责协调全身动作，后者负责生成操作指令。开冰箱取饮料、衣物搬运与递送两项任务各测试 20 次，成功率分别为 80%和 85%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673248"
+  },
+  {
+    "post": "Financial_Express/3673247",
+    "datetime": "2026-12-03T09:01:08+00:00",
+    "views": "2",
+    "text": "Cloudflare 美股盘前涨超 10%\nCloudflare 美股盘前涨超 10%，现报 363.344 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673247"
+  },
+  {
+    "post": "Financial_Express/3673246",
+    "datetime": "2026-12-03T09:01:07+00:00",
+    "views": "2",
+    "text": "美股盘前：“七姐妹”普跌\n英伟达跌 0.79%，苹果跌 0.56%，微软跌 0.89%，谷歌跌 0.43%，亚马逊跌 0.47%，Meta 跌 0.44%，特斯拉跌 0.45%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673246"
+  },
+  {
+    "post": "Financial_Express/3673244",
+    "datetime": "2026-12-03T09:01:04+00:00",
+    "views": "2",
+    "text": "美股生物科技板块盘前普涨\n礼来涨 0.39%，强生跌 0.01%，Moderna 涨 0.07%，诺和诺德涨 2.86%，艾伯维涨 0.16%，默沙东涨 0.71%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673244"
+  },
+  {
+    "post": "Financial_Express/3673245",
+    "datetime": "2026-12-03T09:01:04+00:00",
+    "views": "2",
+    "text": "美股存储板块盘前普涨\n美光涨 1.27%，闪迪涨 0.67%，SK 海力士涨 2.58%，西部数据涨 0.87%，希捷科技涨 1.31%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673245"
+  },
+  {
+    "post": "Financial_Express/3673242",
+    "datetime": "2026-12-03T09:01:03+00:00",
+    "views": "2",
+    "text": "美股太空概念股盘前涨跌不一\nSpaceX 跌 0.41%，Rocket Lab 跌 0.65%，Planet Labs 涨 1.54%，AST SpaceMobile 跌 0.07%，Intuitive Machines 涨 1.19%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673242"
+  },
+  {
+    "post": "Financial_Express/3673243",
+    "datetime": "2026-12-03T09:01:03+00:00",
+    "views": "2",
+    "text": "美股算力云相关股票盘前普涨\n甲骨文涨 0.08%，CoreWeave 涨 0.19%，Nebius 涨 0.93%，IREN 涨 0.36%，Applied Digital 涨 1.10%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673243"
+  },
+  {
+    "post": "Financial_Express/3673241",
+    "datetime": "2026-12-03T09:01:02+00:00",
+    "views": "2",
+    "text": "美股光通信股盘前普涨\nLumentum 涨 1.77%，康宁涨 0.88%，Coherent 涨 0.53%，应用光电跌 0.40%，Ciena 涨 2.91%，博通跌 0.38%，迈威尔科技涨 0.43%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673241"
+  },
+  {
+    "post": "Financial_Express/3673240",
+    "datetime": "2026-12-03T09:00:43+00:00",
+    "views": "3",
+    "text": "荷兰议会敦促美国停止对阿斯麦(ASML.O)实施新的出口管制。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673240"
+  },
+  {
+    "post": "Financial_Express/3673238",
+    "datetime": "2026-12-03T09:00:23+00:00",
+    "views": "3",
+    "text": "天承科技：拟 5.32 亿至 5.6 亿元收购慧科高新 70%股权\n金十数据 12 月 3 日讯，天承科技公告，公司拟以现金方式收购广州市慧科高新材料科技有限公司合计 70%股权，对应转让对价约 5.32 亿元至 5.6 亿元。标的公司核心产品聚焦填孔电镀与脉冲电镀添加剂，本次交易完成后，慧科高新将成为公司控股子公司。交易对方承诺标的公司 2027 年至 2029 年累计扣非净利润约 1.9 亿元至 2 亿元。本次签署的仅为框架协议，交易尚存在不确定性。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673238"
+  },
+  {
+    "post": "Financial_Express/3673239",
+    "datetime": "2026-12-03T09:00:23+00:00",
+    "views": "3",
+    "text": "欧元区 11 月综合 PMI 终值 51.9，预期 51.7，前值 51.7。\n欧元区 11 月服务业 PMI 终值 51.4，预期 51.2，前值 51.2。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673239"
+  },
+  {
+    "post": "Financial_Express/3673237",
+    "datetime": "2026-12-03T09:00:22+00:00",
+    "views": "3",
+    "text": "欧元区 11 月综合 PMI 终值 51.9，预期 51.7，前值 51.7。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673237"
+  },
+  {
+    "post": "Financial_Express/3673236",
+    "datetime": "2026-12-03T08:59:42+00:00",
+    "views": "4",
+    "text": "浙江美大：财务负责人辞职 总经理代行职责\n浙江美大公告称，公司近日收到财务负责人唐忠中提交的书面辞职报告，唐忠中因个人原因辞去公司财务负责人职务，辞职后不再担任公司及控股子公司任何职务，其辞职报告自送达董事会时生效。截至公告披露日，唐忠中未持有公司股份，不存在应履行而未履行的承诺事项，辞职不会对公司日常经营和管理产生不利影响。公司于 2026 年 12 月 3 日召开第七届董事会第二次会议，同意在聘任新任财务负责人前，指定公司总经理汤周良代行财务负责人职责，期限自本次董事会审议通过之日起至聘任新任财务负责人之日止，公司将尽快完成新任财务负责人选聘工作。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3673236"
+  },
+  {
     "post": "Financial_Express/3673235",
     "datetime": "2026-12-03T08:59:22+00:00",
-    "views": "2",
+    "views": "4",
     "text": "全国 891.5 万持证残疾人就业 AIGC、短视频拓宽残疾人就业路\n全国城乡持证残疾人就业达 891.5 万人，其中灵活就业 275.4 万人，约占三成。从 AIGC 内容创作、短视频剪辑，到非遗手作、订单式培训，这些新业态正在为残疾人打开新的就业空间，越来越多的残疾人从“受助者”走上“建设者”的工位。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -11,7 +146,7 @@
   {
     "post": "Financial_Express/3673233",
     "datetime": "2026-12-03T08:58:43+00:00",
-    "views": "2",
+    "views": "4",
     "text": "天承科技：拟现金收购慧科高新 70%股权，暂定对价 5.32 亿元至 5.6 亿元\n天承科技公告，公司拟以现金方式收购慧科高新合计 70%的股权（对应注册资本 756.00 万元），暂定对价约为 5.32 亿元至 5.6 亿元，本次交易完成后慧科高新将成为公司控股子公司并纳入合并报表范围。公司已于 2026 年 12 月 3 日与交易对方签署《股权收购之框架协议》，该事项已经公司第三届董事会第二次会议审议通过，无需提交股东会审议。截至公告披露日，标的公司审计、评估工作尚未完成，最终收购协议尚未签署，交易尚存在不确定性。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +155,7 @@
   {
     "post": "Financial_Express/3673234",
     "datetime": "2026-12-03T08:58:43+00:00",
-    "views": "2",
+    "views": "4",
     "text": "荷兰议会敦促美国停止对阿斯麦实施新的出口管制。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +164,7 @@
   {
     "post": "Financial_Express/3673232",
     "datetime": "2026-12-03T08:58:42+00:00",
-    "views": "2",
+    "views": "3",
     "text": "泡泡玛特(09992.HK)：12 月 3 日以 4907.67 万港元回购了 37 万股公司股份。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +191,7 @@
   {
     "post": "Financial_Express/3673231",
     "datetime": "2026-12-03T08:58:23+00:00",
-    "views": "2",
+    "views": "3",
     "text": "利通电子：拟注销 130 万股回购股份并减少注册资本\n利通电子公告称，公司审议通过将回购专用账户内 130 万股未使用 A 股股份用途由股权激励变更为注销并减少注册资本。本次注销完成后，公司总股本将由 3.67 亿股减至 3.65 亿股，注册资本由 3.67 亿元减至 3.65 亿元。公司现通知债权人，债权人自接到通知之日起 30 日内、未接到通知者自公告披露之日起 45 日内，有权凭有效债权文件要求公司清偿债务或提供相应担保。",
     "media_only": false,
     "image_url": null,
@@ -53971,176 +54106,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3667212"
-  },
-  {
-    "post": "Financial_Express/3667209",
-    "datetime": "2026-12-01T09:02:03+00:00",
-    "views": "3",
-    "text": "意大利第三季度 GDP 季率终值 0.1%，预期 0%，前值 0.00%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667209"
-  },
-  {
-    "post": "Financial_Express/3667210",
-    "datetime": "2026-12-01T09:02:03+00:00",
-    "views": "4",
-    "text": "瑞士再保险与 A.S.R.完成 60 亿欧元长寿风险再保险交易。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667210"
-  },
-  {
-    "post": "Financial_Express/3667211",
-    "datetime": "2026-12-01T09:02:03+00:00",
-    "views": "4",
-    "text": "联合国报告发现有合理理由相信以色列自 2026 年 3 月以来在黎巴嫩犯下战争罪。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667211"
-  },
-  {
-    "post": "Financial_Express/3667208",
-    "datetime": "2026-12-01T09:02:02+00:00",
-    "views": "2",
-    "text": "意大利第三季度 GDP 年率终值 0.9%，预期 0.8%，前值 0.80%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667208"
-  },
-  {
-    "post": "Financial_Express/3667206",
-    "datetime": "2026-12-01T09:01:42+00:00",
-    "views": "1",
-    "text": "伦敦金属交易所铜注销仓单增加 875 吨至 48525 吨。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667206"
-  },
-  {
-    "post": "Financial_Express/3667207",
-    "datetime": "2026-12-01T09:01:42+00:00",
-    "views": "1",
-    "text": "富时马来西亚交易所吉隆坡综合指数收跌 0.1%，报 1608.37 点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667207"
-  },
-  {
-    "post": "Financial_Express/3667205",
-    "datetime": "2026-12-01T09:01:23+00:00",
-    "views": "1",
-    "text": "希腊 11 月制造业 PMI 升至 54.1，10 月为 53.3。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667205"
-  },
-  {
-    "post": "Financial_Express/3667204",
-    "datetime": "2026-12-01T09:01:22+00:00",
-    "views": "1",
-    "text": "美国标普 500E 迷你期货上涨 0.36%，纳斯达克期货上涨 0.31%，道琼斯期货上涨 0.3%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667204"
-  },
-  {
-    "post": "Financial_Express/3667203",
-    "datetime": "2026-12-01T09:01:13+00:00",
-    "views": "1",
-    "text": "施耐德电气：开发的新技术和流程将在客户现场进行试点，然后在 2027 年在更广泛的行业推广。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667203"
-  },
-  {
-    "post": "Financial_Express/3667201",
-    "datetime": "2026-12-01T09:01:09+00:00",
-    "views": "1",
-    "text": "美股盘前：“七姐妹”普涨\n英伟达涨 0.25%，苹果跌 0.09%，微软涨 0.14%，谷歌涨 0.43%，亚马逊涨 0.58%，Meta 涨 0.41%，特斯拉跌 0.16%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667201"
-  },
-  {
-    "post": "Financial_Express/3667202",
-    "datetime": "2026-12-01T09:01:09+00:00",
-    "views": "1",
-    "text": "美股太空概念股盘前普涨\nSpaceX 涨 0.20%，Rocket Lab 涨 0.66%，Planet Labs 涨 2.83%，AST SpaceMobile 涨 1.01%，Intuitive Machines 跌 0.09%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667202"
-  },
-  {
-    "post": "Financial_Express/3667199",
-    "datetime": "2026-12-01T09:01:08+00:00",
-    "views": "1",
-    "text": "美股生物科技板块盘前普涨\n礼来涨 0.22%，强生涨 0.59%，Moderna 涨 0.01%，诺和诺德跌 0.56%，艾伯维涨 0.95%，默沙东涨 0.80%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667199"
-  },
-  {
-    "post": "Financial_Express/3667200",
-    "datetime": "2026-12-01T09:01:08+00:00",
-    "views": "1",
-    "text": "美股算力云相关股票盘前普涨\n甲骨文涨 1.14%，CoreWeave 涨 0.13%，Nebius 涨 0.44%，IREN 涨 1.07%，Applied Digital 涨 0.50%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667200"
-  },
-  {
-    "post": "Financial_Express/3667198",
-    "datetime": "2026-12-01T09:01:07+00:00",
-    "views": "1",
-    "text": "美股光通信股盘前普涨\nLumentum 涨 1.66%，康宁涨 0.94%，Coherent 涨 1.08%，应用光电涨 1.22%，Ciena 涨 3.38%，博通涨 1.30%，迈威尔科技涨 1.57%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667198"
-  },
-  {
-    "post": "Financial_Express/3667196",
-    "datetime": "2026-12-01T09:01:04+00:00",
-    "views": "1",
-    "text": "11 月零售价格环比上涨 1.09%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667196"
-  },
-  {
-    "post": "Financial_Express/3667197",
-    "datetime": "2026-12-01T09:01:04+00:00",
-    "views": "1",
-    "text": "美股存储板块盘前普涨\n美光涨 0.73%，闪迪跌 0.97%，SK 海力士涨 2.20%，西部数据涨 0.44%，希捷科技涨 1.11%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667197"
-  },
-  {
-    "post": "Financial_Express/3667194",
-    "datetime": "2026-12-01T09:01:03+00:00",
-    "views": "1",
-    "text": "南非统计局：第三季度农业产出环比增长 0.1%，采矿业下降 0.4%，金融业增长 0.3%，制造业增长 0.1%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667194"
-  },
-  {
-    "post": "Financial_Express/3667195",
-    "datetime": "2026-12-01T09:01:03+00:00",
-    "views": "1",
-    "text": "Anthropic 美股盘前跌超 3%\nAnthropic 美股盘前跌超 3%，现报 102.49 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667195"
-  },
-  {
-    "post": "Financial_Express/3667193",
-    "datetime": "2026-12-01T09:01:02+00:00",
-    "views": "1",
-    "text": "联合国报告认定，有合理理由认为以色列自 2026 年 3 月以来在黎巴嫩犯下战争罪行。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3667193"
   }
 ]
