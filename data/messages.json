@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3674770",
+    "datetime": "2026-12-03T18:11:22+00:00",
+    "views": "7",
+    "text": "布宜诺斯艾利斯谷物交易所估计，阿根廷 2026/27 年度小麦产量为 2500 万吨，此前估计为 2340 万吨。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674770"
+  },
+  {
+    "post": "Financial_Express/3674769",
+    "datetime": "2026-12-03T18:11:02+00:00",
+    "views": "9",
+    "text": "美国天然气期货涨超 3.00%，现报 3.659 美元/百万英热。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3674769"
+  },
+  {
     "post": "Financial_Express/3674768",
     "datetime": "2026-12-03T18:09:42+00:00",
-    "views": "2",
+    "views": "14",
     "text": "Hunterbrook 宣布做空 Arm 揭软银关联交易及芯片研发成本转移问题\n金十数据 12 月 4 日讯，Hunterbrook 调查指出，软银集团持有英国芯片设计公司 Arm(ARM.O)约 86%的股份，并通过关联交易向 Arm 每年贡献约 8 亿美元收入，占 Arm 上一财年收入的 14%、收入增量的 61%。Hunterbrook 还质疑，软银旗下 Graphcore 和 Ampere 承担了部分本应由 Arm 支付的芯片研发成本，使 Arm 账面业绩显得更好。Arm 股价约为营收的 34 倍，软银则以所持 Arm 股份抵押融资，已借款约 250 亿美元，用于支持包括 OpenAI 在内的 AI 投资。Hunterbrook 认为，软银对 Arm 的支撑形成了相互依赖的融资循环：一旦软银削减投入或出售 Arm 股份，可能进一步打压 Arm 股价，并削弱软银的抵押融资能力。Hunterbrook 在报告发布时持有 Arm 空头头寸，同时做多一篮子可比证券，相关持仓可能随时调整。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3674767",
     "datetime": "2026-12-03T18:08:42+00:00",
-    "views": "11",
+    "views": "17",
     "text": "美国天然气期货日内涨超 3.00%，现报 3.659 美元/百万英热。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3674766",
     "datetime": "2026-12-03T18:08:03+00:00",
-    "views": "14",
+    "views": "19",
     "text": "加州总检察长罗布·邦塔：已加入联邦贸易委员会（FTC）及由八位总检察长组成的两党联盟，对 Cintas 以 55 亿美元收购 UniFirst 的交易提出异议。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3674765",
     "datetime": "2026-12-03T18:08:02+00:00",
-    "views": "14",
+    "views": "49",
     "text": "加州总检察长罗布·邦塔：就联合第一公司与信达思公司的合并提起反垄断诉讼。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3674764",
     "datetime": "2026-12-03T18:07:23+00:00",
-    "views": "46",
+    "views": "51",
     "text": "谷歌：在 Gemini API 中引入对话中途指令。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3674763",
     "datetime": "2026-12-03T18:07:22+00:00",
-    "views": "46",
+    "views": "51",
     "text": "谷歌(GOOG.O)：在 Gemini API 中引入对话中途指令功能。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3674762",
     "datetime": "2026-12-03T18:05:42+00:00",
-    "views": "59",
+    "views": "62",
     "text": "英伟达 CEO 黄仁勋：我不认为英伟达(NVDA.O)受到了质疑。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3674761",
     "datetime": "2026-12-03T18:05:02+00:00",
-    "views": "60",
+    "views": "63",
     "text": "英伟达 CEO 黄仁勋：我们正在与美国司法部沟通，同时也在与美国证券交易委员会（SEC）沟通。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3674760",
     "datetime": "2026-12-03T18:02:42+00:00",
-    "views": "63",
+    "views": "65",
     "text": "壳牌（Shell）完成对 Hunlock Creek 发电厂的收购。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3674759",
     "datetime": "2026-12-03T18:01:02+00:00",
-    "views": "99",
+    "views": "101",
     "text": "AI 初创公司 Cognition 在新一轮融资获得 780 亿美元估值。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3674758",
     "datetime": "2026-12-03T18:00:22+00:00",
-    "views": "102",
+    "views": "104",
     "text": "人工智能编程初创公司 Cognition 在新一轮融资中估值达 780 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3674757",
     "datetime": "2026-12-03T17:59:42+00:00",
-    "views": "102",
+    "views": "104",
     "text": "美国参议院民主党领袖舒默：今天对英伟达(NVDA.O)CEO 黄仁勋来说只是开始。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3674756",
     "datetime": "2026-12-03T17:56:42+00:00",
-    "views": "104",
+    "views": "106",
     "text": "欧洲地中海地震中心（EMSC）：巴拿马地区发生 5.5 级地震。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3674755",
     "datetime": "2026-12-03T17:56:02+00:00",
-    "views": "106",
+    "views": "108",
     "text": "美国食品药品监督管理局（FDA）：已授予 VELEXBRU（TIRABRUTINIB）加速批准，用于治疗成人原发性中枢神经系统淋巴瘤。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3674754",
     "datetime": "2026-12-03T17:55:02+00:00",
-    "views": "109",
+    "views": "113",
     "text": "思科(CSCO.O)涨至盘中高点，涨幅扩大至 10%。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3674753",
     "datetime": "2026-12-03T17:53:22+00:00",
-    "views": "144",
+    "views": "146",
     "text": "思科系统股价涨幅扩大至 10%，创盘中新高。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3674752",
     "datetime": "2026-12-03T17:53:02+00:00",
-    "views": "113",
+    "views": "145",
     "text": "阿斯麦(ASML.O)：目前计划在荷兰技术部门裁减 441 个岗位，此前目标为裁减 1300 个岗位。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3674751",
     "datetime": "2026-12-03T17:52:42+00:00",
-    "views": "145",
+    "views": "147",
     "text": "伦敦金属交易所三个月期铝收涨 3 美元，报每吨 2839 美元。伦敦金属交易所三个月期铅收盘上涨 20 美元，报每吨 1,888 美元。伦敦金属交易所三个月期铜收涨 66 美元，报每吨 12,424 美元。伦敦金属交易所三个月期镍收跌 100 美元，报每吨 15,798 美元。伦敦金属交易所三个月期锡收盘下跌 88 美元，报每吨 42,458 美元。伦敦金属交易所三个月期锌收涨 8 美元，报每吨 3556 美元。伦敦金属交易所三个月期钴收盘持平于每吨 49,585 美元。",
     "media_only": false,
     "image_url": null,
@@ -52549,41 +52567,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3668913"
-  },
-  {
-    "post": "Financial_Express/3668912",
-    "datetime": "2026-12-01T18:12:22+00:00",
-    "views": "67",
-    "text": "美国副总统万斯：我们必须重新为人民工作。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668912"
-  },
-  {
-    "post": "Financial_Express/3668911",
-    "datetime": "2026-12-01T18:12:02+00:00",
-    "views": "37",
-    "text": "美国副总统万斯：（对共和党人）我们必须停止沉溺于失败。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668911"
-  },
-  {
-    "post": "Financial_Express/3668910",
-    "datetime": "2026-12-01T18:11:42+00:00",
-    "views": "35",
-    "text": "美国副总统万斯宣传柴油价格与能源账单相关利好。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668910"
-  },
-  {
-    "post": "Financial_Express/3668909",
-    "datetime": "2026-12-01T18:11:02+00:00",
-    "views": "35",
-    "text": "美国副总统万斯：部分选民认为共和党对民众面临的困境漠不关心。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3668909"
   }
 ]
