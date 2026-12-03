@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3674982",
     "datetime": "2026-12-03T22:48:02+00:00",
-    "views": "2",
+    "views": "7",
     "text": "Anthropic：Terraform Provider 现已进入公开测试阶段。开发者现在可以通过代码定义 Claude Managed Agents（Claude 托管智能体）、工作空间（Workspaces）和成员（Members），并将这些配置与其他基础设施代码统一进行版本管理，同时通过 terraform plan 命令审查每一项变更。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3674981",
     "datetime": "2026-12-03T22:47:22+00:00",
-    "views": "4",
+    "views": "7",
     "text": "中证报：莫把“甜点”当“主菜”，理财产品打新收益待观察\n傲拓科技日前登陆科创板，首日收涨 304.13%。在其网下配售名单中，6 家理财公司旗下 79 只产品合计获配 240 万元。低利率与资产荒交织下，打新正成为理财产品增厚收益的重要路径。不过，部分打新策略理财产品净值近期出现回撤，“稳赚”滤镜被打破。受访人士认为，受获配份额所限，打新收益对产品整体收益的贡献不多，叠加底仓波动，打新收益未必能够对冲底仓回撤。打新收益只是“甜点”，底仓配置才是“主菜”。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3674980",
     "datetime": "2026-12-03T22:45:02+00:00",
-    "views": "10",
+    "views": "41",
     "text": "麦格理给予长电科技跑赢大盘的初始评级，目标价 100 元人民币。",
     "media_only": false,
     "image_url": null,
@@ -52063,23 +52063,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3669182"
-  },
-  {
-    "post": "Financial_Express/3669181",
-    "datetime": "2026-12-01T22:49:22+00:00",
-    "views": "51",
-    "text": "墨西哥总统辛鲍姆更新 PACIC 物价计划，覆盖 24 种商品。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669181"
-  },
-  {
-    "post": "Financial_Express/3669180",
-    "datetime": "2026-12-01T22:48:42+00:00",
-    "views": "51",
-    "text": "黎多地爆发抗议 反对将涉真主党案移交司法委员会\n据黎巴嫩方面 12 月 1 日消息，黎巴嫩内阁当天决定将一起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。黎首都贝鲁特及黎南部、东部多地当天发生集会活动，贝鲁特部分道路被封锁，交通一度中断。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669180"
   }
 ]
