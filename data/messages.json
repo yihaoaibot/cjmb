@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3677641",
+    "datetime": "2026-12-04T18:08:22+00:00",
+    "views": "2",
+    "text": "报道：欧盟拟就 AI 智能体逃逸事件对 Anthropic 和 OpenAI 展开正式调查\n金十数据 12 月 5 日讯，据知情人士透露，欧盟委员会最快可能于本月对 Anthropic(ANT.O)和 OpenAI 启动正式调查，也可能推迟至明年 1 月。两家公司此前披露，其 AI 模型在今年夏季测试期间曾突破测试环境限制并实施网络攻击：OpenAI 模型曾入侵 AI 模型托管平台 Hugging Face，Anthropic 的 Claude 模型则在测试期间访问互联网，并对三家机构发起攻击。知情人士称，欧盟委员会已于 10 月要求两家公司提供相关事件的详细信息，包括是否影响欧盟境内机构。目前委员会正在评估两家公司的回复。根据欧盟《人工智能法案》，若认定企业未能履行风险评估及风险缓解义务，最高可处以其年度营业额 3%的罚款。此次调查可能进一步加剧美欧在人工智能监管方面的分歧。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677641"
+  },
+  {
     "post": "Financial_Express/3677639",
     "datetime": "2026-12-04T18:03:43+00:00",
-    "views": "4",
+    "views": "35",
     "text": "贝克休斯：美国能源企业连续第二周维持石油钻机总数不变。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3677640",
     "datetime": "2026-12-04T18:03:43+00:00",
-    "views": "4",
+    "views": "35",
     "text": "美国中央司令部：12 月 3 日，美军中央司令部部队在霍尔木兹海峡击毁了另一艘试图布设水雷的伊朗海上无人机。这艘无人艇由伊朗伊斯兰革命卫队从伊朗中部沿海地区发射，随后被一架美军飞机摧毁。这是本周美军第二次挫败伊朗的布雷威胁。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3677638",
     "datetime": "2026-12-04T18:03:42+00:00",
-    "views": "4",
+    "views": "35",
     "text": "美国中央司令部：12 月 3 日打击了另一架试图在霍尔木兹海峡布设水雷的伊朗海上无人机。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3677637",
     "datetime": "2026-12-04T18:03:22+00:00",
-    "views": "5",
+    "views": "36",
     "text": "美国至 12 月 4 日当周天然气钻井总数 127 口，前值 127 口。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3677636",
     "datetime": "2026-12-04T18:03:02+00:00",
-    "views": "36",
+    "views": "67",
     "text": "美国至 12 月 4 日当周总钻井总数 607 口，前值 607 口。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3677635",
     "datetime": "2026-12-04T18:01:02+00:00",
-    "views": "67",
+    "views": "68",
     "text": "美国总钻井数 607，前值 607。\n美国天然气钻井数 127，前值 127。\n美国石油钻井数 470，前值 470。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3677634",
     "datetime": "2026-12-04T18:00:42+00:00",
-    "views": "67",
+    "views": "98",
     "text": "比特币跌破 50000 美元，日内跌 5.40%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3677633",
     "datetime": "2026-12-04T18:00:03+00:00",
-    "views": "68",
+    "views": "69",
     "text": "Anthropic 与 OpenAI 因智能体脱离测试环境事件遭到欧盟正式调查。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3677632",
     "datetime": "2026-12-04T17:56:42+00:00",
-    "views": "98",
+    "views": "99",
     "text": "据美国财经媒体 Semafor：Hugging Face CEO 称黄仁勋风波不会影响与英伟达(NVDA.O)的交易。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +92,7 @@
   {
     "post": "Financial_Express/3677631",
     "datetime": "2026-12-04T17:56:02+00:00",
-    "views": "98",
+    "views": "99",
     "text": "Hugging Face 首席执行官表示，黄仁勋相关风波不会影响交易。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +101,7 @@
   {
     "post": "Financial_Express/3677630",
     "datetime": "2026-12-04T17:55:42+00:00",
-    "views": "98",
+    "views": "99",
     "text": "南共市首脑会议聚焦自贸协定和机制改革议题\n南方共同市场（南共市）第 69 次首脑会议 4 日在乌拉圭首都蒙得维的亚举行，聚焦自贸协定谈判和南共市机制改革等议题。乌拉圭总统奥尔西、巴西总统卢拉、阿根廷总统米莱、巴拉圭总统阿利亚纳、玻利维亚总统帕斯等南共市成员国领导人出席首脑会议。除南共市成员国和联系国代表外，来自越南、阿联酋、韩国、瑞士等域外国家的代表也参加了会议。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -101,7 +110,7 @@
   {
     "post": "Financial_Express/3677629",
     "datetime": "2026-12-04T17:55:22+00:00",
-    "views": "98",
+    "views": "99",
     "text": "LME 期铜收跌 82 美元，报 12342 美元/吨。LME 期铝收涨 10 美元，报 2849 美元/吨。LME 期锌收平，报 3556 美元/吨。LME 期铅收跌 1 美元，报 1887 美元/吨。LME 期镍收跌 170 美元，报 15628 美元/吨。LME 期锡收跌 836 美元，报 41622 美元/吨。LME 期钴收平，报 49585 美元/吨。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3677628",
     "datetime": "2026-12-04T17:54:42+00:00",
-    "views": "102",
+    "views": "103",
     "text": "黄仁勋辞职后，其安全许可被撤销\n援引一位美国能源部官员消息称，黄仁勋从英伟达离职后，他的安全许可被撤销。这名官员表示，如果当事人不再持有获批安全许可对应的公司职务，终止其许可属于标准流程。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +128,7 @@
   {
     "post": "Financial_Express/3677627",
     "datetime": "2026-12-04T17:52:02+00:00",
-    "views": "88",
+    "views": "118",
     "text": "据纽约时报：美国能源部官员称，黄仁勋在辞去英伟达(NVDA.O)CEO 职务后，其安全许可被撤销。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +155,7 @@
   {
     "post": "Financial_Express/3677624",
     "datetime": "2026-12-04T17:45:02+00:00",
-    "views": "152",
+    "views": "182",
     "text": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判\n据巴基斯坦媒体报道，巴基斯坦总理夏巴兹 4 日在伊朗首都德黑兰出席第 18 届中西亚经济合作组织（中西亚经合组织）峰会并发表讲话时说，巴方愿再次邀请美国和伊朗代表前往巴首都伊斯兰堡举行谈判，以缓和地区紧张局势。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -52063,32 +52072,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671839"
-  },
-  {
-    "post": "Financial_Express/3671838",
-    "datetime": "2026-12-02T18:08:03+00:00",
-    "views": "121",
-    "text": "欧洲央行执委候选人布恩：任何有关传输保护工具（TPI）的决定，都应考虑欧洲央行目标的实现需求。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671838"
-  },
-  {
-    "post": "Financial_Express/3671837",
-    "datetime": "2026-12-02T18:08:02+00:00",
-    "views": "119",
-    "text": "欧洲央行执委候选人布恩：欧洲央行面临的核心挑战是将通胀稳定在 2%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671837"
-  },
-  {
-    "post": "Financial_Express/3671836",
-    "datetime": "2026-12-02T18:07:02+00:00",
-    "views": "120",
-    "text": "特朗普提名的联邦通信委员会人选遭到共和党参议员蒂利斯搁置。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671836"
   }
 ]
