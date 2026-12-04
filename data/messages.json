@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3677735",
+    "datetime": "2026-12-04T19:34:22+00:00",
+    "views": "1",
+    "text": "Anthropic：我们可能希望追踪与能力和风险相关的多项指标，包括训练后的能力，可以使用类似 ECI 的工具。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677735"
+  },
+  {
+    "post": "Financial_Express/3677734",
+    "datetime": "2026-12-04T19:33:42+00:00",
+    "views": "4",
+    "text": "Anthropic：今年发布的大多数 Claude 模型，包括一些推动 AI 能力前沿发展的模型，其训练所使用的计算量均低于 1E26FLOPs（浮点运算次数）。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677734"
+  },
+  {
     "post": "Financial_Express/3677733",
     "datetime": "2026-12-04T19:32:03+00:00",
-    "views": "4",
+    "views": "9",
     "text": "Anthropic 首席科学官：人工智能发展节奏管理机制需要综合运用多种措施。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3677732",
     "datetime": "2026-12-04T19:32:02+00:00",
-    "views": "4",
+    "views": "9",
     "text": "Anthropic：如果仅因预训练损失进展受阻就停滞不前，那么努力可能会转向其他方向，结果可能蕴含风险。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3677731",
     "datetime": "2026-12-04T19:31:43+00:00",
-    "views": "4",
+    "views": "9",
     "text": "ANTHROPIC：如果我们仅将预训练损失作为进展的瓶颈，那么努力可能会转移到其他方向，并可能带来风险结果。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3677730",
     "datetime": "2026-12-04T19:31:42+00:00",
-    "views": "4",
+    "views": "9",
     "text": "WTI 原油期货收于每桶 83.15 美元，下跌 1.21 美元，跌幅 1.43%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3677729",
     "datetime": "2026-12-04T19:31:24+00:00",
-    "views": "6",
+    "views": "11",
     "text": "纽约商品交易所 1 月天然气期货结算价为每百万英热单位 3.5840 美元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3677727",
     "datetime": "2026-12-04T19:31:23+00:00",
-    "views": "6",
+    "views": "11",
     "text": "纽约商品交易所 1 月柴油期货结算价为每加仑 3.4600 美元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3677728",
     "datetime": "2026-12-04T19:31:23+00:00",
-    "views": "6",
+    "views": "11",
     "text": "纽约商品交易所 1 月交割的西得州中质原油期货结算价报每桶 83.15 美元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3677726",
     "datetime": "2026-12-04T19:31:22+00:00",
-    "views": "6",
+    "views": "42",
     "text": "Anthropic 联合创始人兼高管贾里德·卡普兰（Jared Kaplan）：我认同 OpenAI 的帕乔基（Pachocki）的观点，即递归自我改进可能导致 AI 能力出现危险的阶跃式提升。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3677725",
     "datetime": "2026-12-04T19:31:02+00:00",
-    "views": "9",
+    "views": "42",
     "text": "纽约商品交易所 1 月汽油期货结算价为每加仑 2.4644 美元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3677724",
     "datetime": "2026-12-04T19:30:42+00:00",
-    "views": "10",
+    "views": "43",
     "text": "Anthropic 表示，该公司今年发布的大部分 Claude 模型，包括一些推动能力前沿的模型，训练所用算力均低于 1E26 FLOPS。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3677723",
     "datetime": "2026-12-04T19:30:22+00:00",
-    "views": "10",
+    "views": "43",
     "text": "截至 12 月 1 日，白糖投机客净多头头寸增加 2646 手，至 42253 手。罗布斯塔咖啡投机者将净空头头寸削减 788 手至 28638 手。投机者将饲料小麦的净多头头寸减少 3 手，至 72 手。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3677722",
     "datetime": "2026-12-04T19:30:02+00:00",
-    "views": "11",
+    "views": "43",
     "text": "Anthropic：已就前沿模型发展节奏问题与 OpenAI 进行了交流。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3677721",
     "datetime": "2026-12-04T19:29:42+00:00",
-    "views": "14",
+    "views": "45",
     "text": "Anthropic 的 Jared Kaplan 表示，人工智能可以加速其他研究领域，而以损失衡量作为对其他风险（如目标错位）的关卡并不合适。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3677720",
     "datetime": "2026-12-04T19:28:42+00:00",
-    "views": "15",
+    "views": "46",
     "text": "Anthropic：必须避免人工智能在缺乏监督的情况下进行递归式自我改进。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3677719",
     "datetime": "2026-12-04T19:28:23+00:00",
-    "views": "15",
+    "views": "46",
     "text": "美国支持黎巴嫩的计划可能下周出台。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3677718",
     "datetime": "2026-12-04T19:28:22+00:00",
-    "views": "15",
+    "views": "46",
     "text": "据目击者称，乌克兰首都基辅传出新的爆炸声。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3677717",
     "datetime": "2026-12-04T19:27:42+00:00",
-    "views": "47",
+    "views": "48",
     "text": "美国正准备一项支持黎巴嫩武装部队的举措。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3677716",
     "datetime": "2026-12-04T19:27:22+00:00",
-    "views": "49",
+    "views": "50",
     "text": "Anthropic 表示，已就前沿模型发展节奏问题与 OpenAI 交流了看法。",
     "media_only": false,
     "image_url": null,
@@ -52342,23 +52360,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671901"
-  },
-  {
-    "post": "Financial_Express/3671900",
-    "datetime": "2026-12-02T19:34:42+00:00",
-    "views": "105",
-    "text": "Celsius Holdings 股价转跌，跌幅达 1%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671900"
-  },
-  {
-    "post": "Financial_Express/3671899",
-    "datetime": "2026-12-02T19:33:42+00:00",
-    "views": "106",
-    "text": "美国食品药品监督管理局（FDA）：发现新的大肠杆菌疫情，已确诊 35 例病例；溯源工作已启动。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671899"
   }
 ]
