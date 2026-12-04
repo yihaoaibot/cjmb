@@ -1,8 +1,161 @@
 [
   {
+    "post": "Financial_Express/3675176",
+    "datetime": "2026-12-04T01:17:42+00:00",
+    "views": "2",
+    "text": "日本央行副行长冰见野良三定于当地时间上午 11:37 出席国会。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675176"
+  },
+  {
+    "post": "Financial_Express/3675175",
+    "datetime": "2026-12-04T01:16:22+00:00",
+    "views": "32",
+    "text": "恒指期货日盘开盘跌 0.06%，报 22499 点，低水 53 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675175"
+  },
+  {
+    "post": "Financial_Express/3675174",
+    "datetime": "2026-12-04T01:15:43+00:00",
+    "views": "33",
+    "text": "人民币兑美元中间价报 6.7050 元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675174"
+  },
+  {
+    "post": "Financial_Express/3675173",
+    "datetime": "2026-12-04T01:15:42+00:00",
+    "views": "33",
+    "text": "马斯克：特斯拉辅助驾驶全球付费用户达 170 万 人形机器人预计 2027 年 Q4 实现规模化生产\n特斯拉股东大会正式举办。股东大会重申了特斯拉“建设一个富足非凡的世界”的使命。马斯克表示，超级智能与机器人技术的结合，是他能预见的通往美好未来的唯一路径。全球每年约有 100 万人死于交通事故，马斯克认为，随着辅助驾驶安全性持续提升，最终每年可能挽救近 100 万人的生命，并避免 1000 万起重伤事故。目前，特斯拉辅助驾驶全球付费用户达 170 万。股东大会重申了特斯拉“建设一个富足非凡的世界”的使命。人形机器人方面，马斯克预计将于 2027 年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。特斯拉人形机器人已在弗里蒙特工厂的大规模生产线上投产，目标年产能达到 100 万台。AI 5 芯片预计将于明年第二季度实现量产，为人形机器人的智能化水平进一步提升提供支持。（新浪科技）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675173"
+  },
+  {
+    "post": "Financial_Express/3675172",
+    "datetime": "2026-12-04T01:15:22+00:00",
+    "views": "33",
+    "text": "恒指期货日盘开盘跌 0.24%，报 22457.22 点，低水 79.40 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675172"
+  },
+  {
+    "post": "Financial_Express/3675171",
+    "datetime": "2026-12-04T01:13:46+00:00",
+    "views": "33",
+    "text": "华为第二代超薄手机开售\n金十数据 12 月 4 日讯， 华为第二代超薄手机华为 Mate 90 Air 正式开售。据此前发布会信息，该机仅厚 6.58mm，支持星闪、Wi-Fi 7+、北斗卫星消息等。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675171"
+  },
+  {
+    "post": "Financial_Express/3675168",
+    "datetime": "2026-12-04T01:13:45+00:00",
+    "views": "33",
+    "text": "光大证券国际：明年上半年恒指最高目标 26000 点 AI 股热度或有所下降\n金十数据 12 月 4 日讯，光大证券国际发布 2027 年展望，对恒指 2027 年上半年最高目标为 26000 点，科指目标 4500 点，预料外围 AI 股份热度或有所下降，部分资金会回流至传统经济领域，利好港股市场，有助港股在内的整体亚太区市场出现复苏。互联互通方面，该行预期南下资金流入港股趋势将继续维持，并推动 A、H 股溢价回落。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675168"
+  },
+  {
+    "post": "Financial_Express/3675169",
+    "datetime": "2026-12-04T01:13:45+00:00",
+    "views": "33",
+    "text": "MiniMax 发布 3T 级开源旗舰 M4 已在国产芯片超节点上推理部署\n金十数据 12 月 4 日讯，MiniMax M4 模型正式发布，拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，目前，M4 已在华为昇腾 950DT 和阿里平头哥真武 M890 超节点上进行推理部署与优化。据测试，在每位用户生成速度为 100Token/秒的条件下，M4 在昇腾 950DT 上的单芯片解码吞吐量达到 1589Token/秒。在输出速度是 100TPS 的情况下，在华为 950DT 上部署的 MiniMax M4 的吞吐比英伟达 GB300 上部署的 Kimi-K3.1 大 3 倍(相关测试数据援引于 SemiAnalysis)，而 950DT 的 HBM 容量和算力分别只有 GB300 的 50%和 13%。这种模型架构带来的吞吐优势使得 MiniMax 可以大规模低成本的推进强化学习的后训练。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675169"
+  },
+  {
+    "post": "Financial_Express/3675170",
+    "datetime": "2026-12-04T01:13:45+00:00",
+    "views": "33",
+    "text": "银禧科技：公司产品目前暂不可应用于半导体方面。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675170"
+  },
+  {
+    "post": "Financial_Express/3675167",
+    "datetime": "2026-12-04T01:11:42+00:00",
+    "views": "33",
+    "text": "AirTrunk： 将在大阪新站点投资约 40 亿美元，计划提供超过 130 兆瓦的 IT 容量。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675167"
+  },
+  {
+    "post": "Financial_Express/3675166",
+    "datetime": "2026-12-04T01:10:22+00:00",
+    "views": "64",
+    "text": "华为第二代超薄手机开售\n 华为第二代超薄手机华为 Mate 90 Air 正式开售。据此前发布会信息，该机仅厚 6.58mm，支持星闪、Wi-Fi 7+、北斗卫星消息等。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675166"
+  },
+  {
+    "post": "Financial_Express/3675165",
+    "datetime": "2026-12-04T01:09:43+00:00",
+    "views": "69",
+    "text": "中金财富期货：比特币阶段性恐慌导致的黄金行情持续性可能有限\nAI 安全恐慌席卷币圈，比特币重挫 13%创两年新低，币圈遭遇“集体屠杀”，资金大幅涌入贵金属市场，黄金大涨。但是我们认为这种阶段性恐慌导致的行情持续性可能有限，美国企业 11 月招聘步伐加快，表明劳动力市场保持韧性。招聘的强劲表现叠加持续的通胀压力，强化了市场对美联储在 12 月 8 日至 9 日会议上再度加息的预期。目前黄金面临的宏观环境依然较差，注意追涨风险。（中金财富期货）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675165"
+  },
+  {
+    "post": "Financial_Express/3675164",
+    "datetime": "2026-12-04T01:09:42+00:00",
+    "views": "69",
+    "text": "黑石集团支持的 AirTrunk 将在日本投资约 200 亿美元用于新数据中心开发。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675164"
+  },
+  {
+    "post": "Financial_Express/3675163",
+    "datetime": "2026-12-04T01:09:23+00:00",
+    "views": "70",
+    "text": "钯金期货日内涨 1%，现报 963.00 美元/盎司。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675163"
+  },
+  {
+    "post": "Financial_Express/3675162",
+    "datetime": "2026-12-04T01:09:22+00:00",
+    "views": "70",
+    "text": "韩国股市反弹逾 20%，逼近技术性牛市门槛\n金十数据 12 月 4 日讯，韩国股市周五继续上涨，基准股指自 11 月低点以来的累计涨幅超过 20%，正迈向技术性牛市。周五，韩国 KOSPI 指数盘中一度上涨 2.6%。随着市场预期网络安全需求将增加，人工智能硬件制造商再度受到提振。权重股三星电子和 SK 海力士均上涨逾 4%，跟随美国同行的涨势，成为推动指数上行的主要力量。这将是过去五个月内，Kospi 第二次在经历大幅熊市下跌后实现牛市式反弹。此次反弹速度尤其迅猛，指数仅用七个交易日便上涨 20%。Fibonacci Asset Management Global 首席执行官 Jung In Yun 表示：“我认为 Kospi 最糟糕的时期已经过去。”他预计，半导体企业盈利预期上调、韩元走势趋于稳定，以及外国投资者持续买入，将为市场反弹提供支撑。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675162"
+  },
+  {
+    "post": "Financial_Express/3675161",
+    "datetime": "2026-12-04T01:07:42+00:00",
+    "views": "79",
+    "text": "11 月中国物流业景气指数为 50.9% 连续 7 个月保持扩张\n中国物流与采购联合会今天（4 日）发布 11 月份中国物流业景气指数。指数较上月有小幅回落，但已连续 7 个月保持在扩张区间。11 月份中国物流业景气指数为 50.9%，较上月回落 0.3 个百分点；新订单指数为 50.3%，较上月回落 1.2 个百分点，显示业务总量保持扩张，但新增需求增速有所放缓。分地区看，东部、中部和西部地区的业务总量指数均位于扩张区间。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675161"
+  },
+  {
+    "post": "Financial_Express/3675160",
+    "datetime": "2026-12-04T01:07:02+00:00",
+    "views": "82",
+    "text": "银禧科技：公司产品目前暂不可应用于半导体方面\n银禧科技 12 月 4 日在互动平台表示，公司产品目前暂不可应用于半导体方面。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675160"
+  },
+  {
     "post": "Financial_Express/3675159",
     "datetime": "2026-12-04T01:03:02+00:00",
-    "views": "11",
+    "views": "87",
     "text": "美国国务卿鲁比奥将于美国东部时间周五上午 11:30 会见英国、法国和德国国家安全顾问。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +164,7 @@
   {
     "post": "Financial_Express/3675158",
     "datetime": "2026-12-04T01:02:42+00:00",
-    "views": "11",
+    "views": "87",
     "text": "日本 30 年期国债收益率上升 0.5 个基点至 4.010%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +173,7 @@
   {
     "post": "Financial_Express/3675157",
     "datetime": "2026-12-04T01:02:22+00:00",
-    "views": "13",
+    "views": "88",
     "text": "现货黄金突破 3750 美元/盎司，日内涨 0.47%。",
     "media_only": false,
     "image_url": null,
@@ -51523,239 +51676,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3669419"
-  },
-  {
-    "post": "Financial_Express/3669418",
-    "datetime": "2026-12-02T01:18:42+00:00",
-    "views": "68",
-    "text": "盛龙股份：已实现矿石中极低含量铜的综合回收利用\n金十数据 12 月 2 日讯，盛龙股份 12 月 1 日接受机构调研时表示，在共、伴生资源方面，截至 2025 年末，公司保有共、伴生资源三氧化钨 5.53 万吨、铜金属 1.18 万吨、铅金属 6.78 万吨，其中南泥湖钼矿本身即为特大型钼钨矿床。公司的选矿流程对伴生元素适应性较强，通过先进的选矿工艺已实现了矿石中极低含量铜的综合回收利用。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669418"
-  },
-  {
-    "post": "Financial_Express/3669416",
-    "datetime": "2026-12-02T01:18:22+00:00",
-    "views": "40",
-    "text": "阿布扎比第一银行据悉考虑首发熊猫债。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669416"
-  },
-  {
-    "post": "Financial_Express/3669417",
-    "datetime": "2026-12-02T01:18:22+00:00",
-    "views": "39",
-    "text": "盛龙股份：已实现矿石中极低含量铜的综合回收利用\n盛龙股份 12 月 1 日接受机构调研时表示，在共、伴生资源方面，截至 2025 年末，公司保有共、伴生资源三氧化钨 5.53 万吨、铜金属 1.18 万吨、铅金属 6.78 万吨，其中南泥湖钼矿本身即为特大型钼钨矿床。公司的选矿流程对伴生元素适应性较强，通过先进的选矿工艺已实现了矿石中极低含量铜的综合回收利用。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669417"
-  },
-  {
-    "post": "Financial_Express/3669415",
-    "datetime": "2026-12-02T01:18:02+00:00",
-    "views": "39",
-    "text": "巴菲特清单没有一家汽车制造商\n当地时间 12 月 1 日，伯克希尔·哈撒韦公司发布讣告，公司荣誉董事长沃伦·巴菲特当日去世，享年 96 岁。 他留下了一份体量惊人的持仓。2026 年三季度末，伯克希尔美股持仓市值 3040 亿美元，前十大重仓占去 89.37%，前十大标的平均持有时间达 36.9 个季度。苹果仍是第一大重仓，占组合 24.95%，其后是美国运通、可口可乐、Alphabet、美国银行、雪佛龙、西方石油、穆迪、安达和卡夫亨氏。 此后 14 年，伯克希尔一股未卖。在巴菲特投资比亚迪之后，当时市场正流传他可能抛售股份的传言，比亚迪自身也面临着经销商“退网门”等挑战。2010 年，巴菲特前往比亚迪，实地评估这家他重仓的中国公司，并用实际行动击破传言、公开表达支持。直到 2022 年 8 月伯克希尔才开始减持，至 2023 年 10 月港交所累计披露 13 次，持股降至 7.98%；2024 年 7 月跌破 5%的披露线，按规定不再公告。2025 年一季度，伯克希尔能源的财报把这项投资的账面价值列为零，公司发言人随后证实已全部卖出。 持有 17 年，比亚迪 H 股累计上涨约 3890%，约 38 倍。据测算，伯克希尔累计套现约 390 亿港元。 （一财）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669415"
-  },
-  {
-    "post": "Financial_Express/3669414",
-    "datetime": "2026-12-02T01:17:42+00:00",
-    "views": "40",
-    "text": "永泰运：现有仓储资产整体利用率较高 大部分仓容处于饱和运营状态\n金十数据 12 月 2 日讯，永泰运 12 月 1 日接受机构调研时表示，公司现有仓储资产整体利用率较高，大部分仓容处于饱和运营状态。其中天津库区业务释放节奏随天津港货量复苏进度逐步推进，长沙(湖南)库区正实施升级改造，仓储板块整体运营平稳。新安全生产法规落地实施后，行业合规准入门槛显著提升，行业资源持续向合规能力突出的头部主体集聚。后续公司将结合业务发展节奏、客户需求及存量资产情况统筹规划，优先盘活、提质现有仓储资源，审慎推进新增仓储项目布局。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669414"
-  },
-  {
-    "post": "Financial_Express/3669413",
-    "datetime": "2026-12-02T01:16:22+00:00",
-    "views": "41",
-    "text": "阿克曼：巴菲特是我人生中第二重要之人\n金十数据 12 月 2 日讯，潘兴广场资本创始人比尔・阿克曼发文纪念巴菲特：沃伦·巴菲特是我生命中第二重要的人。在这里排第二可不是安慰奖，因为排第一的那个人，是我之所以存在的原因。沃伦在许多方面都是一位巨人。我感谢他的话语、建议，以及他树立的诸多榜样，也感谢我有那么几次机会，能真正与他共度时光。他用自己的智慧和为股东带来的回报，让数百万人受益，但最重要的是，他为人处世的原则也让无数人受益。这些原则在社交媒体上不断被传播，并将永远流传下去。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669413"
-  },
-  {
-    "post": "Financial_Express/3669412",
-    "datetime": "2026-12-02T01:15:42+00:00",
-    "views": "39",
-    "text": "人民币兑美元中间价报 6.7079，较上日调低 10 点\n人民币兑美元中间价报 6.7079，较上日调低 10 点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669412"
-  },
-  {
-    "post": "Financial_Express/3669410",
-    "datetime": "2026-12-02T01:15:23+00:00",
-    "views": "40",
-    "text": "无直 2 舰载无人直升机亮相中国航展\n海军无直-2 无人机亮相本届航展海军静态展示区。这是这款无人机首次亮相中国航展。海军无直-2 无人机是我国自主研制的首型舰载无人直升机，主要伴随水面舰艇编队，遂行综合侦察、警戒探测、通信中继等任务。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669410"
-  },
-  {
-    "post": "Financial_Express/3669411",
-    "datetime": "2026-12-02T01:15:23+00:00",
-    "views": "40",
-    "text": "人民币兑美元中间价报 6.7079 元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669411"
-  },
-  {
-    "post": "Financial_Express/3669409",
-    "datetime": "2026-12-02T01:15:22+00:00",
-    "views": "40",
-    "text": "恒指期货日盘开盘跌 0.88%，报 22618.69 点，低水 182.20 点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669409"
-  },
-  {
-    "post": "Financial_Express/3669408",
-    "datetime": "2026-12-02T01:15:04+00:00",
-    "views": "40",
-    "text": "财政部将于 12 月 9 日在香港发行 90 亿元人民币国债。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669408"
-  },
-  {
-    "post": "Financial_Express/3669407",
-    "datetime": "2026-12-02T01:15:02+00:00",
-    "views": "40",
-    "text": "对冲基金经理比尔·阿克曼发文纪念巴菲特：沃伦·巴菲特是我生命中第二重要的人。在这里排第二可不是安慰奖，因为排第一的那个人，是我之所以存在的原因。沃伦在许多方面都是一位巨人。我感谢他的话语、建议，以及他树立的诸多榜样，也感谢我有那么几次机会，能真正与他共度时光。他用自己的智慧和为股东带来的回报，让数百万人受益，但最重要的是，他为人处世的原则也让无数人受益。这些原则在社交媒体上不断被传播，并将永远流传下去。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669407"
-  },
-  {
-    "post": "Financial_Express/3669406",
-    "datetime": "2026-12-02T01:12:22+00:00",
-    "views": "73",
-    "text": "爱迪特：未来不排除对产品销售价格进行调整\n金十数据 12 月 2 日讯，爱迪特近日在分析师会议上表示，价格上公司结合上游原料成本、行业供给格局以及市场竞争情况，已对部分瓷块产品实施价格调整，氧化锆瓷块产品价格受行业供需格局、原材料成本、市场竞争环境等多重因素综合影响。未来不排除受原料成本影响，对产品销售价格进行调整。公司正在积极推进 Ultra 替换 Pro 的进程，切换进展顺利，下游客户反馈良好，普遍认为产品确有升级。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669406"
-  },
-  {
-    "post": "Financial_Express/3669405",
-    "datetime": "2026-12-02T01:11:22+00:00",
-    "views": "75",
-    "text": "MSCI 亚太指数涨超 1%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669405"
-  },
-  {
-    "post": "Financial_Express/3669404",
-    "datetime": "2026-12-02T01:11:02+00:00",
-    "views": "74",
-    "text": "日元跌破 160 关口 日本财务大臣称必要时将对汇市果断出手\n日本财务大臣片山皋月表示，财务省在必要时对汇市采取果断行动的立场没有改变。“我们的立场没有改变。如果形势需要，我们将采取果断行动，”片山皋月周三对记者表示。此前，日元跌至 7 月日本与美国联手干预汇市以支撑日元以来的最低水平。片山皋月发表上述讲话时，日元兑美元汇率在 160.80 附近。隔夜，日元自 7 月日美联合干预以来首次跌破备受关注的 1 美元兑 160 日元关口，令交易员对当局可能再次出手干预保持高度警惕。此轮日元走弱发生在美国经济数据强于预期之后。相关数据强化了市场对美联储下周加息的预期。即使日本央行本月晚些时候更接近加息，美日利差仍可能维持在较大水平。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669404"
-  },
-  {
-    "post": "Financial_Express/3669403",
-    "datetime": "2026-12-02T01:10:22+00:00",
-    "views": "74",
-    "text": "黄仁勋出席听证会：神情严肃通过安检，面对记者提问沉默\n12 月 1 日，英伟达首席执行官黄仁勋在美国国会接受两个众议院委员会的闭门质询。在事先准备好的开场声明中，黄仁勋否认英伟达对美国国家安全构成威胁。黄仁勋坦言在个人生活中犯下严重错误，他希望家人走出伤害并称正在努力弥补。据悉，听证会现场可能会进行长达数小时、被称为“谋杀式盘问”的高强度质询。据报道，黄仁勋预计接受 4 名议员质询问答过程将形成文字记录。（新京报）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669403"
-  },
-  {
-    "post": "Financial_Express/3669402",
-    "datetime": "2026-12-02T01:10:02+00:00",
-    "views": "74",
-    "text": "三井物产将支付约 350 亿日元增持巴西天然气分销公司股份。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669402"
-  },
-  {
-    "post": "Financial_Express/3669401",
-    "datetime": "2026-12-02T01:09:22+00:00",
-    "views": "75",
-    "text": "北方最大蛋业全产业链项目落地天津滨海新区\n 据天津日报，近日，天津滨海建投集团与正大集团签署合作框架协议，标志着中国北方最大的现代化、智能化蛋业全产业链项目——天津滨海正大 530 万羽智慧全链蛋业产业园项目落地滨海新区，建成后将成为全国领先的蛋鸡全产业链示范基地，填补天津市大型高端畜禽养殖项目空白。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669401"
-  },
-  {
-    "post": "Financial_Express/3669400",
-    "datetime": "2026-12-02T01:08:42+00:00",
-    "views": "74",
-    "text": "白银连续主力合约日内跌 2%，现报 10025.00 元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669400"
-  },
-  {
-    "post": "Financial_Express/3669399",
-    "datetime": "2026-12-02T01:08:02+00:00",
-    "views": "74",
-    "text": "果栗智造 IPO 辅导状态变更为“辅导验收”\n证监会网站显示，果栗智造（上海）技术股份有限公司 IPO 辅导状态近日完成更新，由此前的“辅导备案”变更为“辅导验收”。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669399"
-  },
-  {
-    "post": "Financial_Express/3669397",
-    "datetime": "2026-12-02T01:07:43+00:00",
-    "views": "72",
-    "text": "桥水创始人达利欧悼念巴菲特：伟大而善良的人\n金十数据 12 月 2 日讯，当地时间 12 月 1 日，美国桥水投资公司创始人瑞·达利欧在社交平台发文悼念巴菲特：“我无法让今天就这样过去，而不表达我在理智上和情感上对巴菲特的离去深感悲痛。他是一位伟大而善良的人，在最重要的方面都取得了成功。虽然人无完人，但沃伦堪称品质无与伦比的表率。我会怀念他，并珍藏对他的记忆和他那些我将永存心中的原则。”",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669397"
-  },
-  {
-    "post": "Financial_Express/3669398",
-    "datetime": "2026-12-02T01:07:43+00:00",
-    "views": "72",
-    "text": "现货黄金失守 3580 美元/盎司，日内跌 0.75%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669398"
-  },
-  {
-    "post": "Financial_Express/3669396",
-    "datetime": "2026-12-02T01:07:42+00:00",
-    "views": "71",
-    "text": "航行警告：黄海部分水域有火箭残骸掉落\n金十数据 12 月 2 日讯，据中国海事局网站消息，青岛海事局发布航行警告，12 月 2 日 17 时至 20 时 20 分，黄海部分水域有火箭残骸掉落，禁止驶入。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669396"
-  },
-  {
-    "post": "Financial_Express/3669395",
-    "datetime": "2026-12-02T01:07:22+00:00",
-    "views": "71",
-    "text": "纽约期银日内跌 1%，现报 42.84 美元/盎司。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669395"
-  },
-  {
-    "post": "Financial_Express/3669394",
-    "datetime": "2026-12-02T01:06:23+00:00",
-    "views": "71",
-    "text": "桥水创始人达利欧发文悼念巴菲特\n当地时间 12 月 1 日，美国桥水投资公司创始人瑞·达利欧在社交平台发文悼念巴菲特：“我无法让今天就这样过去，而不表达我在理智上和情感上对沃伦·巴菲特的离去深感悲痛。他是一位伟大而善良的人，在最重要的方面都取得了成功。虽然人无完人，但沃伦堪称品质无与伦比的表率。我会怀念他，并珍藏对他的记忆和他那些我将永存心中的原则。”",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669394"
-  },
-  {
-    "post": "Financial_Express/3669393",
-    "datetime": "2026-12-02T01:06:22+00:00",
-    "views": "70",
-    "text": "航行警告：黄海部分水域有火箭残骸掉落\n据中国海事局网站消息，青岛海事局发布航行警告，12 月 2 日 17 时至 20 时 20 分，黄海部分水域有火箭残骸掉落，禁止驶入。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669393"
   }
 ]
