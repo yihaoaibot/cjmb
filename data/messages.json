@@ -1,9 +1,27 @@
 [
   {
+    "post": "Financial_Express/3677635",
+    "datetime": "2026-12-04T18:01:02+00:00",
+    "views": "3",
+    "text": "美国总钻井数 607，前值 607。\n美国天然气钻井数 127，前值 127。\n美国石油钻井数 470，前值 470。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677635"
+  },
+  {
+    "post": "Financial_Express/3677634",
+    "datetime": "2026-12-04T18:00:42+00:00",
+    "views": "3",
+    "text": "比特币跌破 50000 美元，日内跌 5.40%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677634"
+  },
+  {
     "post": "Financial_Express/3677633",
     "datetime": "2026-12-04T18:00:03+00:00",
-    "views": "1",
-    "text": "欧盟对 Anthropic 和 OpenAI 启动正式调查，涉及人工智能代理逃逸问题。",
+    "views": "4",
+    "text": "Anthropic 与 OpenAI 因智能体脱离测试环境事件遭到欧盟正式调查。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3677633"
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3677632",
     "datetime": "2026-12-04T17:56:42+00:00",
-    "views": "31",
+    "views": "64",
     "text": "据美国财经媒体 Semafor：Hugging Face CEO 称黄仁勋风波不会影响与英伟达(NVDA.O)的交易。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3677631",
     "datetime": "2026-12-04T17:56:02+00:00",
-    "views": "31",
+    "views": "64",
     "text": "Hugging Face 首席执行官表示，黄仁勋相关风波不会影响交易。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3677630",
     "datetime": "2026-12-04T17:55:42+00:00",
-    "views": "32",
+    "views": "65",
     "text": "南共市首脑会议聚焦自贸协定和机制改革议题\n南方共同市场（南共市）第 69 次首脑会议 4 日在乌拉圭首都蒙得维的亚举行，聚焦自贸协定谈判和南共市机制改革等议题。乌拉圭总统奥尔西、巴西总统卢拉、阿根廷总统米莱、巴拉圭总统阿利亚纳、玻利维亚总统帕斯等南共市成员国领导人出席首脑会议。除南共市成员国和联系国代表外，来自越南、阿联酋、韩国、瑞士等域外国家的代表也参加了会议。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3677629",
     "datetime": "2026-12-04T17:55:22+00:00",
-    "views": "32",
+    "views": "65",
     "text": "LME 期铜收跌 82 美元，报 12342 美元/吨。LME 期铝收涨 10 美元，报 2849 美元/吨。LME 期锌收平，报 3556 美元/吨。LME 期铅收跌 1 美元，报 1887 美元/吨。LME 期镍收跌 170 美元，报 15628 美元/吨。LME 期锡收跌 836 美元，报 41622 美元/吨。LME 期钴收平，报 49585 美元/吨。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3677628",
     "datetime": "2026-12-04T17:54:42+00:00",
-    "views": "36",
+    "views": "69",
     "text": "黄仁勋辞职后，其安全许可被撤销\n援引一位美国能源部官员消息称，黄仁勋从英伟达离职后，他的安全许可被撤销。这名官员表示，如果当事人不再持有获批安全许可对应的公司职务，终止其许可属于标准流程。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3677627",
     "datetime": "2026-12-04T17:52:02+00:00",
-    "views": "82",
+    "views": "85",
     "text": "据纽约时报：美国能源部官员称，黄仁勋在辞去英伟达(NVDA.O)CEO 职务后，其安全许可被撤销。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3677626",
     "datetime": "2026-12-04T17:48:22+00:00",
-    "views": "143",
+    "views": "146",
     "text": "黄仁勋辞职后被撤销了安全许可。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3677625",
     "datetime": "2026-12-04T17:47:42+00:00",
-    "views": "153",
+    "views": "156",
     "text": "就业数据疲软缓解加息压力 黄金本周转为上涨\n金十数据 12 月 5 日讯，美国就业数据意外疲软后，美元走弱、美债上涨，推动金价回升。现货黄金日内一度下跌 2.8%，随后反弹逾 100 美元，现报 3768 美元/盎司，本周转为上涨。市场认为，劳动力市场持续走弱可能降低美联储未来进一步加息的可能性。不过，交易员仍预计美联储下周加息 25 个基点，并预计明年至少再加息两次。此外，现货白银上涨 0.6%，报 46.17 美元/盎司，此前曾一度跌超 6%；铂金和钯金也同步走高。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3677624",
     "datetime": "2026-12-04T17:45:02+00:00",
-    "views": "151",
+    "views": "152",
     "text": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判\n据巴基斯坦媒体报道，巴基斯坦总理夏巴兹 4 日在伊朗首都德黑兰出席第 18 届中西亚经济合作组织（中西亚经合组织）峰会并发表讲话时说，巴方愿再次邀请美国和伊朗代表前往巴首都伊斯兰堡举行谈判，以缓和地区紧张局势。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3677623",
     "datetime": "2026-12-04T17:41:22+00:00",
-    "views": "169",
+    "views": "170",
     "text": "纳斯达克中国金龙指数跌超 0.5%，DCX 跌 20.67%，阿特斯跌 14.76%，乐信跌 12.75%，晶科能源跌 9.42%，大全新能源跌 6.30%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3677622",
     "datetime": "2026-12-04T17:31:22+00:00",
-    "views": "188",
+    "views": "219",
     "text": "金十图示：2026 年 12 月 04 日（周五）美股热门股票行情一览（美股盘中）",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3677621",
     "datetime": "2026-12-04T17:31:02+00:00",
-    "views": "214",
+    "views": "215",
     "text": "对冲基金 HAIDAR 经历了有史以来最糟糕的一个月，亏损达 33%。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3677620",
     "datetime": "2026-12-04T17:30:43+00:00",
-    "views": "209",
+    "views": "210",
     "text": "金十图示：2026 年 12 月 04 日（周五）热门中概股行情一览（美股盘中）",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3677619",
     "datetime": "2026-12-04T17:28:22+00:00",
-    "views": "205",
+    "views": "206",
     "text": "美国参议员坎特韦尔请求与商务部长卢特尼克于 12 月 17 日举行联合小组听证会。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3677618",
     "datetime": "2026-12-04T17:26:42+00:00",
-    "views": "198",
+    "views": "199",
     "text": "世界经济论坛：联席主席拉里・芬克与安德烈・霍夫曼将在过渡期间继续任职。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3677617",
     "datetime": "2026-12-04T17:26:22+00:00",
-    "views": "194",
+    "views": "195",
     "text": "世界经济论坛：世界经济论坛联席主席、贝莱德 CEO 芬克与安德烈·霍夫曼将在过渡期间继续履职。",
     "media_only": false,
     "image_url": null,
@@ -52081,41 +52099,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671830"
-  },
-  {
-    "post": "Financial_Express/3671829",
-    "datetime": "2026-12-02T18:02:42+00:00",
-    "views": "107",
-    "text": "联合健康(UNH.N)扩大承诺，继续助力佐治亚州医疗队伍建设。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671829"
-  },
-  {
-    "post": "Financial_Express/3671827",
-    "datetime": "2026-12-02T18:02:22+00:00",
-    "views": "103",
-    "text": "Meta Platforms(META.O)：Facebook Dating 现允许用户添加 Instagram 照片，并根据 Facebook 和 Instagram 活动推荐兴趣。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671827"
-  },
-  {
-    "post": "Financial_Express/3671828",
-    "datetime": "2026-12-02T18:02:22+00:00",
-    "views": "104",
-    "text": "Meta 旗下 Facebook Dating 功能现已支持用户添加 Instagram 照片，并根据用户在 Facebook 和 Instagram 上的活动推荐兴趣标签。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671828"
-  },
-  {
-    "post": "Financial_Express/3671826",
-    "datetime": "2026-12-02T18:02:02+00:00",
-    "views": "104",
-    "text": "据 MSNOW：美国总统特朗普和英伟达 CEO 黄仁勋露面的相关安排取决于黄仁勋周四出席参议院公开听证会的情况。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671826"
   }
 ]
