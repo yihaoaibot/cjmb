@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3675451",
+    "datetime": "2026-12-04T03:26:02+00:00",
+    "views": "12",
+    "text": "印尼盾兑美元汇率跌至历史新低。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675451"
+  },
+  {
+    "post": "Financial_Express/3675450",
+    "datetime": "2026-12-04T03:25:02+00:00",
+    "views": "50",
+    "text": "MiniMax 最新模型 M4 利用华为昇腾、平头哥芯片训练\nMiniMax 发布新一代大参数旗舰模型 M4，总参数量达 2.74 万亿，单 Token 激活参数量为 660 亿，支持百万 Token 上下文。国内 API 定价为每百万 Token 输入 5 元、输出 20 元，缓存读取 0.3 元。官方称，M4 是其迄今训练过的最智能模型，处于国内模型和开源模型的智能前沿。值得注意的是，MiniMax 公开了 M4 在算力适配方面的情况，官方表示，M4 在预训练、强化学习和推理等研发环节撞到了多个芯片的功耗墙，但通过架构设计，M4 实现能够充分利用国产芯片，包括华为 950DT 和平头哥真武 M890 超节点。MiniMax 披露，在输出速度为 100 TPS 的情况下，部署于华为 950DT 上的 M4，吞吐量是部署于英伟达最先进的 GB300 上的 Kimi-K3.1 的 3 倍，而华为 950DT 的 HBM 容量和算力分别约为 GB300 的 50%和 13%，模型架构带来的吞吐优势，有助于以更低成本、大规模推进强化学习后训练。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675450"
+  },
+  {
+    "post": "Financial_Express/3675449",
+    "datetime": "2026-12-04T03:24:42+00:00",
+    "views": "53",
+    "text": "富时中国 A50 指数期货快速下挫，盘中跌超 1%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3675449"
+  },
+  {
     "post": "Financial_Express/3675448",
     "datetime": "2026-12-04T03:24:22+00:00",
-    "views": "4",
+    "views": "55",
     "text": "A 股低空经济板块震荡走弱，安邦护卫跌停，*ST 航图跌超 11%，光智科技、瑞可达、上海洗霸、高凌信息、北纬科技等跟跌。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3675447",
     "datetime": "2026-12-04T03:24:02+00:00",
-    "views": "7",
+    "views": "54",
     "text": "低空经济板块震荡走弱，安邦护卫跌停\n低空经济板块震荡走弱，安邦护卫跌停，*ST 航图跌超 11%，光智科技、瑞可达、上海洗霸、高凌信息、北纬科技等跟跌。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3675446",
     "datetime": "2026-12-04T03:22:43+00:00",
-    "views": "17",
+    "views": "61",
     "text": "澳大利亚悉尼西南部发生枪击事件 致 1 人死亡\n当地时间 12 月 4 日，澳大利亚悉尼西南部一家酒吧发生枪击事件，造成一名男子死亡。警方消息人士透露，“这可能是一起针对特定目标的袭击”。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3675445",
     "datetime": "2026-12-04T03:22:22+00:00",
-    "views": "53",
+    "views": "97",
     "text": "纳指期货跌超 2%，标普 500 指数期货跌超 1%，道指期货跌近 0.5%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3675444",
     "datetime": "2026-12-04T03:21:40+00:00",
-    "views": "50",
+    "views": "93",
     "text": "纳斯达克 100 指数期货跌超 2%，标普 500 指数期货跌 1.02%，道琼斯指数期货跌 0.46%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3675442",
     "datetime": "2026-12-04T03:21:39+00:00",
-    "views": "50",
+    "views": "92",
     "text": "A 股部分宽基 ETF 成交放量，中证 500ETF 南方（510500）、创业板 ETF 广发（159952）目前成交已超昨日全天，创业板 ETF 易方达（159915）、中证 1000ETF 南方（512100）成交均明显放量。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3675443",
     "datetime": "2026-12-04T03:21:39+00:00",
-    "views": "50",
+    "views": "92",
     "text": "锡连续主力合约日内跌 4%，现报 313010.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3675441",
     "datetime": "2026-12-04T03:21:38+00:00",
-    "views": "50",
+    "views": "91",
     "text": "现货白银日内下跌 3.00%，现报 44.54 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3675439",
     "datetime": "2026-12-04T03:21:34+00:00",
-    "views": "49",
+    "views": "88",
     "text": "纳斯达克指数期货跌 2.00%，现报 27102.500 点；道琼斯指数期货跌 0.46%，现报 51003.200 点；标普 500 指数期货跌 1.02%，现报 7340.227 点。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3675440",
     "datetime": "2026-12-04T03:21:34+00:00",
-    "views": "49",
+    "views": "89",
     "text": "深证成指跌 2.00%，现报 10813.982 点；上证指数跌 1.18%，现报 3620.863 点；创业板指跌 2.51%，现报 2402.719 点。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3675436",
     "datetime": "2026-12-04T03:21:33+00:00",
-    "views": "47",
+    "views": "56",
     "text": "标普 500 指数期货跌 1.00%，现报 7341.335 点；道琼斯指数期货跌 0.45%，现报 51005.590 点；纳斯达克指数期货跌 1.92%，现报 27124.252 点。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3675437",
     "datetime": "2026-12-04T03:21:33+00:00",
-    "views": "48",
+    "views": "87",
     "text": "部分宽基 ETF 成交放量，中证 500ETF 南方（510500）、创业板 ETF 广发（159952）目前成交已超昨日全天，创业板 ETF 易方达（159915）、中证 1000ETF 南方（512100）成交均明显放量。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3675438",
     "datetime": "2026-12-04T03:21:33+00:00",
-    "views": "48",
+    "views": "87",
     "text": "中证 1000 指数期货连续主力合约日内跌 3%，现报 6105.60 点。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3675433",
     "datetime": "2026-12-04T03:21:26+00:00",
-    "views": "47",
+    "views": "54",
     "text": "苯乙烯连续主力合约日内跌 3%，现报 8526.00 元。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3675434",
     "datetime": "2026-12-04T03:21:26+00:00",
-    "views": "47",
+    "views": "54",
     "text": "沪深 300 指数下跌 1%至 4,019.02 点。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3675435",
     "datetime": "2026-12-04T03:21:26+00:00",
-    "views": "47",
+    "views": "54",
     "text": "韩国 KOSPI 指数跌幅扩大至 2%，现报 5408.15 点。个股方面，三星电子跌超 2%，SK 海力士跌超 1%。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +182,7 @@
   {
     "post": "Financial_Express/3675432",
     "datetime": "2026-12-04T03:21:25+00:00",
-    "views": "48",
+    "views": "54",
     "text": "上证指数跌 1.02%，现报 3626.825 点；深证成指跌 1.68%，现报 10850.024 点；创业板指跌 2.07%，现报 2413.406 点。",
     "media_only": false,
     "image_url": null,
@@ -51568,23 +51595,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3669703"
-  },
-  {
-    "post": "Financial_Express/3669702",
-    "datetime": "2026-12-02T03:26:02+00:00",
-    "views": "64",
-    "text": "2026 专精特新中小企业发展大会在山东济南举行\n12 月 2 日至 3 日，2026“专精特新中小企业发展大会”在山东济南举行，这是该大会创办 5 年来首次落地北方省份。本次大会聚焦“专精特新 智领未来”主题，由山东省工业和信息化厅、济南市人民政府主办，来自全国各省（市、区）的专精特新企业代表及服务机构齐聚山东，共同探讨专精特新企业的培育良方。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669702"
-  },
-  {
-    "post": "Financial_Express/3669701",
-    "datetime": "2026-12-02T03:25:22+00:00",
-    "views": "65",
-    "text": "南向资金净买入额达 50 亿港元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3669701"
   }
 ]
