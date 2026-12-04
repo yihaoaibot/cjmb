@@ -1,5 +1,14 @@
 [
   {
+    "post": "Financial_Express/3677632",
+    "datetime": "2026-12-04T17:56:42+00:00",
+    "views": "1",
+    "text": "据美国财经媒体 Semafor：Hugging Face CEO 称黄仁勋风波不会影响与英伟达(NVDA.O)的交易。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3677632"
+  },
+  {
     "post": "Financial_Express/3677631",
     "datetime": "2026-12-04T17:56:02+00:00",
     "views": "1",
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3677629",
     "datetime": "2026-12-04T17:55:22+00:00",
-    "views": "1",
+    "views": "31",
     "text": "LME 期铜收跌 82 美元，报 12342 美元/吨。LME 期铝收涨 10 美元，报 2849 美元/吨。LME 期锌收平，报 3556 美元/吨。LME 期铅收跌 1 美元，报 1887 美元/吨。LME 期镍收跌 170 美元，报 15628 美元/吨。LME 期锡收跌 836 美元，报 41622 美元/吨。LME 期钴收平，报 49585 美元/吨。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3677628",
     "datetime": "2026-12-04T17:54:42+00:00",
-    "views": "5",
+    "views": "35",
     "text": "黄仁勋辞职后，其安全许可被撤销\n援引一位美国能源部官员消息称，黄仁勋从英伟达离职后，他的安全许可被撤销。这名官员表示，如果当事人不再持有获批安全许可对应的公司职务，终止其许可属于标准流程。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3677627",
     "datetime": "2026-12-04T17:52:02+00:00",
-    "views": "51",
+    "views": "81",
     "text": "据纽约时报：美国能源部官员称，黄仁勋在辞去英伟达(NVDA.O)CEO 职务后，其安全许可被撤销。",
     "media_only": false,
     "image_url": null,
@@ -52108,32 +52117,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3671825"
-  },
-  {
-    "post": "Financial_Express/3671823",
-    "datetime": "2026-12-02T17:58:42+00:00",
-    "views": "98",
-    "text": "据 MSNOW：特朗普与黄仁勋的同台亮相计划尚未敲定。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671823"
-  },
-  {
-    "post": "Financial_Express/3671824",
-    "datetime": "2026-12-02T17:58:42+00:00",
-    "views": "101",
-    "text": "加州总检察长邦塔：诉讼要求对卡尔希寻求禁令救济、民事罚款、追缴违法所得及赔偿。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671824"
-  },
-  {
-    "post": "Financial_Express/3671822",
-    "datetime": "2026-12-02T17:58:02+00:00",
-    "views": "94",
-    "text": "加州总检察长邦塔：对 Kalshi 提起诉讼，指控其运营非法体育博彩平台。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3671822"
   }
 ]
