@@ -1,8 +1,80 @@
 [
   {
+    "post": "Financial_Express/3679991",
+    "datetime": "2026-12-07T03:40:03+00:00",
+    "views": "1",
+    "text": "印度汽车经销商协会联合会（FADA）：短期信号指向下行；2026 年 12 月市场情绪谨慎。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679991"
+  },
+  {
+    "post": "Financial_Express/3679990",
+    "datetime": "2026-12-07T03:40:02+00:00",
+    "views": "1",
+    "text": "印度汽车经销商协会联盟（FADA）：近期信号指向下行；对 2026 年 12 月的情绪持谨慎态度。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679990"
+  },
+  {
+    "post": "Financial_Express/3679989",
+    "datetime": "2026-12-07T03:39:43+00:00",
+    "views": "2",
+    "text": "腾讯云发布关于 kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型下线及切换升级的通知\n腾讯云发布通知： 随着模型版本升级与迭代，大模型服务平台 TokenHub、智能体开发平台 ADP、云开发 CloudBase 将下线 kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型，届时不再提供上述模型的接入服务。为确保您的业务平稳运行，请您重点关注以下指引： 一、下线时间及范围下线时间：北京时间 2027 年 1 月 7 日 00:00:00 起。下线模型： kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型（model 参数值：kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed）。涉及平台：大模型服务平台 TokenHub、智能体开发平台 ADP、云开发 CloudBase 。二、推荐迁移方案建议您在下线前迁移至 Kimi 系列新版模型，并更新代码或应用配置中的模型。不同模型的效果、价格及适用范围可能不同，请您提前完成业务验证，并确认相关计费规则。详见计费文档：模型价格、Token Plan 企业版积分抵扣规则、Token Plan 个人版积分抵扣规则 。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679989"
+  },
+  {
+    "post": "Financial_Express/3679988",
+    "datetime": "2026-12-07T03:39:42+00:00",
+    "views": "2",
+    "text": "印度汽车经销商协会联盟（FADA）：需求增长现已呈结构性，已融入日常购买，而非季节性的短暂高峰。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679988"
+  },
+  {
+    "post": "Financial_Express/3679987",
+    "datetime": "2026-12-07T03:39:22+00:00",
+    "views": "3",
+    "text": "印度汽车经销商协会联合会（FADA）：需求增长现已呈现结构性特征，已融入日常购买行为，而非季节性的短暂高峰。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679987"
+  },
+  {
+    "post": "Financial_Express/3679986",
+    "datetime": "2026-12-07T03:39:03+00:00",
+    "views": "4",
+    "text": "阿布扎比国家石油公司旗下 XRG 与 MidOcean 就联合收购 Santos 进行洽谈。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679986"
+  },
+  {
+    "post": "Financial_Express/3679985",
+    "datetime": "2026-12-07T03:39:02+00:00",
+    "views": "4",
+    "text": "印度 11 月乘用车零售量 473,673 辆。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679985"
+  },
+  {
+    "post": "Financial_Express/3679984",
+    "datetime": "2026-12-07T03:38:42+00:00",
+    "views": "4",
+    "text": "印度 11 月商用车零售销量为 99,769 辆。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3679984"
+  },
+  {
     "post": "Financial_Express/3679983",
     "datetime": "2026-12-07T03:38:22+00:00",
-    "views": "1",
+    "views": "34",
     "text": "印度汽车经销商协会联盟（FADA）：11 月商用车零售销量同比增长 3.47%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +83,7 @@
   {
     "post": "Financial_Express/3679982",
     "datetime": "2026-12-07T03:38:03+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会联合会（FADA）：印度 11 月整体零售销售同比增长 21.23%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +92,7 @@
   {
     "post": "Financial_Express/3679981",
     "datetime": "2026-12-07T03:38:02+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会（FADA）：11 月份乘用车零售销量同比增长 10.74%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +101,7 @@
   {
     "post": "Financial_Express/3679979",
     "datetime": "2026-12-07T03:37:43+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会联盟（FADA）：11 月整体汽车零售销量同比增长 21.23%；11 月乘用车零售销量同比增长 10.74%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +110,7 @@
   {
     "post": "Financial_Express/3679980",
     "datetime": "2026-12-07T03:37:43+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会联合会（FADA）：印度 11 月商用车零售销量同比增长 3.47%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +119,7 @@
   {
     "post": "Financial_Express/3679978",
     "datetime": "2026-12-07T03:37:22+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会联合会（FADA）：印度 11 月汽车总零售销量同比增长 21.23%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +128,7 @@
   {
     "post": "Financial_Express/3679977",
     "datetime": "2026-12-07T03:37:03+00:00",
-    "views": "2",
+    "views": "34",
     "text": "印度汽车经销商协会联合会：印度 11 月两轮车零售销量同比增长 28.03%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +137,7 @@
   {
     "post": "Financial_Express/3679976",
     "datetime": "2026-12-07T03:37:02+00:00",
-    "views": "2",
+    "views": "34",
     "text": "野村：美国国债收益率回升或反映市场重新评估非农就业数据\n野村控股表示，美国国债收益率周一小幅回升，可能表明交易员正在重新评估最新非农就业数据的影响。野村驻悉尼策略师 Andrew Ticehurst 表示：“市场可能正在重新审视非农就业数据”。“非农就业人数意外下降，而且此前数据也遭下修，数据公布后，美债收益率下跌幅度相当大。”。“但家庭调查显示，失业率和就业不足率均有所下降，并且包括首次申领失业救济人数和 ISM 指数在内的一系列美国经济数据表明，美国经济增长势头良好”。野村美国研究团队预计，美联储将在 12 月、1 月和 3 月分别加息 25 个基点。“非农就业报告或许降低了美联储 12 月大幅加息 50 个基点的可能性，但美联储要让通胀回归目标水平，显然仍有大量工作要做”。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +146,7 @@
   {
     "post": "Financial_Express/3679974",
     "datetime": "2026-12-07T03:36:03+00:00",
-    "views": "33",
+    "views": "34",
     "text": "Meta 在澳大利亚移除了超过 153 万个 16 岁以下账户。",
     "media_only": false,
     "image_url": null,
@@ -83,8 +155,8 @@
   {
     "post": "Financial_Express/3679975",
     "datetime": "2026-12-07T03:36:03+00:00",
-    "views": "33",
-    "text": "Anthropic 首席执行官阿莫代伊：出于就业风险考虑，人工智能的部署可能需要放缓。\n💩1🤡1",
+    "views": "64",
+    "text": "Anthropic 首席执行官阿莫代伊：出于就业风险考虑，人工智能的部署可能需要放缓。\n🤡2💩1",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3679975"
@@ -92,7 +164,7 @@
   {
     "post": "Financial_Express/3679973",
     "datetime": "2026-12-07T03:35:42+00:00",
-    "views": "33",
+    "views": "34",
     "text": "兆易创新：将展出基于 GD32E535 系列 MCU 及 GD30TB6304 等新品的应用方案\n金十数据 12 月 7 日讯，12 月 11 日，由电子发烧友主办的 2026 物理 AI/电机控制技术创新论坛将在深圳益田威斯汀酒店举行。届时，兆易创新将亮相电机控制先进技术论坛，通过主题演讲与现场展示，全面呈现 GD32 MCU 及模拟产品在电机控制领域的技术创新与应用实践。其中，基于 GD32E535 系列 MCU 及 GD30TB6304 等新品的应用方案将于本次论坛首次展出。围绕智慧家电、机器人等多元应用场景，兆易创新将分享从核心控制到电机驱动的技术成果，助力电机控制系统向高性能、高能效、高集成方向发展。",
     "media_only": false,
     "image_url": null,
@@ -16180,23 +16252,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3678184"
-  },
-  {
-    "post": "Financial_Express/3678183",
-    "datetime": "2026-12-05T03:40:22+00:00",
-    "views": "143",
-    "text": "突然集体掉头！对冲基金原油多头，创四个月最快增仓\n布伦特与 WTI 原油合计净多头头寸达到 243370 手合约，创下四周新高。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3678183"
-  },
-  {
-    "post": "Financial_Express/3678182",
-    "datetime": "2026-12-05T03:39:42+00:00",
-    "views": "142",
-    "text": "《2026 年雄安新区人才需求目录》今天发布\n今天（12 月 5 日），《2026 年雄安新区人才需求目录》在河北雄安发布。《目录》是人力资源社会保障部支持雄安新区建设发展的重点项目，由河北省人力资源和社会保障厅、雄安新区管理委员会共同编制，主要围绕雄安新区高质量建设、高水平管理、高质量疏解发展并举的人才需求，聚焦疏解承接、高端高新产业、城市管理服务等重点领域，对 1200 多家重点单位 2.7 万余条人才需求信息进行梳理分析，归纳提炼了人工智能工程技术人员、大数据工程技术人员、机器人工程技术人员、航空产品试验与飞行试验工程技术人员、水文水资源工程技术人员等 500 多类需求岗位。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3678182"
   }
 ]
