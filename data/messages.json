@@ -1,9 +1,63 @@
 [
   {
+    "post": "Financial_Express/3688476",
+    "datetime": "2026-12-09T21:13:42+00:00",
+    "views": "11",
+    "text": "据美国证券交易委员会文件显示，微软股东在 2026 年年度股东大会上否决了关于分离董事会主席与首席执行官职务的提案。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688476"
+  },
+  {
+    "post": "Financial_Express/3688477",
+    "datetime": "2026-12-09T21:13:42+00:00",
+    "views": "11",
+    "text": "美国司法部长布兰奇就地铁犯罪应对问题致信马姆达尼。布兰奇表示，纽约州州长霍楚尔的国民警卫队计划力度不足。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688477"
+  },
+  {
+    "post": "Financial_Express/3688475",
+    "datetime": "2026-12-09T21:13:22+00:00",
+    "views": "13",
+    "text": "据纽约时报：美国司法部长布兰奇表示，纽约州州长霍楚尔的国民警卫队计划力度不足。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688475"
+  },
+  {
+    "post": "Financial_Express/3688474",
+    "datetime": "2026-12-09T21:13:02+00:00",
+    "views": "15",
+    "text": "微软：2026 年年度股东大会股东否决关于在冲突热点地区开展数据运营的提案。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688474"
+  },
+  {
+    "post": "Financial_Express/3688473",
+    "datetime": "2026-12-09T21:12:43+00:00",
+    "views": "17",
+    "text": "微软：股东在 2026 年年度股东大会上批准了关于高管薪酬的咨询性投票。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688473"
+  },
+  {
+    "post": "Financial_Express/3688472",
+    "datetime": "2026-12-09T21:12:42+00:00",
+    "views": "17",
+    "text": "据纽约时报：美国司法部长布兰奇就地铁犯罪应对问题致信马姆达尼。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3688472"
+  },
+  {
     "post": "Financial_Express/3688471",
     "datetime": "2026-12-09T21:12:02+00:00",
-    "views": "3",
-    "text": "CoreWeave 扣除折扣和费用后的净收益约为 29.6 亿美元。",
+    "views": "20",
+    "text": "CoreWeave 完成认股权证及 700 万股股票发行，扣除折扣及相关费用后，净募资约 29.6 亿美元。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3688471"
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3688469",
     "datetime": "2026-12-09T21:11:22+00:00",
-    "views": "6",
+    "views": "20",
     "text": "Coreweave(CRWV.O)推进认股权证及 700 万股股票的发行计划。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3688468",
     "datetime": "2026-12-09T21:10:22+00:00",
-    "views": "16",
+    "views": "54",
     "text": "OpenAI：ChatGPT 单次查询的耗电量中位数为 0.33 瓦时，耗水量中位数为 0.002 毫升。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3688465",
     "datetime": "2026-12-09T21:08:42+00:00",
-    "views": "52",
+    "views": "55",
     "text": "Adobe(ADBE.O)盘后股价跌超 7%，因营收预测低于预期。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3688466",
     "datetime": "2026-12-09T21:08:42+00:00",
-    "views": "52",
+    "views": "56",
     "text": "蓝色起源计划明年发射新格伦火箭逾 20 次 客户订单积压超 300 亿美元\n蓝色起源（Blue Origin）首席执行官表示，公司计划于明年发射新格伦（New Glenn）火箭逾 20 次，目前客户订单积压金额超过 300 亿美元。公司称，新格伦火箭下一次发射计划于明年 1 月进行，进展符合预期。此外，新建发射台建成后，每年可支持多达 40 次发射。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3688464",
     "datetime": "2026-12-09T21:08:22+00:00",
-    "views": "53",
+    "views": "56",
     "text": "惠誉评级：拉美保险业展望中性；展望恶化。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3688463",
     "datetime": "2026-12-09T21:08:02+00:00",
-    "views": "55",
+    "views": "58",
     "text": "Anthropic 在 Messages API 推出 Async 工具。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3688461",
     "datetime": "2026-12-09T21:07:22+00:00",
-    "views": "56",
+    "views": "59",
     "text": "Adobe(ADBE.O)预计第一季度营收 73.0 亿至 73.5 亿美元，市场预测为 70.7 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3688462",
     "datetime": "2026-12-09T21:07:22+00:00",
-    "views": "56",
+    "views": "59",
     "text": "拼多多财务副总裁 Jun Liu 将于 12 月 31 日离职，由 Jiong Li 接任。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3688460",
     "datetime": "2026-12-09T21:06:22+00:00",
-    "views": "57",
+    "views": "59",
     "text": "Adobe 预计 2026 财年调整后每股收益为 28 至 28.2 美元。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3688458",
     "datetime": "2026-12-09T21:06:03+00:00",
-    "views": "56",
+    "views": "58",
     "text": "Adobe(ADBE.O)第四季度营收 68.7 亿美元，市场预期 68.3 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3688459",
     "datetime": "2026-12-09T21:06:03+00:00",
-    "views": "58",
+    "views": "60",
     "text": "Adobe 第四财季营收 68.7 亿美元，分析师预期 68.3 亿美元。\n预计第一财季营收 73 亿-73.5 亿美元，分析师预期 70.7 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +182,7 @@
   {
     "post": "Financial_Express/3688457",
     "datetime": "2026-12-09T21:06:02+00:00",
-    "views": "56",
+    "views": "58",
     "text": "金十图示：2026 年 12 月 09 日（周三）全球股市指数-美洲市场（收盘）",
     "media_only": false,
     "image_url": null,
