@@ -1,8 +1,80 @@
 [
   {
+    "post": "Financial_Express/3691391",
+    "datetime": "2026-12-10T15:35:02+00:00",
+    "views": "3",
+    "text": "美国总统特朗普：伊朗希望达成协议，但我们只会接受符合自身利益的协议。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691391"
+  },
+  {
+    "post": "Financial_Express/3691390",
+    "datetime": "2026-12-10T15:34:42+00:00",
+    "views": "3",
+    "text": "KBW 银行指数下跌 1.6%，较 8 月纪录高点的跌幅扩大至 20%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691390"
+  },
+  {
+    "post": "Financial_Express/3691389",
+    "datetime": "2026-12-10T15:34:03+00:00",
+    "views": "4",
+    "text": "特朗普谈伊朗：我想表现得友善一些，但有时候友善并不奏效。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691389"
+  },
+  {
+    "post": "Financial_Express/3691388",
+    "datetime": "2026-12-10T15:34:02+00:00",
+    "views": "4",
+    "text": "美国参议院共和党领袖图恩：将于明天为众议院临时拨款法案投票做准备。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691388"
+  },
+  {
+    "post": "Financial_Express/3691387",
+    "datetime": "2026-12-10T15:33:42+00:00",
+    "views": "5",
+    "text": "参议院共和党领袖图恩表示，将于明日安排众议院临时拨款法案的投票。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691387"
+  },
+  {
+    "post": "Financial_Express/3691385",
+    "datetime": "2026-12-10T15:33:22+00:00",
+    "views": "5",
+    "text": "特朗普：伊朗想达成协议，但只会达成切实可行的协议。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691385"
+  },
+  {
+    "post": "Financial_Express/3691386",
+    "datetime": "2026-12-10T15:33:22+00:00",
+    "views": "5",
+    "text": "KBW 银行指数下跌 1.6%，使该指数自 8 月创下的纪录高点以来的跌幅扩大至 20%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691386"
+  },
+  {
+    "post": "Financial_Express/3691384",
+    "datetime": "2026-12-10T15:33:02+00:00",
+    "views": "35",
+    "text": "以色列议会就拟议的以色列正直党领导人艾森科特政府召开会议。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691384"
+  },
+  {
     "post": "Financial_Express/3691383",
     "datetime": "2026-12-10T15:32:43+00:00",
-    "views": "3",
+    "views": "36",
     "text": "特朗普：在伊朗问题上做得非常好。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +83,7 @@
   {
     "post": "Financial_Express/3691382",
     "datetime": "2026-12-10T15:32:42+00:00",
-    "views": "3",
+    "views": "36",
     "text": "美国能源信息署(EIA)报告称，天然气库存降幅小于预期，美国天然气期货维持涨幅，上涨 6.8%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +92,7 @@
   {
     "post": "Financial_Express/3691381",
     "datetime": "2026-12-10T15:32:23+00:00",
-    "views": "4",
+    "views": "36",
     "text": "现货白银日内跌 6%，现报 44.14 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +101,7 @@
   {
     "post": "Financial_Express/3691380",
     "datetime": "2026-12-10T15:32:22+00:00",
-    "views": "4",
+    "views": "36",
     "text": "白宫国家经济委员会主任哈塞特就能源成本表示：“我们已经渡过难关”，目前能源价格正在回落。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +110,7 @@
   {
     "post": "Financial_Express/3691379",
     "datetime": "2026-12-10T15:32:02+00:00",
-    "views": "4",
+    "views": "36",
     "text": "白银连续主力合约日内跌 4%，现报 10506.00 元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +119,7 @@
   {
     "post": "Financial_Express/3691378",
     "datetime": "2026-12-10T15:31:42+00:00",
-    "views": "5",
+    "views": "36",
     "text": "纽约期金失守 3760 美元/盎司，日内跌 1.12%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +128,7 @@
   {
     "post": "Financial_Express/3691377",
     "datetime": "2026-12-10T15:31:24+00:00",
-    "views": "5",
+    "views": "36",
     "text": "IBM 预计未来十年将实现约 300 亿美元的量子计算收入潜力。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +137,7 @@
   {
     "post": "Financial_Express/3691375",
     "datetime": "2026-12-10T15:31:23+00:00",
-    "views": "5",
+    "views": "36",
     "text": "纽约期金日内跌 1%，现报 3762.67 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +146,7 @@
   {
     "post": "Financial_Express/3691376",
     "datetime": "2026-12-10T15:31:23+00:00",
-    "views": "5",
+    "views": "36",
     "text": "现货黄金失守 3740 美元/盎司，日内跌 2.42%。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +155,7 @@
   {
     "post": "Financial_Express/3691373",
     "datetime": "2026-12-10T15:31:22+00:00",
-    "views": "5",
+    "views": "36",
     "text": "纽约期银日内跌 3%，现报 44.51 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +164,7 @@
   {
     "post": "Financial_Express/3691374",
     "datetime": "2026-12-10T15:31:22+00:00",
-    "views": "5",
+    "views": "36",
     "text": "IBM 预计，到 2030 年其年度业务订单量将达到约 50 亿美元。",
     "media_only": false,
     "image_url": null,
