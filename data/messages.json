@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3691732",
+    "datetime": "2026-12-10T19:00:23+00:00",
+    "views": "5",
+    "text": "现货白银失守 44 美元/盎司，日内跌 6.34%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691732"
+  },
+  {
+    "post": "Financial_Express/3691730",
+    "datetime": "2026-12-10T19:00:22+00:00",
+    "views": "5",
+    "text": "美国 11 月政府预算 -1830 亿美元，预期-2500 亿美元，前值-4040 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691730"
+  },
+  {
+    "post": "Financial_Express/3691731",
+    "datetime": "2026-12-10T19:00:22+00:00",
+    "views": "5",
+    "text": "恒指期货夜盘收跌 1.21%，报 22128.70 点，低水 295.73 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691731"
+  },
+  {
     "post": "Financial_Express/3691729",
     "datetime": "2026-12-10T18:58:22+00:00",
-    "views": "12",
+    "views": "33",
     "text": "乌克兰首都基辅发生多次强烈爆炸\n乌克兰首都基辅当地时间 10 日发生多次强烈爆炸，此前基辅市拉响了防空警报。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3691728",
     "datetime": "2026-12-10T18:58:02+00:00",
-    "views": "15",
+    "views": "35",
     "text": "强生旗下杨森生物科技公司的 Tecvayli 获得美国食品药品监督管理局批准，用于治疗复发或难治性多发性骨髓瘤。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3691727",
     "datetime": "2026-12-10T18:57:03+00:00",
-    "views": "37",
+    "views": "50",
     "text": "美国天然气期货价格飙升至每桶 4 美元，创 1 月以来新高。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3691726",
     "datetime": "2026-12-10T18:57:02+00:00",
-    "views": "37",
+    "views": "50",
     "text": "美国政府敦促企业立即修复微软 Windows 高危漏洞，已有黑客利用该漏洞发动攻击\n据报道，美国政府周四发布警告，敦促企业立即修复微软 Windows 软件中新发现的一项严重安全漏洞，并指出网络犯罪分子正在利用该漏洞发动攻击。该漏洞被称为“NemesIIS”，影响微软广泛用于企业应用程序部署的.NET 软件，黑客可利用该漏洞侵入相关企业系统并窃取数据。微软已于周二发布安全补丁，并敦促客户尽快安装。英国国家网络安全中心也表示，本周已发现黑客利用该漏洞发动攻击的证据。报道称，随着 AI 工具大幅降低发现软件安全漏洞的难度，近几个月披露的软件漏洞数量激增，企业和政府机构正面临日益严峻的网络安全挑战。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3691725",
     "datetime": "2026-12-10T18:56:42+00:00",
-    "views": "44",
+    "views": "56",
     "text": "英伟达(NVDA.O)股价跌至盘中低点后有所回升，现跌 4.4%。消息面上，CEO 黄仁勋向美国众议院介绍公司海外业务调整方案。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3691724",
     "datetime": "2026-12-10T18:56:02+00:00",
-    "views": "50",
+    "views": "61",
     "text": "Claude：Claude Duet 已结束研究预览，可在 iOS、Android、Mac 和网页上使用，适用于所有 Pro、Max、Ultra、Team 订阅用户，但欧洲经济区、英国和瑞士除外。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3691723",
     "datetime": "2026-12-10T18:55:42+00:00",
-    "views": "52",
+    "views": "63",
     "text": "莱昂纳多董事会批准将 Avio 持股比例提高至最高 29.9%，不打算对 Avio 发起竞购。。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3691722",
     "datetime": "2026-12-10T18:53:22+00:00",
-    "views": "70",
+    "views": "75",
     "text": "惠誉：需求高端化及其他运营成本增速低于近年水平，将支撑 2027 年航空公司业绩。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3691721",
     "datetime": "2026-12-10T18:53:02+00:00",
-    "views": "74",
+    "views": "78",
     "text": "据华尔街日报：英伟达(NVDA.O)拟调整海外业务模式。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3691719",
     "datetime": "2026-12-10T18:52:42+00:00",
-    "views": "76",
+    "views": "78",
     "text": "惠誉：2027 年航空业展望的下行风险在于，航空燃油成本在更长时间内维持显著更高水平，以及消费者支出疲软带来的宏观疲弱。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3691720",
     "datetime": "2026-12-10T18:52:42+00:00",
-    "views": "76",
+    "views": "80",
     "text": "Claude：Claude Duet 已在 iOS、Android、Mac 和网页端向所有 Pro、Max、Ultra 和 Team 订阅用户开放，但欧洲经济区、英国和瑞士除外。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3691718",
     "datetime": "2026-12-10T18:52:22+00:00",
-    "views": "79",
+    "views": "80",
     "text": "Claude：Claude Duet 已结束研究预览阶段。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3691716",
     "datetime": "2026-12-10T18:51:02+00:00",
-    "views": "83",
+    "views": "84",
     "text": "联合利华将启动全球媒体业务评估。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3691717",
     "datetime": "2026-12-10T18:51:02+00:00",
-    "views": "86",
+    "views": "87",
     "text": "惠誉表示，信用状况强劲或拥有足够飞机可用于抵押的航空公司，在 2027 年应能有限地受到利率上升的影响。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3691714",
     "datetime": "2026-12-10T18:50:42+00:00",
-    "views": "84",
+    "views": "86",
     "text": "惠誉将 2027 年全球航空业展望从“恶化”下调至“中性”。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3691715",
     "datetime": "2026-12-10T18:50:42+00:00",
-    "views": "85",
+    "views": "86",
     "text": "惠誉关于全球航空公司的报告：2027 年资本支出预计将保持相对较高水平。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3691713",
     "datetime": "2026-12-10T18:49:42+00:00",
-    "views": "84",
+    "views": "86",
     "text": "惠誉评级：全球航空公司展望为中性，需求提供支撑，燃油价格构成风险。",
     "media_only": false,
     "image_url": null,
