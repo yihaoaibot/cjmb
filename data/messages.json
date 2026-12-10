@@ -1,9 +1,45 @@
 [
   {
+    "post": "Financial_Express/3691837",
+    "datetime": "2026-12-10T20:34:23+00:00",
+    "views": "6",
+    "text": "美国投资公司协会（ICI）：美国货币市场资产 8.09 万亿美元，创历史新高。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691837"
+  },
+  {
+    "post": "Financial_Express/3691838",
+    "datetime": "2026-12-10T20:34:23+00:00",
+    "views": "6",
+    "text": "美国众议院阻止国防政策法案与监控相关法案推进，两项法案今年通过的前景复杂化。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691838"
+  },
+  {
+    "post": "Financial_Express/3691836",
+    "datetime": "2026-12-10T20:34:22+00:00",
+    "views": "6",
+    "text": "美国众议院否决国防政策和监控法案，令这些法案今年通过的前景更加复杂。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691836"
+  },
+  {
+    "post": "Financial_Express/3691835",
+    "datetime": "2026-12-10T20:33:02+00:00",
+    "views": "31",
+    "text": "美国国务卿鲁比奥将出席在迈阿密举行的二十国集团领导人峰会。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691835"
+  },
+  {
     "post": "Financial_Express/3691834",
     "datetime": "2026-12-10T20:31:42+00:00",
-    "views": "14",
-    "text": "艾森科特宣誓就任以色列总理。（新华社）",
+    "views": "42",
+    "text": "艾森科特 10 日晚宣誓就任以色列总理。（新华社）",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3691834"
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3691833",
     "datetime": "2026-12-10T20:30:42+00:00",
-    "views": "20",
+    "views": "41",
     "text": "艾森科特宣誓就任以色列总理。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3691832",
     "datetime": "2026-12-10T20:30:02+00:00",
-    "views": "24",
+    "views": "44",
     "text": "道指扩大跌幅至 3%，标普 500 指数跌 2.8%，纳指跌 2.9%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3691831",
     "datetime": "2026-12-10T20:26:22+00:00",
-    "views": "43",
+    "views": "58",
     "text": "道指跌 3.00%，现报 49211.641 点；纳指跌 2.92%，现报 23361.469 点；标普 500 指数跌 2.79%，现报 7055.220 点。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3691830",
     "datetime": "2026-12-10T20:25:22+00:00",
-    "views": "75",
+    "views": "90",
     "text": "阿莫代伊：黄仁勋和扎克伯格低估了 AI 系统的复杂性\n金十数据 12 月 11 日讯，Anthropic(ANT.O)首席执行官阿莫代伊在《60 分钟》节目中表示，英伟达(NVDA.O)CEO 黄仁勋和 Meta Platforms(META.O)CEO 扎克伯格等人并未充分理解 AI 系统的复杂性。阿莫代伊指出，AI 出现问题时，并不像传统软件那样找到并修复一个漏洞就能解决，因为 AI 技术更加复杂且难以预测，因此必须认真对待安全防护措施。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3691829",
     "datetime": "2026-12-10T20:21:42+00:00",
-    "views": "86",
+    "views": "96",
     "text": "Anthropic 首席执行官阿莫代伊：事情并不像找出并修复一个漏洞那么简单。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3691827",
     "datetime": "2026-12-10T20:20:42+00:00",
-    "views": "89",
+    "views": "99",
     "text": "以色列正直党领导人埃森科特以 58 票赞成、50 票反对赢得以色列议会信任投票。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3691828",
     "datetime": "2026-12-10T20:20:42+00:00",
-    "views": "88",
+    "views": "98",
     "text": "微软(MSFT.O)：强烈建议客户尽快安装更新，优先从面向互联网的 IIS 服务器及承载敏感应用的系统开始。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3691826",
     "datetime": "2026-12-10T20:20:22+00:00",
-    "views": "89",
+    "views": "97",
     "text": "微软：强烈建议客户尽快安装更新，优先从面向互联网的 IIS 服务器以及承载敏感应用的系统开始。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3691825",
     "datetime": "2026-12-10T20:20:02+00:00",
-    "views": "91",
+    "views": "97",
     "text": "Anthropic 首席执行官阿莫代伊：必须认真对待安全防范措施。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3691824",
     "datetime": "2026-12-10T20:19:42+00:00",
-    "views": "95",
+    "views": "104",
     "text": "Anthropic 首席执行官阿莫代伊：黄仁勋、扎克伯格并不理解 AI 的复杂性。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3691823",
     "datetime": "2026-12-10T20:19:22+00:00",
-    "views": "86",
+    "views": "92",
     "text": "微软(MSFT.O)：已针对受支持版本的 Windows 及 Windows Server 发布带外安全更新，以修复互联网信息服务（IIS）相关安全问题。将该漏洞评为严重级别，并已知悉存在活跃利用行为。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3691822",
     "datetime": "2026-12-10T20:19:02+00:00",
-    "views": "84",
+    "views": "88",
     "text": "微软已为受支持的 Windows 和 Windows Server 版本发布针对 Internet Information Services 的带外安全更新。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3691821",
     "datetime": "2026-12-10T20:18:42+00:00",
-    "views": "79",
+    "views": "83",
     "text": "乌克兰央行行长皮什尼：已递交辞呈。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3691819",
     "datetime": "2026-12-10T20:17:22+00:00",
-    "views": "71",
+    "views": "74",
     "text": "以色列议会通过对艾森科特新政府的信任投票\n金十数据 12 月 11 日讯，以色列议会 10 日通过对正直党领导人艾森科特组建新一届政府的信任投票。以色列第 38 届政府正式成立，艾森科特任总理。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3691820",
     "datetime": "2026-12-10T20:17:22+00:00",
-    "views": "72",
+    "views": "75",
     "text": "以色列议会通过对艾森科特新政府的信任投票\n以色列议会 10 日通过对正直党领导人艾森科特组建新一届政府的信任投票。以色列第 38 届政府正式成立，艾森科特任总理。 (新华社)",
     "media_only": false,
     "image_url": null,
