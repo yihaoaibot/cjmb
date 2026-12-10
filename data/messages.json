@@ -1,8 +1,98 @@
 [
   {
+    "post": "Financial_Express/3691150",
+    "datetime": "2026-12-10T14:18:42+00:00",
+    "views": "5",
+    "text": "法拉利前首席营销官恩里科·加列拉将于 1 月 1 日起出任玛莎拉蒂首席执行官。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691150"
+  },
+  {
+    "post": "Financial_Express/3691149",
+    "datetime": "2026-12-10T14:18:23+00:00",
+    "views": "14",
+    "text": "特朗普谈利率：他们这样做会损害国家利益。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691149"
+  },
+  {
+    "post": "Financial_Express/3691148",
+    "datetime": "2026-12-10T14:18:22+00:00",
+    "views": "15",
+    "text": "特朗普：没有美国，瑞士将无法生存。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691148"
+  },
+  {
+    "post": "Financial_Express/3691147",
+    "datetime": "2026-12-10T14:18:03+00:00",
+    "views": "21",
+    "text": "高盛资管：通胀持续高企，美联储紧缩路径不会改变\n金十数据 12 月 10 日讯，高盛资产管理多元固定收益投资主管 Lindsay Rosner 表示，持续高企的通胀意味着美联储的货币政策紧缩路径不会改变。今日公布的通胀数据足够强劲，使美联储明年 1 月连续第二次加息的可能性依然存在。她表示：“我们仍预计美联储将在明年年初进一步收紧货币政策。”",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691147"
+  },
+  {
+    "post": "Financial_Express/3691146",
+    "datetime": "2026-12-10T14:17:43+00:00",
+    "views": "29",
+    "text": "特朗普：利率应该更低。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691146"
+  },
+  {
+    "post": "Financial_Express/3691144",
+    "datetime": "2026-12-10T14:17:23+00:00",
+    "views": "33",
+    "text": "伊拉克国家石油营销组织（SOMO）将明年 1 月运往南北美洲的巴士拉中质原油官方售价定为较阿斯卡尼原油（ASCI）升水 0.40 美元/桶。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691144"
+  },
+  {
+    "post": "Financial_Express/3691145",
+    "datetime": "2026-12-10T14:17:23+00:00",
+    "views": "33",
+    "text": "IBM 旗下 Lightwell 已修复生产 Java 环境中的 1000 多个新型漏洞。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691145"
+  },
+  {
+    "post": "Financial_Express/3691143",
+    "datetime": "2026-12-10T14:17:22+00:00",
+    "views": "31",
+    "text": "伊拉克国家石油营销组织（SOMO）将明年 1 月运往欧洲的巴士拉中质原油官方售价定为较布伦特即期原油贴水 7.85 美元/桶。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691143"
+  },
+  {
+    "post": "Financial_Express/3691141",
+    "datetime": "2026-12-10T14:17:03+00:00",
+    "views": "28",
+    "text": "欧洲央行执委埃尔德森：我们必须尽快转向后量子密码学。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691141"
+  },
+  {
+    "post": "Financial_Express/3691142",
+    "datetime": "2026-12-10T14:17:03+00:00",
+    "views": "27",
+    "text": "欧洲央行执行委员埃尔德森：银行业也需要具备“加密敏捷性”。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691142"
+  },
+  {
     "post": "Financial_Express/3691140",
     "datetime": "2026-12-10T14:16:22+00:00",
-    "views": "2",
+    "views": "26",
     "text": "伊拉克国家石油营销组织（SOMO）将 1 月运往南北美洲的巴士拉中质原油官方售价定为较阿曼/迪拜均价升水 0.40 美元/桶。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +101,7 @@
   {
     "post": "Financial_Express/3691138",
     "datetime": "2026-12-10T14:16:03+00:00",
-    "views": "2",
+    "views": "26",
     "text": "伊拉克国家石油营销组织（SOMO）将 1 月运往欧洲的巴士拉中质原油官方售价定为较布伦特原油贴水 7.85 美元/桶。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +110,7 @@
   {
     "post": "Financial_Express/3691139",
     "datetime": "2026-12-10T14:16:03+00:00",
-    "views": "2",
+    "views": "26",
     "text": "IBM 与红帽修复了超过 1000 个未知的开源软件漏洞。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +119,7 @@
   {
     "post": "Financial_Express/3691137",
     "datetime": "2026-12-10T14:15:43+00:00",
-    "views": "3",
+    "views": "24",
     "text": "帝国石油第三季度净利润为 5270 万美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +128,7 @@
   {
     "post": "Financial_Express/3691136",
     "datetime": "2026-12-10T14:15:42+00:00",
-    "views": "3",
+    "views": "23",
     "text": "帝国石油第三季度营收为 6790 万美元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +137,7 @@
   {
     "post": "Financial_Express/3691134",
     "datetime": "2026-12-10T14:15:03+00:00",
-    "views": "3",
+    "views": "21",
     "text": "欧洲央行执委埃尔德森：就各银行提交的网络韧性计划逐行展开沟通。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +146,7 @@
   {
     "post": "Financial_Express/3691135",
     "datetime": "2026-12-10T14:15:03+00:00",
-    "views": "3",
+    "views": "21",
     "text": "欧洲央行执行委员埃尔德森：正就各银行提交的网络韧性计划逐家进行沟通。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +155,7 @@
   {
     "post": "Financial_Express/3691133",
     "datetime": "2026-12-10T14:15:02+00:00",
-    "views": "3",
+    "views": "20",
     "text": "伊拉克国家石油营销组织（SOMO）将明年 1 月销往亚洲的巴士拉中质原油官方售价定为较阿曼/迪拜均价每桶贴水 10.80 美元。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +164,7 @@
   {
     "post": "Financial_Express/3691132",
     "datetime": "2026-12-10T14:13:22+00:00",
-    "views": "8",
+    "views": "22",
     "text": "蓄水量超千亿立方米 长江流域水工程联合调度成效显著\n金十数据 12 月 10 日讯，从 2026 年长江流域水旱灾害防御暨水工程联合调度工作座谈会上获悉，今年长江流域积极开展“洪水控制、洪水利用、洪水塑造”试点工作，成功应对流域支流 19 次编号洪水和多轮台风暴雨洪水，汛末控制性水库群蓄水量超 1000 亿立方米，为“十五五”开局起步提供了有力水安全保障。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +173,7 @@
   {
     "post": "Financial_Express/3691131",
     "datetime": "2026-12-10T14:13:02+00:00",
-    "views": "39",
+    "views": "52",
     "text": "胡塞武装表示，其武装力量对沙特在吉赞省萨姆塔地区的第 11 旅营地实施了精确直接打击，造成沙特军官和士兵大量伤亡。",
     "media_only": false,
     "image_url": null,
