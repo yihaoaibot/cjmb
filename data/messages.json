@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3691616",
+    "datetime": "2026-12-10T17:57:22+00:00",
+    "views": "3",
+    "text": "Meta 首批英伟达 Vera Rubin NVL72 机架正式投入生产环境\nMeta 工程团队宣布，公司首批英伟达 Vera Rubin NVL72 机架已正式投入生产环境。Meta 与英伟达合作，利用 TorchTitan 针对 Vera Rubin 架构优化 PyTorch，使基于 Muse Spark Open 模型预训练的模拟工作负载运行速度提升至原来的 4 倍。推理方面，SemiAnalysis 旗下 AgentX 的测试结果显示，单个 Vera Rubin NVL72 机架运行 Muse Spark Open 模型时的推理吞吐量达到每秒 1000 万 Token。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3691616"
+  },
+  {
     "post": "Financial_Express/3691615",
     "datetime": "2026-12-10T17:56:22+00:00",
-    "views": "3",
+    "views": "4",
     "text": "墨西哥比索兑美元下跌 1%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3691614",
     "datetime": "2026-12-10T17:54:02+00:00",
-    "views": "34",
+    "views": "35",
     "text": "奔驰计划在德国投资逾 70 亿欧元，员工及管理层将作出薪酬让步\n梅赛德斯-奔驰劳资双方代表批准了一项旨在增强公司竞争力、保障就业岗位的协议。根据协议，奔驰计划向德国生产基地投资逾 70 亿欧元，并保留在德国的所有生产基地。每周工作 35 小时的员工将无偿延长每周工作时间 2.5 小时，集体劳动协议规定的额外津贴也将削减，员工让步措施最迟持续至 2031 年 12 月 31 日。此外，奔驰监事会已批准管理董事会全体成员放弃 2026 年 20%的奖金，公司计划 2027 年继续冻结管理董事会成员薪酬，此前已连续三年未上调其薪酬。公司高管也将延长工作时间。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3691613",
     "datetime": "2026-12-10T17:52:22+00:00",
-    "views": "36",
+    "views": "37",
     "text": "美国密苏里州指控顶级化肥制造商违反反垄断法\n美国密苏里州总检察长凯瑟琳·哈纳威（Catherine Hanaway）对全球五大化肥生产商（Nutrien、Mosaic、CF Industries、Koch、Yara）及营销机构 Canpotex 提起反垄断诉讼，指控其组成卡特尔（Cartel）操纵供应并合谋定价，导致化肥价格飙升，严重挤压美国农民利润。被告方及行业协会对此予以否认。此次诉讼叠加美国司法部（DOJ）和联邦贸易委员会（FTC）的并行调查，标志着美国农业供应链反垄断监管进入“深水区”。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3691603",
     "datetime": "2026-12-10T17:47:02+00:00",
-    "views": "31",
+    "views": "61",
     "text": "梅赛德斯-奔驰：保留德国所有生产基地。",
     "media_only": false,
     "image_url": null,
