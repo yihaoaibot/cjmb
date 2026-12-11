@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3694957",
+    "datetime": "2026-12-11T19:44:22+00:00",
+    "views": "7",
+    "text": "OpenAI Codex 负责人：付费用户 GPT-6.3 Astra 使用额度提高至此前的 3 倍\n金十数据 12 月 12 日讯，OpenAI Codex 产品负责人 Tibo 表示，GPT-6.3 Astra 推出后，付费计划用户的使用额度较此前 Astra 模型提高至 3 倍。此外，新模型还推出持久模式，可针对复杂任务进行更深入的探索，甚至连续工作数天。相关功能可通过更新 Codex 桌面应用或 CLI 使用。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694957"
+  },
+  {
+    "post": "Financial_Express/3694956",
+    "datetime": "2026-12-11T19:43:43+00:00",
+    "views": "13",
+    "text": "美联储理事库克：劳动力市场似乎“相当稳定”。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694956"
+  },
+  {
+    "post": "Financial_Express/3694955",
+    "datetime": "2026-12-11T19:43:42+00:00",
+    "views": "13",
+    "text": "泽连斯基助手：美国国务卿鲁比奥、美国中东问题特使威特科夫和特朗普女婿库什纳参与了通话。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694955"
+  },
+  {
+    "post": "Financial_Express/3694954",
+    "datetime": "2026-12-11T19:43:22+00:00",
+    "views": "14",
+    "text": "美联储理事库克：就业数据信号难以解读，目前主要关注失业率。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694954"
+  },
+  {
     "post": "Financial_Express/3694952",
     "datetime": "2026-12-11T19:41:42+00:00",
-    "views": "16",
+    "views": "29",
     "text": "Tibo：OpenAI 付费用户使用额度增至此前的 3 倍\nOpenAI Codex 负责人 Tibo 在社交平台上发文称，OpenAI 正式推出 GPT-6.3 Astra 模型，付费用户的使用额度为此前 Astra 系列模型的 3 倍，更新桌面应用或命令行工具（CLI）即可使用。新模型还引入了持续运行模式（Persistent Mode），能够进行更深入的探索和分析，甚至可连续运行数天以完成高难度任务。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3694953",
     "datetime": "2026-12-11T19:41:42+00:00",
-    "views": "16",
+    "views": "29",
     "text": "美联储理事库克：美联储的主要关注点是通胀，这推动了利率决策。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3694951",
     "datetime": "2026-12-11T19:41:22+00:00",
-    "views": "19",
+    "views": "30",
     "text": "美联储理事库克：就业市场总体平衡。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3694950",
     "datetime": "2026-12-11T19:41:03+00:00",
-    "views": "22",
+    "views": "30",
     "text": "美联储理事沃勒表示，美国必须依靠生产率提升来实现增长。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3694949",
     "datetime": "2026-12-11T19:41:02+00:00",
-    "views": "22",
+    "views": "30",
     "text": "美联储理事库克：美联储必须控制住通胀。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3694948",
     "datetime": "2026-12-11T19:40:22+00:00",
-    "views": "23",
+    "views": "31",
     "text": "美联储理事沃勒：第四季度增长可能在 2.5%左右。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3694947",
     "datetime": "2026-12-11T19:40:03+00:00",
-    "views": "24",
+    "views": "31",
     "text": "美联储理事沃勒表示，每月新增就业人数在 0 至 5 万人之间可能成为“新常态”。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3694946",
     "datetime": "2026-12-11T19:40:02+00:00",
-    "views": "24",
+    "views": "31",
     "text": "美联储理事沃勒：每月就业增长在 0 至 5 万人之间，这或许就是“新常态”。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3694944",
     "datetime": "2026-12-11T19:39:43+00:00",
-    "views": "23",
+    "views": "29",
     "text": "美联储理事沃勒：担心劳动力市场缺乏足够的流动，但这不是货币政策能够解决的问题。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3694945",
     "datetime": "2026-12-11T19:39:43+00:00",
-    "views": "24",
+    "views": "31",
     "text": "美联储理事沃勒：担心劳动力市场流动性不足，但这并非货币政策能够解决的问题。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3694943",
     "datetime": "2026-12-11T19:39:42+00:00",
-    "views": "24",
+    "views": "29",
     "text": "美联储库克：明年 5 月 21 日将召开金融稳定会议\n金十数据 12 月 12 日讯，美联储理事丽莎·库克表示，美联储将于 2027 年 5 月 21 日召开金融稳定会议，重点讨论家庭参与金融市场的结构性变化、风险承担增加，以及人工智能发展带来的金融稳定风险，尤其是 AI 基础设施投资、华尔街应用及网络安全问题。库克称，美国金融体系仍具韧性，但美联储需要持续评估现有经济及金融体系分析框架是否足以支持政策决策。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3694942",
     "datetime": "2026-12-11T19:39:03+00:00",
-    "views": "26",
+    "views": "30",
     "text": "美联储理事沃勒：如果不在人工智能领域，商业环境听起来相当不错。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3694940",
     "datetime": "2026-12-11T19:39:02+00:00",
-    "views": "25",
+    "views": "30",
     "text": "美联储理事沃勒：失业率一直“惊人地稳定”，但这并不一定意味着它是健康的。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3694941",
     "datetime": "2026-12-11T19:39:02+00:00",
-    "views": "26",
+    "views": "30",
     "text": "美联储理事沃勒：第四季度经济增长率可能在 2.5%左右。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3694939",
     "datetime": "2026-12-11T19:38:42+00:00",
-    "views": "25",
+    "views": "30",
     "text": "惠誉：受人工智能影响的杠杆贷款集中在面临近期到期的美国和欧洲杠杆融资借款人中。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3694938",
     "datetime": "2026-12-11T19:38:22+00:00",
-    "views": "26",
+    "views": "31",
     "text": "美国劳工部：联邦网络基础设施未遭入侵。",
     "media_only": false,
     "image_url": null,
@@ -59866,167 +59902,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3688268"
-  },
-  {
-    "post": "Financial_Express/3688267",
-    "datetime": "2026-12-09T19:44:43+00:00",
-    "views": "94",
-    "text": "美联储主席沃什：未来几周内将开始收到各工作组的部分调查结果。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688267"
-  },
-  {
-    "post": "Financial_Express/3688265",
-    "datetime": "2026-12-09T19:44:42+00:00",
-    "views": "61",
-    "text": "美联储主席沃什：经济强劲，劳动力市场基本平衡。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688265"
-  },
-  {
-    "post": "Financial_Express/3688266",
-    "datetime": "2026-12-09T19:44:42+00:00",
-    "views": "62",
-    "text": "美联储主席沃什：已准备好就通胀问题采取我们已采取的措施。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688266"
-  },
-  {
-    "post": "Financial_Express/3688264",
-    "datetime": "2026-12-09T19:44:23+00:00",
-    "views": "59",
-    "text": "美联储主席沃什：已准备好采取应对通胀的相关措施。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688264"
-  },
-  {
-    "post": "Financial_Express/3688262",
-    "datetime": "2026-12-09T19:44:22+00:00",
-    "views": "59",
-    "text": "美联储主席沃什：美联储并未落后于形势。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688262"
-  },
-  {
-    "post": "Financial_Express/3688263",
-    "datetime": "2026-12-09T19:44:22+00:00",
-    "views": "59",
-    "text": "美联储主席沃什：我们对物价稳定的承诺继续得到市场认可。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688263"
-  },
-  {
-    "post": "Financial_Express/3688261",
-    "datetime": "2026-12-09T19:44:04+00:00",
-    "views": "59",
-    "text": "美联储主席沃什：经济强劲，劳动力市场大体平衡。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688261"
-  },
-  {
-    "post": "Financial_Express/3688259",
-    "datetime": "2026-12-09T19:44:03+00:00",
-    "views": "58",
-    "text": "美联储主席沃什：将在新年根据工作组结果考虑进行更多调整，以改善货币政策的执行。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688259"
-  },
-  {
-    "post": "Financial_Express/3688260",
-    "datetime": "2026-12-09T19:44:03+00:00",
-    "views": "58",
-    "text": "美联储主席沃什：其他央行也在做出类似判断。我们今天再次撤除了部分货币政策宽松力度。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688260"
-  },
-  {
-    "post": "Financial_Express/3688257",
-    "datetime": "2026-12-09T19:44:02+00:00",
-    "views": "48",
-    "text": "美联储主席沃什：将在未来几周开始收到工作组的调查结果。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688257"
-  },
-  {
-    "post": "Financial_Express/3688258",
-    "datetime": "2026-12-09T19:44:02+00:00",
-    "views": "48",
-    "text": "美联储主席沃什：通胀问题并非仅限于美国，因此预计将出现同步收紧。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688258"
-  },
-  {
-    "post": "Financial_Express/3688255",
-    "datetime": "2026-12-09T19:43:43+00:00",
-    "views": "49",
-    "text": "墨西哥央行行长：预计明年番茄等部分农产品价格将回归正常水平。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688255"
-  },
-  {
-    "post": "Financial_Express/3688256",
-    "datetime": "2026-12-09T19:43:43+00:00",
-    "views": "49",
-    "text": "美联储主席沃什：美联储并未落后于形势。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688256"
-  },
-  {
-    "post": "Financial_Express/3688254",
-    "datetime": "2026-12-09T19:43:42+00:00",
-    "views": "49",
-    "text": "美联储主席沃什：今日我们撤回了第二剂宽松措施。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688254"
-  },
-  {
-    "post": "Financial_Express/3688252",
-    "datetime": "2026-12-09T19:43:22+00:00",
-    "views": "49",
-    "text": "美联储主席沃什：通胀并非美国独有的问题，因此预计各国将同步收紧货币政策。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688252"
-  },
-  {
-    "post": "Financial_Express/3688253",
-    "datetime": "2026-12-09T19:43:22+00:00",
-    "views": "50",
-    "text": "美联储主席沃什表示，待各工作组在新的一年公布结果后，将考虑采取更多措施以改善货币政策执行。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688253"
-  },
-  {
-    "post": "Financial_Express/3688250",
-    "datetime": "2026-12-09T19:43:02+00:00",
-    "views": "49",
-    "text": "美联储主席沃什：我们的目标是延长经济扩张周期，使其更具持续性、惠及更广泛的领域。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688250"
-  },
-  {
-    "post": "Financial_Express/3688251",
-    "datetime": "2026-12-09T19:43:02+00:00",
-    "views": "49",
-    "text": "美联储主席沃什：其他央行也在做出类似判断。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688251"
   }
 ]
