@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3694455",
+    "datetime": "2026-12-11T14:42:43+00:00",
+    "views": "1",
+    "text": "塞尔维亚 11 月抛售创纪录规模 12 亿欧元外汇，支撑第纳尔汇率\n塞尔维亚央行在外汇需求上升、第纳尔承压的背景下加大汇市干预力度，该国上月外汇储备总额减少 17.9 亿欧元，至 273.7 亿欧元，为 2024 年 4 月以来最低。央行声明称，当月创纪录的欧元抛售，“很大程度源于国内企业为进口能源产生的外汇需求增加”。其余资金流出用于偿还债务、存款保险机构账户资金支取。11 月第纳尔兑欧元贬值 0.1%；今年以来兑欧元累计下跌 0.3%。塞尔维亚国家银行 11 月继续增持黄金，从紫金铜业本土产出中购入 225.9 千克黄金。黄金储备目前达到创纪录的 55.57 吨，占总储备的 21.8%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694455"
+  },
+  {
+    "post": "Financial_Express/3694454",
+    "datetime": "2026-12-11T14:42:42+00:00",
+    "views": "1",
+    "text": "巨额债务限制扩军空间 高市早苗或动用增税筹措军费\n金十数据 12 月 11 日讯，日本首相高市早苗决定未来五年拨出 66.3 万亿日元（约合 4110 亿美元）用于国防开支，低于美国及日本政府内部安全政策鹰派人士的要求。在高市早苗宣布计划前，执政联盟议员展开最后一轮游说，要求将国防预算大幅提高至约 80 万亿日元，以支持新型国防技术投资，包括利用人工智能辅助导弹目标定位的卫星技术。然而，日本政府债务规模位居全球前列，财政支出能力受到限制。高市早苗周五也提及预算方面的担忧，表示国防支出计划的部分资金可能通过增税筹集。日本唯一的条约盟友美国也一直在施压。美国国防部长赫格塞思上周末表示，希望日本在国防支出方面“承担应有的责任”，五角大楼本周还派遣一名高级官员赴东京举行会谈。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694454"
+  },
+  {
+    "post": "Financial_Express/3694453",
+    "datetime": "2026-12-11T14:41:42+00:00",
+    "views": "9",
+    "text": "伊朗与哈萨克斯坦呼吁扩大经济合作。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694453"
+  },
+  {
     "post": "Financial_Express/3694452",
     "datetime": "2026-12-11T14:40:42+00:00",
-    "views": "1",
+    "views": "16",
     "text": "腾讯云发布 HashiCorp 安全事件风险通告\n腾讯云发布公告：2026 年 12 月 5 日，HashiCorp 监测到其 CI 系统存在未授权活动，并于 12 月 7 日对外发布安全通告 HCSEC-2026-64。根据 12 月 9 日（UTC）的后续通报，HashiCorp 进一步发现 HCP Terraform（原 Terraform Cloud）环境存在未授权访问，已采取暂停服务等遏制措施。HashiCorp 同时说明：自托管产品及官方维护 Provider 的已发布制品完整性均已核验通过，由第三方或合作伙伴自行维护发布的 Provider 不参与其 CI 与签名流程。目前判断，腾讯云 Terraform Provider 属于后者——源码位于腾讯云自有 GitHub 组织，由腾讯云独立构建与发布，Release 中提供 SHA256SUMS 及 GPG 签名文件（SHA256SUMS.sig）供完整性校验，因此不在本次事件的直接影响范围内。腾讯云官方维护的 Terraform Provider 不受本次事件直接影响。 当前需要客户重点关注的，是 HCP Terraform 中留存的腾讯云凭据，以及从 HashiCorp 发布站点获取 Provider 制品的链路。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3694451",
     "datetime": "2026-12-11T14:39:02+00:00",
-    "views": "9",
+    "views": "49",
     "text": "全球航空业 ETF 涨 5.15%，在美股盘初领跑行业 ETF，可选消费 ETF 涨 1.37%，半导体 ETF 涨 0.47%，能源业 ETF 跌 3.86%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3694450",
     "datetime": "2026-12-11T14:38:42+00:00",
-    "views": "40",
+    "views": "50",
     "text": "AI 推理基础设施公司 GoodVision AI 正式登陆纳斯达克\n美国时间 12 月 11 日，AI 推理及云基础设施公司 GoodVision AI（Nasdaq：GVAI）正式在纳斯达克挂牌交易。公司已完成与 Calisa Acquisition Corp.的业务合并，并通过本次业务合并及相关融资安排获得约 3700 万美元的资金总额，预计用于智能路由引擎及全球 AI 算力工厂网络的持续建设。GoodVision AI 是一家独立 AI 推理平台，采用智能 Token 路由与轻资产 AI 算力工厂网络相结合的业务模式，为游戏、生物科技、教育、零售及科研等领域的客户提供 AI 推理及云基础设施服务。随着此次挂牌交易，GoodVision AI 跻身纳斯达克首批上市的独立推理算力平台之列。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3694448",
     "datetime": "2026-12-11T14:38:03+00:00",
-    "views": "45",
+    "views": "51",
     "text": "富国预计美股抛售将持续 直至标普 500 指数突破 7400 点\n富国银行首席股票策略师 Ohsung Kwon 预计，在市场转为看涨之前，美股将面临更多抛售。Kwon 在致客户的报告中写道，商品交易顾问(CTA)持有美股空头头寸，并将继续抛售股票，直至标普 500 指数突破 7400 点，也就是较周四收盘水平高出 5%。他表示，商品交易顾问过去一周卖出了 40 亿美元的股票，同时买入了 190 亿美元的欧洲股票。与此同时，Kwon 写道，一直在持续买入股票、尤其是半导体股的散户终于开始显露疲态。他补充说，投资者一直在将资金投入交易所交易基金(ETF)，过去一周，通过 ETF 流入标普 500 指数的资金达 210 亿美元，高于此前一周的 150 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3694449",
     "datetime": "2026-12-11T14:38:03+00:00",
-    "views": "44",
+    "views": "50",
     "text": "美国民主党人就特朗普如何使用委内瑞拉石油资金向毕马威追问细节\n美国参议院民主党人要求审计公司毕马威（KPMG）保存与特朗普政府处理美国从委内瑞拉自然资源出口中所获收入有关的文件和通信，为就这笔石油资金如何使用展开更广泛调查铺路。 在周四致毕马威首席执行官蒂莫西·J·沃尔什（TimothyJ．Walsh）的一封信中，俄勒冈州参议员罗恩·怀登（Ron Wyden）、马萨诸塞州参议员伊丽莎白·沃伦（Elizabeth Warren）与特拉华州参议员克里斯·库恩斯（Chris Coons）要求提供所谓“委内瑞拉托管账户”（Venezuela Custody Account）的详细信息；该账户由财政部与国务院共同监管。今年前九个月，该基金从委内瑞拉出口中收入超过 120 亿美元。 虽然据称其中大部分正通过外汇干预回流委内瑞拉经济，但资金实际流向何处、如何使用仍不明确。此次问询是民主党人明年掌控国会后打算如何开展监督、并迫使企业披露其与特朗普政府关系的一次预演。 议员们在信中写道，资金分配“引发了对联邦反洗钱、反腐败及其他金融犯罪保障措施有效性的重大疑问，尤其考虑到委内瑞拉货币兑换及更广泛金融部门的腐败历史”。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3694447",
     "datetime": "2026-12-11T14:37:22+00:00",
-    "views": "44",
+    "views": "50",
     "text": "亚马逊(AMZN.O)：在俄亥俄州西德尼数据中心园区投资 30 亿美元，创造 75 个直接就业岗位。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3694445",
     "datetime": "2026-12-11T14:36:44+00:00",
-    "views": "46",
+    "views": "49",
     "text": "金十图示：2026 年 12 月 11 日（周五）热门中概股行情一览",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3694446",
     "datetime": "2026-12-11T14:36:44+00:00",
-    "views": "46",
+    "views": "49",
     "text": "丁二烯橡胶连续主力合约日内跌 4%，现报 15935.00 元。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3694443",
     "datetime": "2026-12-11T14:36:43+00:00",
-    "views": "46",
+    "views": "49",
     "text": "伊朗外交部发言人巴加埃：美国官员明知所谓胜利只是“幻想”，却仍以此作为对伊朗发动军事侵略的决策依据，但伊朗人民英勇的抵抗彻底粉碎了这些幻想。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3694444",
     "datetime": "2026-12-11T14:36:43+00:00",
-    "views": "46",
+    "views": "49",
     "text": "金十图示：2026 年 12 月 11 日（周五）美股热门股票行情一览",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3694441",
     "datetime": "2026-12-11T14:36:23+00:00",
-    "views": "46",
+    "views": "48",
     "text": "游戏驿站(GME.N)股价下跌 12.3%，此前公司计划发行 6 亿股股票。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3694442",
     "datetime": "2026-12-11T14:36:23+00:00",
-    "views": "45",
+    "views": "48",
     "text": "亚马逊在俄亥俄州西德尼投资 30 亿美元建设数据中心园区，创造 75 个直接就业岗位。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3694440",
     "datetime": "2026-12-11T14:36:05+00:00",
-    "views": "46",
+    "views": "49",
     "text": "纽约州总检察长詹姆斯表示，不会竞选美国参议员。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3694439",
     "datetime": "2026-12-11T14:35:42+00:00",
-    "views": "49",
+    "views": "52",
     "text": "美国纽约州总检察长詹姆斯表示，她不会竞选美国参议员。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3694438",
     "datetime": "2026-12-11T14:35:22+00:00",
-    "views": "50",
+    "views": "53",
     "text": "获美国国防部资助的 REEcycle 公司在俄克拉何马州首次实现稀土氧化物生产，推动美国关键矿产自主进程。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3694437",
     "datetime": "2026-12-11T14:34:42+00:00",
-    "views": "53",
+    "views": "56",
     "text": "据纽约时报：毕马威因委内瑞拉石油资金问题遭美国民主党人质询。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3694436",
     "datetime": "2026-12-11T14:34:22+00:00",
-    "views": "51",
+    "views": "54",
     "text": "美股能源股下跌，埃克森美孚石油(XOM.N)、西方石油(OXY.N)、康菲石油(COP.N)、雪佛龙(CVX.N)跌超 4%，马拉松石油(MRO.N)跌 2.3%，瓦莱罗能源(VLO.N)跌 2.9%。",
     "media_only": false,
     "image_url": null,
