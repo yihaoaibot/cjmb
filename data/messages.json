@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3695143",
     "datetime": "2026-12-11T22:09:02+00:00",
-    "views": "24",
+    "views": "29",
     "text": "周五（12 月 11 日）纽约尾盘（周六北京时间 05:59），离岸人民币（CNH）兑美元报 6.6856 元，较周四纽约尾盘跌 25 点，日内整体交投于 6.6777-6.6860 元区间。本周，离岸人民币持续震荡下行，累计下跌大约 190 点、跌幅 0.29%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3695142",
     "datetime": "2026-12-11T22:08:22+00:00",
-    "views": "30",
+    "views": "34",
     "text": "OpenAI 据悉寻求最早于 2027 年初 IPO\n12 月 12 日，据知情人士，OpenAI 已私下向 IPO 行业人士透露，公司对 2027 年上半年实现上市持乐观态度，并力争最早于 2027 年初做好上市准备。此前，OpenAI 首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于 2027 年上市。目前，OpenAI 的 IPO 募资规模及目标估值尚未确定，但公司可能需要超越最近一轮融资时 1.25 万亿美元的估值，以满足现有投资者的预期。OpenAI 将把竞争对手 Anthropic 的市值作为 IPO 估值的重要参考，后者上月以 1.5 万亿美元的估值上市，目前股价较 83 美元的发行价上涨近 50%。上市将使 OpenAI 获得更广泛的融资渠道，以满足其扩大业务规模所需的巨额算力支出。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3695141",
     "datetime": "2026-12-11T22:07:42+00:00",
-    "views": "33",
+    "views": "37",
     "text": "联邦公报：美国商务部长启动调查，以确定进口电池及其衍生品对国家安全的影响。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3695140",
     "datetime": "2026-12-11T22:07:02+00:00",
-    "views": "35",
+    "views": "39",
     "text": "据 Business Insider：OpenAI 正考虑于 2027 年初在美国进行 IPO。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3695139",
     "datetime": "2026-12-11T22:06:42+00:00",
-    "views": "35",
+    "views": "39",
     "text": "有知情人士称，OpenAI 已向 IPO 行业人士作出通报。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +47,7 @@
   {
     "post": "Financial_Express/3695137",
     "datetime": "2026-12-11T22:06:02+00:00",
-    "views": "37",
+    "views": "39",
     "text": "据悉美国考虑由科技企业出资建立 AI 安全监管机构\n金十数据 12 月 12 日讯，据 Politico 报道，一名了解相关提案的人士透露，白宫正在评估由科技企业出资成立独立非营利机构的方案，负责制定 AI 安全标准，并评估企业开发和测试先进 AI 模型的安全措施。该方案由斯坦福大学胡佛研究所学者及前外交官提出，建议企业在 2027 年承诺至少出资 2 亿美元。相关提案正由特朗普政府“超级智能”工作组成员审议，旨在国会采取正式行动前建立临时 AI 安全标准。白宫官员称，部分建议已纳入此前的 AI 安全协议。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +56,7 @@
   {
     "post": "Financial_Express/3695138",
     "datetime": "2026-12-11T22:06:02+00:00",
-    "views": "37",
+    "views": "41",
     "text": "OpenAI 内部人士表示，该公司对 2027 年上半年上市持乐观态度。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +65,7 @@
   {
     "post": "Financial_Express/3695136",
     "datetime": "2026-12-11T22:04:22+00:00",
-    "views": "39",
+    "views": "40",
     "text": "一名知情人士透露，OpenAI 考虑最早于 2027 年初进行 IPO。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +74,7 @@
   {
     "post": "Financial_Express/3695135",
     "datetime": "2026-12-11T22:04:02+00:00",
-    "views": "40",
+    "views": "41",
     "text": "惠誉将马赛市评级下调至“A”级，展望为负面。",
     "media_only": false,
     "image_url": null,
@@ -58516,23 +58516,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3688608"
-  },
-  {
-    "post": "Financial_Express/3688607",
-    "datetime": "2026-12-09T22:14:42+00:00",
-    "views": "3",
-    "text": "美联储明年 1 月加息 25 个基点的概率 73.5%\n据 CME“美联储观察”，美联储明年 1 月加息 25 个基点的概率 73.5%，维持利率不变的概率为 26.5%。美联储到明年 3 月维持利率不变的概率为 7.0%，累计加息 25 个基点的概率 38.9%，累计加息 50 个基点的概率为 54.2%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688607"
-  },
-  {
-    "post": "Financial_Express/3688606",
-    "datetime": "2026-12-09T22:13:42+00:00",
-    "views": "43",
-    "text": "博通(AVGO.O)：公司已与全部五家顶级人工智能模型开发商展开合作。公司定制芯片的市场份额正在超越 GPU。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3688606"
   }
 ]
