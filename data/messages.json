@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3694808",
+    "datetime": "2026-12-11T18:14:42+00:00",
+    "views": "7",
+    "text": "瑞安航空通知客户发生数据泄露事件。事件发生在 Apexx 的系统内，未影响瑞安航空自身的 IT 系统。在该事件完全解决之前，Apexx 不会处理任何瑞安航空的付款。确认第三方支付服务提供商遭遇的数据泄露影响了约 50 万名瑞安航空乘客的个人数据。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694808"
+  },
+  {
+    "post": "Financial_Express/3694806",
+    "datetime": "2026-12-11T18:14:03+00:00",
+    "views": "19",
+    "text": "瑞安航空：在事件完全解决之前，Apexx 不会处理任何瑞安航空的付款。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694806"
+  },
+  {
+    "post": "Financial_Express/3694807",
+    "datetime": "2026-12-11T18:14:03+00:00",
+    "views": "19",
+    "text": "以色列新防长：无意吞并加沙土地，恢复打击定居者暴力\n以色列国防部 11 日发表声明，以新任国防部长阿维格多·利伯曼当天与以国防军总参谋部高级军官举行会议时表示，以方“无意吞并”叙利亚、黎巴嫩和加沙地带的土地，同时他将恢复打击约旦河西岸极端定居者的暴力行为。利伯曼称，以色列“无意以任何形式吞并”上述土地，但不会留下任何让恐怖组织有机可乘的“真空”。利伯曼说，以色列将致力于执行美国总统特朗普提出的关于结束加沙冲突的“20 点计划”，加沙重建需与巴勒斯坦伊斯兰抵抗运动（哈马斯）解除武装同时推进，除以军外，“没有人能解除哈马斯武装”。（新华社）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694807"
+  },
+  {
+    "post": "Financial_Express/3694805",
+    "datetime": "2026-12-11T18:14:02+00:00",
+    "views": "19",
+    "text": "瑞安航空：事件发生在 Apexx 系统内，未影响瑞安航空自身 IT 系统。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694805"
+  },
+  {
+    "post": "Financial_Express/3694804",
+    "datetime": "2026-12-11T18:13:42+00:00",
+    "views": "29",
+    "text": "瑞安航空：向客户通报数据泄露事件。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694804"
+  },
+  {
+    "post": "Financial_Express/3694803",
+    "datetime": "2026-12-11T18:13:22+00:00",
+    "views": "32",
+    "text": "法国经济、财政和工业、能源与数字主权部部长莱斯屈尔表示，法国政府面临六项不信任投票，其中两项将于周一进行。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3694803"
+  },
+  {
     "post": "Financial_Express/3694802",
     "datetime": "2026-12-11T18:10:42+00:00",
-    "views": "35",
+    "views": "55",
     "text": "马斯克否认 SpaceX 与特斯拉合并估值谈判内幕\n金十数据 12 月 12 日讯，针对纽约邮报有关 SpaceX(SPCX.O)与特斯拉(TSLA.O)合并谈判破裂原因的报道，马斯克在社交平台回应其为称“假新闻”。该报道援引两家公司一名共同大股东称，市场传闻合并溢价约为 15%，但马斯克希望特斯拉获得较高溢价，同时 SpaceX 以折价估值合并。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3694801",
     "datetime": "2026-12-11T18:06:22+00:00",
-    "views": "62",
+    "views": "75",
     "text": "俄罗斯联邦安全委员会副主席梅德韦杰夫表示，他与欧洲议会议员举行了会晤。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3694800",
     "datetime": "2026-12-11T18:05:02+00:00",
-    "views": "76",
+    "views": "85",
     "text": "美国参议院拨款委员会将于 12 月 17 日就人工智能举行听证会。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3694799",
     "datetime": "2026-12-11T18:04:22+00:00",
-    "views": "81",
+    "views": "90",
     "text": "美国参议院拨款委员会将于 12 月 17 日举行人工智能听证会。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3694798",
     "datetime": "2026-12-11T18:03:03+00:00",
-    "views": "83",
+    "views": "91",
     "text": "Meta 首席 AI 官 Alexandr Wang：我们推出 PSIVal，这是一个面向个人 AI 智能体的新基准测试。我们希望人们能够把工作交出去，从而腾出时间。为实现这一点，智能体需要具备强大的记忆能力、适应能力和判断力。PSIVal 通过模拟数周乃至数月的时间跨度，测试智能体在这些方面的表现。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3694797",
     "datetime": "2026-12-11T18:03:02+00:00",
-    "views": "83",
+    "views": "91",
     "text": "贝克休斯：美国能源企业三周来首次增加钻井平台。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3694796",
     "datetime": "2026-12-11T18:02:02+00:00",
-    "views": "85",
+    "views": "93",
     "text": "美国至 12 月 11 日当周总钻井总数 608 口，前值 607 口。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3694794",
     "datetime": "2026-12-11T18:01:42+00:00",
-    "views": "86",
+    "views": "94",
     "text": "美国至 12 月 11 日当周天然气钻井总数 126 口，前值 127 口。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3694795",
     "datetime": "2026-12-11T18:01:42+00:00",
-    "views": "86",
+    "views": "94",
     "text": "美国至 12 月 11 日当周石油钻井总数 472 口，前值 470 口。美国至 12 月 11 日当周总钻井总数 608 口，前值 607 口。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3694793",
     "datetime": "2026-12-11T18:01:22+00:00",
-    "views": "88",
+    "views": "96",
     "text": "贝克休斯：截至 12 月 11 日当周，美国天然气钻井平台数量减少 1 座，至 126 座。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3694792",
     "datetime": "2026-12-11T18:00:42+00:00",
-    "views": "91",
+    "views": "98",
     "text": "Meta Platforms(META.O)首席人工智能官：宣布推出全新基准测试 PSIVal，用于评估个人 AI 智能体在模拟数周至数月的长期任务中表现。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3694791",
     "datetime": "2026-12-11T18:00:02+00:00",
-    "views": "91",
+    "views": "95",
     "text": "内塔尼亚胡已在筹划东山再起，誓言要推翻以色列新政府\n已经下台的以色列总理内塔尼亚胡在周四议会投票前对支持者表示：“我会战斗到底，。此次投票使加迪·艾森科特得以接替他出任总理。“每当左翼上台并危及以色列安全时，我们都是这么做的。这次我们还会这样做。”如果这个根基不稳的政府难以承受内部压力，引发激烈的国内纷争，或导致 2027 年举行选举，那么新任反对派领袖内塔尼亚胡可能再次胜出。 卡内基国际和平基金会高级研究员、美国国务院前中东事务顾问 Aaron David Miller 表示：“内塔尼亚胡远未退出政治舞台。他将进入反对派阵营，决心竭尽所能推翻政府，推动举行他认为自己能够获胜的选举。”内塔尼亚胡提醒议员们，不要忘记他为以色列以科技为基础的经济取得成功所发挥的作用，以及过去三年战争中以色列在军事上对伊朗、哈马斯和黎巴嫩真主党造成的重创。他警告称，依赖阿拉伯政党支持的新政府将葬送这个犹太国家。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3694790",
     "datetime": "2026-12-11T17:59:42+00:00",
-    "views": "86",
+    "views": "92",
     "text": "LME 期铜收跌 196 美元，报 11920 美元/吨。LME 期铝收跌 16 美元，报 2739 美元/吨。LME 期锌收涨 20 美元，报 3476 美元/吨。LME 期铅收跌 34 美元，报 1876 美元/吨。LME 期镍收跌 109 美元，报 15225 美元/吨。LME 期锡收跌 795 美元，报 40743 美元/吨。LME 期钴收平，报 49585 美元/吨。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3694789",
     "datetime": "2026-12-11T17:58:22+00:00",
-    "views": "76",
+    "views": "82",
     "text": "法国总统马克龙：希望乌克兰总统泽连斯基在俄罗斯确认节日停火后出席二十国集团会议。",
     "media_only": false,
     "image_url": null,
