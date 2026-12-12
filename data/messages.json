@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3695379",
+    "datetime": "2026-12-12T06:11:42+00:00",
+    "views": "2",
+    "text": "据英国金融时报：Anthropic(ANT.O)早期投资方扬·塔林批 AI 实验室重利轻安全。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3695379"
+  },
+  {
+    "post": "Financial_Express/3695378",
+    "datetime": "2026-12-12T06:11:22+00:00",
+    "views": "2",
+    "text": "Anthropic 遭早期投资者指责：将利润置于安全之上\nAnthropic 的首位主要投资者指责这家估值达万亿的企业以及其他头部人工智能实验室，任由市场压力凌驾于安全考量之上，同时呼吁暂停训练新模型。 互联网通话软件 Skype 的联合创始人 JaanTallinn 曾在 2021 年牵头完成 Anthropic 的首轮融资。 他认为，Anthropic 与 OpenAI 近期提出的放缓发展方案——即所谓“把控前沿节奏”，并没有留出充足时间，让安全研究跟上模型能力迭代的步伐，这可能给人类带来毁灭性后果。 “现在很明显，我们是在玩俄罗斯轮盘赌，”他说，“下一代 AI 模型始终存在失控的潜在风险。”Anthropic 拒绝置评。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3695378"
+  },
+  {
     "post": "Financial_Express/3695377",
     "datetime": "2026-12-12T06:10:02+00:00",
-    "views": "3",
+    "views": "5",
     "text": "塞尔维亚一家国防工厂发生大规模爆炸，造成多人受伤。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3695376",
     "datetime": "2026-12-12T06:08:03+00:00",
-    "views": "11",
+    "views": "12",
     "text": "Anthropic 早期投资者扬·塔林指责人工智能实验室将利润置于安全之上。",
     "media_only": false,
     "image_url": null,
@@ -52990,23 +53008,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3689458"
-  },
-  {
-    "post": "Financial_Express/3689456",
-    "datetime": "2026-12-10T06:12:22+00:00",
-    "views": "52",
-    "text": "华新科技：与国家超级计算郑州中心战略合作 布局存储再利用与绿色算力\n华新科技今日官微消息，公司控股子公司慧镕科技与国家超级计算郑州中心举行座谈交流，完成战略合作协议签署。双方围绕存储产品检测、再制造及再利用达成长期战略合作，将共同探索创新产业合作与推广模式。双方将深化存储再利用与超算应用场景的融合，共建存储模组产品测试方法体系，加快合作成果落地。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689456"
-  },
-  {
-    "post": "Financial_Express/3689455",
-    "datetime": "2026-12-10T06:12:02+00:00",
-    "views": "54",
-    "text": "美国民主党拟成立 AI 特别委员会 为行业发展设监管护栏\n随着人工智能(AI)技术飞速发展，普通美国民众乃至推动这项技术快速进步的企业自身都感到不安，美国国会民主党人计划成立一个 AI 特别联合委员会，为这项技术的发展设立监管护栏。密歇根州民主党参议员 Elissa Slotkin 周三晚在 X 平台发帖，宣布民主党参议员投票支持成立该委员会。她表示：“通过这次投票，我们向美国人民发出一个强烈信号：我们听到了他们的迫切呼声，希望政府为 AI 设立真正的监管护栏，以保护我们的经济和国家安全。我感谢同僚们投下的赞成票，并期待在 1 月初之前争取参议院共和党人和众议院的支持。”民主党将于明年 1 月掌控国会参众两院，并将争取在明年初正式成立这一新委员会。AI 可能带来的剧烈变化，尤其是对就业市场的冲击，以及公众对数据中心的普遍反对，在美国中期选举中成为一个影响重大、同时引发尖锐分歧的议题。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689455"
   }
 ]
