@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3695386",
     "datetime": "2026-12-12T06:27:02+00:00",
-    "views": "3",
+    "views": "4",
     "text": "马来西亚东海岸铁路首段工程正式开通运营\n金十数据 12 月 12 日讯，由中国企业承建的马来西亚东海岸铁路（马东铁）项目哥打巴鲁至鹅唛段（即首段工程）12 日正式开通运营。马东铁项目首段工程全长约 520 公里，途经吉兰丹、登嘉楼、彭亨和雪兰莪四州，设有 16 座车站。作为中马高质量共建“一带一路”的旗舰项目，由中国交通建设集团有限公司承建的马东铁是马来西亚历史上首条采用标准轨距的电气化客货共线铁路，设计全长 600 多公里。项目连接马来半岛东西海岸，将促进沿线地区互联互通，带动马来西亚东海岸地区经济发展。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3695385",
     "datetime": "2026-12-12T06:23:22+00:00",
-    "views": "17",
+    "views": "47",
     "text": "OpenAI Codex 产品负责人：GPT-6.3 Astra 能很好地应对时间限制。可以试着对它说“快点，我 2 分钟内需要这个”或者“你可以花 20 分钟处理这个，没问题，这不急，而且我希望它非常完善”。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3695384",
     "datetime": "2026-12-12T06:19:03+00:00",
-    "views": "56",
+    "views": "86",
     "text": "OpenAI Codex 负责人 Tibo：新模型 GPT‑6.3 Astra 对时间限制指令响应效果良好。你可以试着对它说：“快点，我两分钟内就要”，或者“这个你可以花二十分钟，不急，我希望成品打磨得很完善”。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3695383",
     "datetime": "2026-12-12T06:17:02+00:00",
-    "views": "61",
+    "views": "62",
     "text": "英国首相伯纳姆的十年规划被当下多重危机掩盖\n英国首相安迪·伯纳姆准备推出一份宏大的十年计划，重塑英国，但他眼下难题缠身：一项棘手的税收政策待抉择，同时他还需要解释自己与曼城足球俱乐部所有者的往来。 伯纳姆将赴迈阿密出席他就任后的首次二十国集团峰会，议程重点包括美伊对峙以及人工智能相关安全风险；回国后，他将于周四发布《英国规划》。 政府官员担忧，不断走高的抵押贷款和能源账单，会让目前为数不多的生活成本纾困政策形同虚设。自上任以来，伯纳姆已经推迟了数个“两难”政策抉择。",
     "media_only": false,
     "image_url": null,
@@ -52675,59 +52675,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3689501"
-  },
-  {
-    "post": "Financial_Express/3689500",
-    "datetime": "2026-12-10T06:30:42+00:00",
-    "views": "65",
-    "text": "沪深两市成交额超 1.5 万亿元，较上日此时放量 2393 亿元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689500"
-  },
-  {
-    "post": "Financial_Express/3689499",
-    "datetime": "2026-12-10T06:29:42+00:00",
-    "views": "72",
-    "text": "韩国总统李在明在访问秘鲁期间将参观一家海军造船厂。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689499"
-  },
-  {
-    "post": "Financial_Express/3689497",
-    "datetime": "2026-12-10T06:29:23+00:00",
-    "views": "69",
-    "text": "摩根大通：将博通(AVGO.O)目标价从 580 美元上调至 600 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689497"
-  },
-  {
-    "post": "Financial_Express/3689498",
-    "datetime": "2026-12-10T06:29:23+00:00",
-    "views": "72",
-    "text": "韩国总统李在明将于 12 月 13 日至 15 日访问迈阿密出席 G20 峰会。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689498"
-  },
-  {
-    "post": "Financial_Express/3689496",
-    "datetime": "2026-12-10T06:29:22+00:00",
-    "views": "68",
-    "text": "机构：2026 年第三季度全球前十大晶圆代工厂产值季增 13.9%\n金十数据 12 月 10 日讯，根据 TrendForce 集邦咨询最新晶圆代工产业研究，2026 年第三季全球前十大晶圆代工厂总产值成长至 609.4 亿美元，再创新高，季增幅为 13.9%。在先进制程，增长动能来自 iPhone 新机、高性能运算（HPC）两大需求刺激出货。成熟制程方面，iPhone 新机备货带动周边 IC 需求，以及 AI 周边 IC 订单续强，支撑成熟制程产能利用率在高位。此外，部分代工厂商下半年涨价的晶圆于第三季起生效，皆有利营收表现。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689496"
-  },
-  {
-    "post": "Financial_Express/3689495",
-    "datetime": "2026-12-10T06:29:03+00:00",
-    "views": "59",
-    "text": "韩国总统李在明将于 12 月 13 日至 19 日访问美国和秘鲁。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3689495"
   }
 ]
