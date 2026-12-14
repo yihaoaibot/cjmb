@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3699235",
+    "datetime": "2026-12-14T18:32:02+00:00",
+    "views": "6",
+    "text": "美国煤炭：截至 12 月 11 日当周，伊利诺伊盆地煤炭价格持平于每吨 56.00 美元。粉河盆地煤炭价格持平于每吨 14.65 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699235"
+  },
+  {
+    "post": "Financial_Express/3699233",
+    "datetime": "2026-12-14T18:31:22+00:00",
+    "views": "10",
+    "text": "美国煤炭：截至 12 月 11 日当周，Central App 煤炭价格持平于每吨 88.00 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699233"
+  },
+  {
+    "post": "Financial_Express/3699234",
+    "datetime": "2026-12-14T18:31:22+00:00",
+    "views": "10",
+    "text": "美国煤炭：截至 12 月 11 日当周，Northern App 煤炭价格持平于每吨 68.00 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699234"
+  },
+  {
+    "post": "Financial_Express/3699232",
+    "datetime": "2026-12-14T18:31:02+00:00",
+    "views": "11",
+    "text": "埃及总统：我们呼吁二十国集团应对保护主义并降低贸易成本。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699232"
+  },
+  {
+    "post": "Financial_Express/3699231",
+    "datetime": "2026-12-14T18:30:23+00:00",
+    "views": "13",
+    "text": "新西兰房地产协会（REINZ）：经季节性调整的 11 月房屋价格中位数较上月上涨 0.2%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699231"
+  },
+  {
+    "post": "Financial_Express/3699230",
+    "datetime": "2026-12-14T18:30:22+00:00",
+    "views": "13",
+    "text": "上期所原油期货夜盘收跌 0.26%，报 543.30 元人民币/桶。沪金夜盘收跌 1.01%，沪银收跌 3.53%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3699230"
+  },
+  {
     "post": "Financial_Express/3699229",
     "datetime": "2026-12-14T18:29:42+00:00",
-    "views": "4",
+    "views": "45",
     "text": "埃及总统：我们致力于改善商业环境，赋能私营部门以实现经济增长。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3699228",
     "datetime": "2026-12-14T18:25:42+00:00",
-    "views": "54",
+    "views": "58",
     "text": "英国监管机构要求 Meta 向竞争对手开放 WhatsApp 允许第三方 AI 智能体接入\n金十数据 12 月 15 日讯，英国竞争与市场管理局（CMA）宣布采取临时措施，要求 Meta Platforms(META.O)允许其他 AI 智能体在 WhatsApp 上运营，并维持调查启动前的接入条件，以防止 Meta 利用平台优势排挤竞争对手。CMA 认为，Meta 可能通过限制第三方 AI 智能体接入，同时优先推广自有 Muse 智能体，削弱市场竞争并限制用户选择。相关措施将在调查期间持续生效，但尚不代表监管机构已认定 Meta 违反竞争法。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3699227",
     "datetime": "2026-12-14T18:25:02+00:00",
-    "views": "55",
+    "views": "58",
     "text": "巴克莱将委内瑞拉债券评级从“持有”下调至“减持”。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3699226",
     "datetime": "2026-12-14T18:24:42+00:00",
-    "views": "56",
+    "views": "59",
     "text": "特朗普媒体与科技集团发言人：98.8%的股东投票批准与 TAE Technologies 的合并。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3699225",
     "datetime": "2026-12-14T18:24:22+00:00",
-    "views": "57",
+    "views": "59",
     "text": "苹果(AAPL.O)：宣布 Siri 人工智能 27.3 软件更新今日上线。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3699224",
     "datetime": "2026-12-14T18:24:03+00:00",
-    "views": "56",
+    "views": "58",
     "text": "苹果公司：宣布今日推出 27.3 版本 Siri 人工智能软件更新。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3699223",
     "datetime": "2026-12-14T18:24:02+00:00",
-    "views": "56",
+    "views": "58",
     "text": "法国极右翼总统候选人勒庞：若当选，将推出税率介于 5%至 32%的五档累进企业税制，以减轻小企业税收负担，同时取消针对大型企业的附加税。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3699222",
     "datetime": "2026-12-14T18:23:42+00:00",
-    "views": "57",
+    "views": "59",
     "text": "纽约州起诉特朗普政府，要求阻止 RWE 海上风电和解协议。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3699221",
     "datetime": "2026-12-14T18:23:22+00:00",
-    "views": "58",
+    "views": "60",
     "text": "埃塞俄比亚政府：已取得必要同意，书面决议已获通过。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3699220",
     "datetime": "2026-12-14T18:23:02+00:00",
-    "views": "59",
+    "views": "61",
     "text": "埃塞俄比亚政府：已接受涉及现有票据本金总额 983,782,000 美元的有效的参与指示。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3699219",
     "datetime": "2026-12-14T18:22:42+00:00",
-    "views": "59",
+    "views": "61",
     "text": "埃塞俄比亚政府表示，已接受针对现有票据本金总额 9.83782 亿美元的有效参与指示。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3699217",
     "datetime": "2026-12-14T18:20:42+00:00",
-    "views": "61",
+    "views": "62",
     "text": "欧盟委员会主席冯德莱恩：欧洲人渴望和平，但乌克兰人更为渴望。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3699216",
     "datetime": "2026-12-14T18:20:02+00:00",
-    "views": "62",
+    "views": "63",
     "text": "OpenAI 宣布整合 Chat 与 Work 功能，简化 ChatGPT 使用体验。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +182,7 @@
   {
     "post": "Financial_Express/3699215",
     "datetime": "2026-12-14T18:19:23+00:00",
-    "views": "63",
+    "views": "64",
     "text": "埃塞俄比亚政府宣布其 10 亿美元欧洲债券的交换要约及同意征求结果。",
     "media_only": false,
     "image_url": null,
@@ -31138,14 +31192,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3695756"
-  },
-  {
-    "post": "Financial_Express/3695755",
-    "datetime": "2026-12-12T18:31:02+00:00",
-    "views": "182",
-    "text": "马斯克：（SpaceX 星舰‑超重型助推器是）人类有史以来制造过的动力最强的运载装置。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3695755"
   }
 ]
