@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3702794",
+    "datetime": "2026-12-15T21:02:22+00:00",
+    "views": "4",
+    "text": "智利央行表示，未来几个月通胀率预计将达到 5%，回落至 3%的时间推迟至 2028 年年中。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702794"
+  },
+  {
+    "post": "Financial_Express/3702793",
+    "datetime": "2026-12-15T21:01:43+00:00",
+    "views": "11",
+    "text": "英伟达股价较历史高点下跌 50%，市值蒸发 2.9 万亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702793"
+  },
+  {
+    "post": "Financial_Express/3702792",
+    "datetime": "2026-12-15T21:01:42+00:00",
+    "views": "10",
+    "text": "美股收盘：三大股指收跌 Anthropic 涨近 5%\n金十数据 12 月 16 日讯，美股周二收盘，道指初步收跌 1.6%，标普 500 指数跌 1.3%，纳指跌 0.87%。Anthropic(ANT.O)涨 4.8%创收盘新高，SK 海力士(SKHY.O)跌 5.3%，英伟达(NVDA.O)跌 3.5%，甲骨文(ORCL.N)和 Cloudflare(NET.N)涨约 10%。纳斯达克中国金龙指数收跌 1.2%，阿里巴巴(BABA.N)跌 2.8%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702792"
+  },
+  {
+    "post": "Financial_Express/3702791",
+    "datetime": "2026-12-15T21:01:22+00:00",
+    "views": "13",
+    "text": "日本 10 月持有美国国债 1.094 万亿美元，9 月为 1.063 万亿美元。英国 10 月持有美国国债 9450 亿美元，9 月为 9860 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702791"
+  },
+  {
+    "post": "Financial_Express/3702789",
+    "datetime": "2026-12-15T21:01:02+00:00",
+    "views": "16",
+    "text": "美国 10 月长期资本净流入 -137 亿美元，前值由 1553 亿美元修正为 1601 亿美元。\n美国 10 月国际资本净流入 191 亿美元，前值由 2610 亿美元修正为 2656 亿美元。\n美国 10 月外资净买入美国公债 -228 亿美元，前值 808 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702789"
+  },
+  {
+    "post": "Financial_Express/3702790",
+    "datetime": "2026-12-15T21:01:02+00:00",
+    "views": "16",
+    "text": "美股收盘：三大股指集体收跌\n道指跌 1.62%，标普 500 指数跌 1.30%，纳指跌 0.88%。汽车地带跌 5.77%，杰克亨利跌 5.32%，Ulta 美容产品跌 5.09%，辉瑞跌 4.97%，亿客行跌 4.95%，NVR Inc 跌 4.93%，因塞特医疗跌 4.83%。“七姐妹”方面：特斯拉涨 1.01%，Meta Platforms 跌 0.19%，亚马逊跌 0.94%，微软跌 1.35%，苹果跌 1.43%，谷歌跌 1.53%，英伟达跌 3.54%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3702790"
+  },
+  {
     "post": "Financial_Express/3702788",
     "datetime": "2026-12-15T21:00:42+00:00",
-    "views": "3",
+    "views": "17",
     "text": "智利央行：该决定并非一致通过。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3702787",
     "datetime": "2026-12-15T21:00:27+00:00",
-    "views": "6",
+    "views": "16",
     "text": "智利央行将基准利率设定为 4.75%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3702786",
     "datetime": "2026-12-15T21:00:24+00:00",
-    "views": "7",
+    "views": "16",
     "text": "纳斯达克中国金龙指数收跌 1.09%\n虎虎科技跌 9.43%，小马智行跌 8.00%，天演药业跌 7.12%，亿航跌 6.94%，蔚来跌 6.21%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3702783",
     "datetime": "2026-12-15T21:00:23+00:00",
-    "views": "7",
+    "views": "13",
     "text": "美国 10 月国际资本净流入 191 亿美元，前值由 2610 亿美元修正为 2656 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3702784",
     "datetime": "2026-12-15T21:00:23+00:00",
-    "views": "7",
+    "views": "13",
     "text": "美国 10 月外资净买入美国公债 -228 亿美元，前值 808 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3702785",
     "datetime": "2026-12-15T21:00:23+00:00",
-    "views": "7",
+    "views": "15",
     "text": "美国财政部：截至 12 月 14 日，美国政府距离 41.1 万亿美元的借款上限还有 4917 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3702782",
     "datetime": "2026-12-15T21:00:22+00:00",
-    "views": "7",
+    "views": "13",
     "text": "美国 10 月长期资本净流入 -137 亿美元，前值由 1553 亿美元修正为 1601 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3702781",
     "datetime": "2026-12-15T20:58:02+00:00",
-    "views": "19",
+    "views": "23",
     "text": "亚马逊(AMZN.O)：纽约市《配送保护法》若成为法律，可能导致 5000 个工作岗位流失。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3702780",
     "datetime": "2026-12-15T20:57:02+00:00",
-    "views": "23",
+    "views": "27",
     "text": "亚马逊警告称，如果纽约市《配送保护法案》成为法律，可能导致 5000 个工作岗位流失。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3702779",
     "datetime": "2026-12-15T20:56:02+00:00",
-    "views": "27",
+    "views": "31",
     "text": "以色列总理召开新政府首次安全内阁会议\n当地时间 15 日，以色列总理埃森科特主持召开新政府首次安全内阁会议，讨论加沙地带、黎巴嫩、叙利亚和伊朗等方向局势。以总理办公室当天还发表声明，否认政府已批准加沙地带相关计划。据悉，当天的安全内阁会议持续约两小时，与会部长在会上签署了保密文件，并听取了有关加沙地带、黎巴嫩、叙利亚和伊朗局势的深度汇报。有消息称，此次会议在埃森科特预计赴美国展开首次访问前一周举行，届时他将与美国总统特朗普举行会晤。针对此前有关以色列政府已批准加沙地带相关行动计划的报道，以色列总理办公室 15 日晚间发表声明予以否认，称相关报道完全失实，政府尚未就此进行讨论。（央视）",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3702778",
     "datetime": "2026-12-15T20:55:42+00:00",
-    "views": "26",
+    "views": "30",
     "text": "以色列总理召开新政府首次安全内阁会议\n金十数据 12 月 16 日讯，当地时间 15 日，以色列总理埃森科特主持召开新政府首次安全内阁会议，讨论加沙地带、黎巴嫩、叙利亚和伊朗等方向局势。以总理办公室当天还发表声明，否认政府已批准加沙地带相关计划。据悉，当天的安全内阁会议持续约两小时，与会部长在会上签署了保密文件，并听取了有关加沙地带、黎巴嫩、叙利亚和伊朗局势的深度汇报。有消息称，此次会议在埃森科特预计赴美国展开首次访问前一周举行，届时他将与美国总统特朗普举行会晤。针对此前有关以色列政府已批准加沙地带相关行动计划的报道，以色列总理办公室 15 日晚间发表声明予以否认，称相关报道完全失实，政府尚未就此进行讨论。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3702777",
     "datetime": "2026-12-15T20:55:22+00:00",
-    "views": "25",
+    "views": "29",
     "text": "据美国财经媒体 Semafor：英伟达(NVDA.O)给予亚马逊(AMZN.O)一整年的时间来支付芯片款项。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3702776",
     "datetime": "2026-12-15T20:54:02+00:00",
-    "views": "27",
+    "views": "31",
     "text": "英伟达给予亚马逊一整年时间支付芯片款项。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3702775",
     "datetime": "2026-12-15T20:53:02+00:00",
-    "views": "32",
+    "views": "37",
     "text": "美国民主党领导人：AI 辅助的网络安全事件频发 国会将制定应对计划\n金十数据 12 月 16 日讯，美国参议院民主党领袖舒默：上周针对政府网站爆发的最新一波人工智能辅助网络攻击，再次提醒我们：面对这一威胁，国会绝不能袖手旁观。我正在推出一项三管齐下的网络安全计划，以保护美国关键基础设施免受人工智能驱动的网络攻击，同时我正积极推动重新授权并为“州和地方网络安全补助金计划”提供充足资金。参议院民主党人将优先推进国家网络安全的改革和投资，确保各州、地方政府及社区拥有抵御这些日益危险的攻击所需的资源。",
     "media_only": false,
     "image_url": null,
@@ -57229,14 +57283,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3696404"
-  },
-  {
-    "post": "Financial_Express/3696403",
-    "datetime": "2026-12-13T21:01:22+00:00",
-    "views": "105",
-    "text": "微软就 Azure：（就此前多个地区出现存储问题）初步分析未发现发生网络安全事件的证据。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3696403"
   }
 ]
