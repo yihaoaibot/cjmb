@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3705456",
+    "datetime": "2026-12-16T16:13:22+00:00",
+    "views": "2",
+    "text": "美国加州机动车辆管理局：已收到特斯拉(TSLA.O)提交的无人驾驶测试许可申请，目前正在审核。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705456"
+  },
+  {
+    "post": "Financial_Express/3705455",
+    "datetime": "2026-12-16T16:12:42+00:00",
+    "views": "3",
+    "text": "据美联社：美国劳工部将与 Anthropic(ANT.O)和英伟达(NVDA.O)等公司合作。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705455"
+  },
+  {
     "post": "Financial_Express/3705454",
     "datetime": "2026-12-16T16:12:23+00:00",
-    "views": "2",
+    "views": "34",
     "text": "乌克兰寻求更换央行第一副行长谢尔盖·尼古拉伊丘克。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3705453",
     "datetime": "2026-12-16T16:10:43+00:00",
-    "views": "34",
+    "views": "36",
     "text": "梵蒂冈：教皇利奥敦促赫尔佐格恢复外交对话，推动实现“公正持久的和平”。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3705452",
     "datetime": "2026-12-16T16:10:42+00:00",
-    "views": "34",
+    "views": "36",
     "text": "梵蒂冈：教皇利奥周三与以色列总统赫尔佐格通电话，对约旦河西岸和加沙针对平民的暴力行为表示关切。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3705450",
     "datetime": "2026-12-16T16:07:22+00:00",
-    "views": "37",
+    "views": "67",
     "text": "据美联社：美国启动一项计划，监测人工智能如何影响经济。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3705439",
     "datetime": "2026-12-16T16:00:43+00:00",
-    "views": "74",
+    "views": "104",
     "text": "法国国家统计与经济研究所（INSEE）预计，2026 年第四季度法国经济将增长 0.3%。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3705438",
     "datetime": "2026-12-16T16:00:42+00:00",
-    "views": "74",
+    "views": "104",
     "text": "法国国家统计与经济研究所（INSEE）预计，到 2027 年年中，法国失业率将升至 8.5%。",
     "media_only": false,
     "image_url": null,
@@ -58183,59 +58201,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3698966"
-  },
-  {
-    "post": "Financial_Express/3698965",
-    "datetime": "2026-12-14T16:15:03+00:00",
-    "views": "117",
-    "text": "美国特使库什纳：周末谈判后，停火期限得以延长。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698965"
-  },
-  {
-    "post": "Financial_Express/3698964",
-    "datetime": "2026-12-14T16:15:02+00:00",
-    "views": "117",
-    "text": "沙特阿拉伯与美国已同意购买最多 48 架 F-35 战机；将开始与洛克希德马丁(LMT.N)就价值约 243 亿美元的合同进行谈判。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698964"
-  },
-  {
-    "post": "Financial_Express/3698963",
-    "datetime": "2026-12-14T16:14:22+00:00",
-    "views": "91",
-    "text": "苹果(AAPL.O)可能在 2027 年停止生产配备 Mini-LED 屏幕的 MacBook Pro 机型。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698963"
-  },
-  {
-    "post": "Financial_Express/3698962",
-    "datetime": "2026-12-14T16:14:02+00:00",
-    "views": "93",
-    "text": "库什纳表示，俄罗斯已同意在 12 月 24 日至 26 日期间进一步停火。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698962"
-  },
-  {
-    "post": "Financial_Express/3698961",
-    "datetime": "2026-12-14T16:13:22+00:00",
-    "views": "94",
-    "text": "美国联邦存款保险公司（FDIC）通过关于由受保存款机构发行支付稳定币的最终规则。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698961"
-  },
-  {
-    "post": "Financial_Express/3698960",
-    "datetime": "2026-12-14T16:13:02+00:00",
-    "views": "93",
-    "text": "苹果可能在 2027 年停止生产配备 Mini-LED 屏幕的 MacBook Pro 机型。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698960"
   }
 ]
