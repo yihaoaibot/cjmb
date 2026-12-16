@@ -1,8 +1,98 @@
 [
   {
+    "post": "Financial_Express/3704936",
+    "datetime": "2026-12-16T13:02:23+00:00",
+    "views": "1",
+    "text": "Sphere Entertainment:新场馆将设在奥兰多环球影城。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704936"
+  },
+  {
+    "post": "Financial_Express/3704937",
+    "datetime": "2026-12-16T13:02:23+00:00",
+    "views": "1",
+    "text": "沙特财富基金将 EA 并入 Savvy，打造游戏巨头。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704937"
+  },
+  {
+    "post": "Financial_Express/3704935",
+    "datetime": "2026-12-16T13:02:22+00:00",
+    "views": "1",
+    "text": "美国金融科技公司 Ramp 获 Coatue 领投新一轮融资，估值升至 780 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704935"
+  },
+  {
+    "post": "Financial_Express/3704934",
+    "datetime": "2026-12-16T13:02:02+00:00",
+    "views": "1",
+    "text": "Sphere Entertainment 计划在环球影城开发场馆。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704934"
+  },
+  {
+    "post": "Financial_Express/3704933",
+    "datetime": "2026-12-16T13:01:43+00:00",
+    "views": "1",
+    "text": "WTI 原油日内涨 2%，现报 77.21 美元/桶。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704933"
+  },
+  {
+    "post": "Financial_Express/3704932",
+    "datetime": "2026-12-16T13:01:42+00:00",
+    "views": "1",
+    "text": "德勤：合作助力跨混合环境的人工智能核心基础设施现代化。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704932"
+  },
+  {
+    "post": "Financial_Express/3704931",
+    "datetime": "2026-12-16T13:01:24+00:00",
+    "views": "4",
+    "text": "TeraWulf 在 Lake Mariner 交付 168 兆瓦人工智能数据中心，将平均年度运行率租赁收入提高至约 5 亿美元.",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704931"
+  },
+  {
+    "post": "Financial_Express/3704929",
+    "datetime": "2026-12-16T13:01:23+00:00",
+    "views": "4",
+    "text": "美国议员拟推动设立类似 FDA 的人工智能监管机构\n金十数据 12 月 16 日讯，美国俄亥俄州民主党众议员格雷格·兰兹曼计划于周三提出一项法案，旨在设立一个类似美国食品药品监督管理局（FDA）的独立联邦机构，负责监管人工智能模型。根据这项名为《联邦人工智能监管法案》的立法提案由 CNBC 独家获得，美国将设立一个由五名委员组成的监管机构，委员由总统任命并经参议院确认。该委员会将有权向通用人工智能模型颁发和吊销许可证、处以最高 1000 万美元的民事罚款，并将涉嫌犯罪的案件移交司法部门处理。开发商必须在模型发生自主性安全违规事件或网络攻击，或对模型作出重大修改后的 30 天内向该委员会报告。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704929"
+  },
+  {
+    "post": "Financial_Express/3704930",
+    "datetime": "2026-12-16T13:01:23+00:00",
+    "views": "4",
+    "text": "甲醇连续主力合约日内涨 3%，现报 3107.00 元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704930"
+  },
+  {
+    "post": "Financial_Express/3704928",
+    "datetime": "2026-12-16T13:01:22+00:00",
+    "views": "4",
+    "text": "据《华尔街日报》：数据智能公司 Databricks 获得新一轮投资，估值升至 2360 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704928"
+  },
+  {
     "post": "Financial_Express/3704927",
     "datetime": "2026-12-16T13:00:42+00:00",
-    "views": "1",
+    "views": "6",
     "text": "Databricks 在新一轮投资中估值达到 2360 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +101,7 @@
   {
     "post": "Financial_Express/3704926",
     "datetime": "2026-12-16T13:00:29+00:00",
-    "views": "1",
+    "views": "6",
     "text": "聚丙烯连续主力合约日内涨 2%，现报 8209.00 元。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +110,7 @@
   {
     "post": "Financial_Express/3704925",
     "datetime": "2026-12-16T13:00:28+00:00",
-    "views": "1",
+    "views": "6",
     "text": "Ramp 在 Coatue 领投的融资轮中估值达到 780 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +119,7 @@
   {
     "post": "Financial_Express/3704924",
     "datetime": "2026-12-16T13:00:25+00:00",
-    "views": "1",
+    "views": "7",
     "text": "塑料连续主力合约日内涨 2%，现报 7807.00 元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +128,7 @@
   {
     "post": "Financial_Express/3704922",
     "datetime": "2026-12-16T13:00:24+00:00",
-    "views": "1",
+    "views": "9",
     "text": "白银连续主力合约日内跌 1%，现报 10066.00 元。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +137,7 @@
   {
     "post": "Financial_Express/3704923",
     "datetime": "2026-12-16T13:00:24+00:00",
-    "views": "1",
+    "views": "9",
     "text": "布伦特原油突破 85 美元/桶，日内涨 2.20%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +146,7 @@
   {
     "post": "Financial_Express/3704921",
     "datetime": "2026-12-16T13:00:23+00:00",
-    "views": "1",
+    "views": "9",
     "text": "聚丙烯连续主力合约日内涨 1%，现报 8180.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +155,7 @@
   {
     "post": "Financial_Express/3704920",
     "datetime": "2026-12-16T13:00:22+00:00",
-    "views": "1",
+    "views": "9",
     "text": "国内期货夜盘开盘\n氢氧化锂连续涨 6.00%，碳酸锂连续涨 5.31%，多晶硅连续涨 4.01%，集运指数欧线期货连续涨 2.87%，工业硅连续涨 2.81%，燃料油连续涨 2.52%，甲醇连续涨 2.42%，上海原油连续涨 2.41%，低硫燃料油连续涨 2.35%，沥青连续涨 2.35%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +164,7 @@
   {
     "post": "Financial_Express/3704919",
     "datetime": "2026-12-16T12:59:42+00:00",
-    "views": "1",
+    "views": "9",
     "text": "海南省与中国盐业集团有限公司签署战略合作协议\n海南日报消息，12 月 16 日，海南省政府与中国盐业集团有限公司在海口签署战略合作协议。根据协议，双方将在盐业资源业务专业化整合、推动海南盐业产业转型升级、完善食盐保供与健康服务体系、推进区域总部建设与开放合作等领域开展合作。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +173,7 @@
   {
     "post": "Financial_Express/3704918",
     "datetime": "2026-12-16T12:59:22+00:00",
-    "views": "4",
+    "views": "8",
     "text": "波罗的海干散货运价指数跌 0.93%，至 3193 点。",
     "media_only": false,
     "image_url": null,
@@ -57283,104 +57373,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3698537"
-  },
-  {
-    "post": "Financial_Express/3698536",
-    "datetime": "2026-12-14T13:02:43+00:00",
-    "views": "50",
-    "text": "白银连续主力合约日内跌 1%，现报 10187.00 元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698536"
-  },
-  {
-    "post": "Financial_Express/3698535",
-    "datetime": "2026-12-14T13:02:42+00:00",
-    "views": "49",
-    "text": "欧佩克月报：俄罗斯 11 月石油日产量较 10 月减少 21.8 万桶，降至 848.8 万桶。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698535"
-  },
-  {
-    "post": "Financial_Express/3698534",
-    "datetime": "2026-12-14T13:02:23+00:00",
-    "views": "51",
-    "text": "Strategy 将股票回购授权从 40 亿美元提高至 50 亿美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698534"
-  },
-  {
-    "post": "Financial_Express/3698533",
-    "datetime": "2026-12-14T13:02:22+00:00",
-    "views": "51",
-    "text": "强生：全球医疗技术业务执行副总裁兼董事长蒂姆·施密德，以及执行副总裁兼首席技术运营与风险官凯瑟琳·温格尔将退休。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698533"
-  },
-  {
-    "post": "Financial_Express/3698531",
-    "datetime": "2026-12-14T13:01:43+00:00",
-    "views": "55",
-    "text": "欧佩克月报：将 2026 年全球石油需求增长预测下调至每日 12 万桶，维持 2027 年全球石油需求增长预测不变。（此前 2026 年预测为 18 万桶/日，2027 年为 255 万桶/日）沙特告知欧佩克，该国 11 月原油日产量为 930 万桶，低于 10 月的 1056.3 万桶。欧佩克+11 月原油产量（含前成员国阿联酋）日均 4145 万桶，较 10 月增加约 11 万桶。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698531"
-  },
-  {
-    "post": "Financial_Express/3698532",
-    "datetime": "2026-12-14T13:01:43+00:00",
-    "views": "56",
-    "text": "英国 10 年期国债收益率自 8 月 26 日以来首次跌破 5%，当日下跌 3 个基点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698532"
-  },
-  {
-    "post": "Financial_Express/3698530",
-    "datetime": "2026-12-14T13:01:42+00:00",
-    "views": "54",
-    "text": "OpenAI 拟斥资至少 80 亿美元在得州新建 AI 数据中心\n金十数据 12 月 14 日讯，据美国财经媒体 Semafor 报道，OpenAI 计划在美国得克萨斯州伊斯特兰县建设至少两座大型人工智能数据中心，每座数据中心的投资额至少为 40 亿美元。该项目名为“Project Primrose”，计划占地 3500 英亩，土地将向亿万富翁威尔克斯家族租赁。当地官员正在考虑给予该项目为期 10 年的财产税减免优惠，作为交换，每座数据中心每年需支付 600 万美元。OpenAI 还承诺提供 5000 万美元的社区发展资金，并表示将自行承担电力成本，且不会使用当地公共供水系统的水资源进行冷却。若获得相关审批，该项目最早可能于 2027 年夏季开工建设。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698530"
-  },
-  {
-    "post": "Financial_Express/3698527",
-    "datetime": "2026-12-14T13:01:23+00:00",
-    "views": "49",
-    "text": "欧佩克月报：欧佩克+11 月原油产量（含前成员国阿联酋）日均 4145 万桶，较 10 月增加约 11 万桶。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698527"
-  },
-  {
-    "post": "Financial_Express/3698528",
-    "datetime": "2026-12-14T13:01:23+00:00",
-    "views": "49",
-    "text": "俄罗斯国防部：宣布 12 月 24 日至 26 日在乌克兰停火。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698528"
-  },
-  {
-    "post": "Financial_Express/3698529",
-    "datetime": "2026-12-14T13:01:23+00:00",
-    "views": "49",
-    "text": "SAFE Pro 与美国陆军签订为期五年的协议，通过陆军无人机系统市场销售 AI 威胁测绘能力。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698529"
-  },
-  {
-    "post": "Financial_Express/3698526",
-    "datetime": "2026-12-14T13:01:03+00:00",
-    "views": "39",
-    "text": "强生公司： 哈尼·阿布哈尔卡将加入执行委员会，同时领导全球外科业务。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698526"
   }
 ]
