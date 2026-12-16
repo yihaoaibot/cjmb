@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3705427",
+    "datetime": "2026-12-16T15:54:22+00:00",
+    "views": "1",
+    "text": "Arm 表示，Anthropic 与 HHMI Janelia 研究园区正将科学研究拓展至机器人、工业自动化及其他物理 AI 应用领域。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705427"
+  },
+  {
+    "post": "Financial_Express/3705426",
+    "datetime": "2026-12-16T15:52:42+00:00",
+    "views": "32",
+    "text": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议\n意法半导体扩大了与亚马逊云科技(AWS)的合作关系，与这家美国科技公司签署第二份价值数十亿美元的供应协议，为人工智能数据中心提供激光器。意法半导体周三在声明中表示，协议包含认股权证，给予亚马逊旗下 AWS 最多购买 1,360 万股该公司股票的权利，相关权证将分批归属。认股权证的初始行权价约为 40.80 美元，归属期为七年。意法半导体微控制器业务集团总裁 Remi el-Ouazzane 在媒体电话会议上表示，这项价值数十亿美元的协议是在今年 2 月宣布的协议基础上进一步扩大合作，预计从 2028 年开始对公司业绩产生影响。公司拒绝进一步透露协议的具体金额或期限。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705426"
+  },
+  {
     "post": "Financial_Express/3705425",
     "datetime": "2026-12-16T15:52:22+00:00",
-    "views": "1",
+    "views": "32",
     "text": "Arm Holdings：Arm 与 Anthropic 携手合作，将 AI 智能体连接至物理世界。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3705424",
     "datetime": "2026-12-16T15:52:02+00:00",
-    "views": "2",
+    "views": "33",
     "text": "欧盟与印度正式签署贸易协定，降低对美依赖\n金十数据 12 月 16 日讯，印度与欧盟周三正式签署贸易协定，结束近 20 年的谈判，旨在应对特朗普关税政策及全球贸易不确定性，推动贸易关系和供应链多元化。根据协议，双方将分阶段取消或降低欧盟对印度 96.6%的出口商品及印度对欧盟 99.5%的出口商品关税，印度还将允许最多 25 万辆欧洲制造的汽车以优惠税率进入其市场。印度与欧盟合计占全球经济总量的 25%及全球贸易的三分之一，该协议仍需获得欧洲议会批准。双方还计划深化半导体、人工智能及量子计算等战略技术合作，并加强医药和清洁能源供应链。不过，印度与俄罗斯的长期关系及其采购俄罗斯石油的问题，仍是双方存在的重要分歧。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3705421",
     "datetime": "2026-12-16T15:47:22+00:00",
-    "views": "35",
+    "views": "65",
     "text": "据以色列媒体：总理埃森科特听取了今天早些时候在叙利亚南部发生的事件详情汇报。总理下令对事件经过展开全面深入调查，并提供一切必要的医疗援助和撤离工作支持。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3705420",
     "datetime": "2026-12-16T15:47:02+00:00",
-    "views": "35",
+    "views": "65",
     "text": "遭美方扣押的俄罗斯记者获释回国\n据俄罗斯方面 16 日消息，此前在美国被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科已获释，正在乘机返回俄罗斯。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3705418",
     "datetime": "2026-12-16T15:46:03+00:00",
-    "views": "35",
+    "views": "65",
     "text": "叙利亚外交部：以色列袭击造成至少两人死亡、十人受伤。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3705419",
     "datetime": "2026-12-16T15:46:03+00:00",
-    "views": "35",
+    "views": "65",
     "text": "叙利亚外交部：谴责以色列袭击该国南部一处联合国设施。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3705417",
     "datetime": "2026-12-16T15:46:02+00:00",
-    "views": "35",
+    "views": "65",
     "text": "叙利亚外交部：叙利亚谴责以色列袭击南部一处联合国设施。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3705416",
     "datetime": "2026-12-16T15:45:42+00:00",
-    "views": "35",
+    "views": "65",
     "text": "美国商务部长卢特尼克：《纽约时报》有关 Natcast 的提问“毫无根据”。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3705415",
     "datetime": "2026-12-16T15:45:22+00:00",
-    "views": "36",
+    "views": "66",
     "text": "阿联酋富查伊拉锚地多艘船舶遭不明投射物碎片击中\n金十数据 12 月 16 日讯，英国海上贸易行动办公室（UKMTO）周三表示，多艘停泊在阿联酋富查伊拉锚地的船舶报告称，不明投射物的碎片落在其甲板上，造成轻微损坏。英国海上贸易行动办公室表示，已收到来自经核实消息来源的多份有关该事件的报告，并建议船舶谨慎航行，及时报告任何可疑活动。目前，有关部门正在对此事展开调查。",
     "media_only": false,
     "image_url": null,
@@ -58255,41 +58273,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3698929"
-  },
-  {
-    "post": "Financial_Express/3698928",
-    "datetime": "2026-12-14T15:54:42+00:00",
-    "views": "67",
-    "text": "圣路易斯联储行长穆萨莱姆称仍需加息数次以遏制通胀\n圣路易斯联储行长阿尔贝托·穆萨莱姆表示，目前的利率水平仍在刺激经济，有必要进一步加息，以推动通胀及时回归美联储 2%的目标。穆萨莱姆表示，美国经济强劲，能够承受更高的利率，经济增速达到或超过潜在增长率，失业率低于长期水平。“我认为直到明年春季，我们仍需采取更多行动，”穆萨莱姆周一接受 CNBC 采访时表示。“因此，我预计还会有几次加息。当然，前提是经济保持目前的强劲势头，劳动力市场继续保持平衡。”圣路易斯联储行长阿尔贝托·穆萨莱姆为应对通胀再度抬头，美联储官员上周一致投票决定将基准利率上调 25 个基点，为今年第二次加息。根据会议上公布的预测，多数决策者预计明年至少还会加息两次。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698928"
-  },
-  {
-    "post": "Financial_Express/3698926",
-    "datetime": "2026-12-14T15:53:43+00:00",
-    "views": "65",
-    "text": "俄罗斯 Magnit 将出售一家持有其自身 29.7%股份的子公司。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698926"
-  },
-  {
-    "post": "Financial_Express/3698927",
-    "datetime": "2026-12-14T15:53:43+00:00",
-    "views": "67",
-    "text": "沙特与洛克希德·马丁公司签署 F-35 大额合同的最后一步。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698927"
-  },
-  {
-    "post": "Financial_Express/3698925",
-    "datetime": "2026-12-14T15:53:42+00:00",
-    "views": "64",
-    "text": "美国财政部：美国允许部分与“萨哈林-2”项目相关的俄罗斯石油交易。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698925"
   }
 ]
