@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3705454",
+    "datetime": "2026-12-16T16:12:23+00:00",
+    "views": "2",
+    "text": "乌克兰寻求更换央行第一副行长谢尔盖·尼古拉伊丘克。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705454"
+  },
+  {
+    "post": "Financial_Express/3705453",
+    "datetime": "2026-12-16T16:10:43+00:00",
+    "views": "34",
+    "text": "梵蒂冈：教皇利奥敦促赫尔佐格恢复外交对话，推动实现“公正持久的和平”。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705453"
+  },
+  {
+    "post": "Financial_Express/3705452",
+    "datetime": "2026-12-16T16:10:42+00:00",
+    "views": "34",
+    "text": "梵蒂冈：教皇利奥周三与以色列总统赫尔佐格通电话，对约旦河西岸和加沙针对平民的暴力行为表示关切。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705452"
+  },
+  {
     "post": "Financial_Express/3705451",
     "datetime": "2026-12-16T16:07:42+00:00",
-    "views": "35",
+    "views": "67",
     "text": "帝国品牌获奥驰亚和日烟每股 38 英镑收购提议\n奥驰亚集团（Altria）表示，该公司已与日本烟草公司（Japan Tobacco）共同向英国烟草企业帝国品牌（Imperial Brands）提交了三份收购提议，其中最后一份提议对这家英国公司的估值为每股 38 英镑。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3705450",
     "datetime": "2026-12-16T16:07:22+00:00",
-    "views": "35",
+    "views": "37",
     "text": "据美联社：美国启动一项计划，监测人工智能如何影响经济。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3705449",
     "datetime": "2026-12-16T16:06:22+00:00",
-    "views": "36",
+    "views": "68",
     "text": "美国启动一项旨在监测人工智能如何影响经济的举措。美国劳工部将与 Anthropic、英伟达等企业合作。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3705448",
     "datetime": "2026-12-16T16:06:03+00:00",
-    "views": "36",
+    "views": "68",
     "text": "法国国家统计与经济研究所（INSEE）预测，法国经济 2027 年第一季度和第二季度各增长 0.1%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3705447",
     "datetime": "2026-12-16T16:06:02+00:00",
-    "views": "36",
+    "views": "68",
     "text": "法国国家统计与经济研究所（INSEE）预测，到 2027 年中期，法国失业率将升至 8.5%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3705446",
     "datetime": "2026-12-16T16:05:43+00:00",
-    "views": "36",
+    "views": "68",
     "text": "英伟达股价转跌，此前盘中一度上涨 3.9%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3705445",
     "datetime": "2026-12-16T16:04:42+00:00",
-    "views": "37",
+    "views": "69",
     "text": "谷歌(GOOG.O)：Gemini Titanium 定价为每百万输入次元 6 美元，每百万输出次元 30 美元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3705444",
     "datetime": "2026-12-16T16:03:42+00:00",
-    "views": "69",
+    "views": "71",
     "text": "谷歌：Gemini Titanium 定价为每百万输入词元 6 美元，每百万输出词元 30 美元。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3705443",
     "datetime": "2026-12-16T16:03:22+00:00",
-    "views": "69",
+    "views": "71",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 同比上涨 7.29%，环比上涨 0.81%。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3705441",
     "datetime": "2026-12-16T16:02:43+00:00",
-    "views": "70",
+    "views": "72",
     "text": "谷歌(GOOG.O)：通过新的 Fairwind Beacon 层级，已获批合作伙伴可使用 Titanium。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3705442",
     "datetime": "2026-12-16T16:02:43+00:00",
-    "views": "70",
+    "views": "72",
     "text": "谷歌：推出 Gemini Titanium，这是一款面向网络防御、性能处于前沿水平的网络安全模型。通过新的 Fairwind Beacon 层级，经批准的合作伙伴可使用 Titanium。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3705440",
     "datetime": "2026-12-16T16:02:22+00:00",
-    "views": "70",
+    "views": "72",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 环比上涨 0.81%，市场调查预期为环比上涨 0.8%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3705439",
     "datetime": "2026-12-16T16:00:43+00:00",
-    "views": "72",
+    "views": "74",
     "text": "法国国家统计与经济研究所（INSEE）预计，2026 年第四季度法国经济将增长 0.3%。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3705438",
     "datetime": "2026-12-16T16:00:42+00:00",
-    "views": "72",
+    "views": "74",
     "text": "法国国家统计与经济研究所（INSEE）预计，到 2027 年年中，法国失业率将升至 8.5%。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3705437",
     "datetime": "2026-12-16T16:00:23+00:00",
-    "views": "71",
+    "views": "103",
     "text": "美元指数突破 106 关口，日内涨 0.65%。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3705436",
     "datetime": "2026-12-16T16:00:22+00:00",
-    "views": "72",
+    "views": "104",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 同比上涨 7.29%，前月为同比上涨 6.87%（市场调查预期为同比上涨 7.2%）。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3705435",
     "datetime": "2026-12-16T15:59:22+00:00",
-    "views": "105",
+    "views": "107",
     "text": "现货白银日内跌 3%，现报 41.47 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -58210,32 +58237,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3698960"
-  },
-  {
-    "post": "Financial_Express/3698959",
-    "datetime": "2026-12-14T16:12:22+00:00",
-    "views": "97",
-    "text": "美银：将任何英镑抛售视为英国央行决议前的买入机会\n美国银行的策略师表示，任何英镑的抛售都是买入机会，并指出市场担忧英国央行的加息会拖累该货币，这种担忧是错位的。该行驳斥了这样一种担忧：即对英国央行激进的加息预期——该行本周极有可能再次加息 25 个基点——正在增加该货币面临的风险。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698959"
-  },
-  {
-    "post": "Financial_Express/3698958",
-    "datetime": "2026-12-14T16:11:42+00:00",
-    "views": "98",
-    "text": "瑞银集团将万事达(MA.N)目标价从 750 美元上调至 800 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698958"
-  },
-  {
-    "post": "Financial_Express/3698957",
-    "datetime": "2026-12-14T16:11:22+00:00",
-    "views": "96",
-    "text": "Anthropic 上涨，看涨预期抵消禁售担忧\n受券商看涨评级提振，Anthropic（ANT）股价上涨约 5%至 128 美元，这在一定程度上抵消了市场对股东禁售期即将届满的担忧。根据公司备案文件及数据，截至 12 月 15 日，最多将有 3.03 亿股（占已发行股份的 2.2%）可出售。高盛和摩根士丹利是上月参与承销此次 IPO 的 22 家投行中的两家。杰富瑞（Jefferies）的分析师表示，ANT 强大的 AI 能力、顶尖人才以及不断扩大的企业业务布局，使其具备持续增长的条件，并可能打造出类似微软和亚马逊 AWS 那样的主导性平台。当前股价较 12 月 4 日创下的 128.27 美元历史盘中高点仅低不到 1%，且仍高于 83 美元的 IPO 发行价。巴克莱说：“ANT 是领先的基础 AI 模型提供商，通过在内部利用其模型实力，形成了强大的创新飞轮。”ANT 将于本月稍晚些时候加入纳斯达克 100 指数。据数据，36 位分析师的平均评级为“买入”；150 美元的目标价中位数意味着较当前水平仍有约 18%的上行空间。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698957"
   }
 ]
