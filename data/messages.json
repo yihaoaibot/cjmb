@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3705512",
+    "datetime": "2026-12-16T16:56:22+00:00",
+    "views": "3",
+    "text": "日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低损失风险。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705512"
+  },
+  {
+    "post": "Financial_Express/3705511",
+    "datetime": "2026-12-16T16:55:22+00:00",
+    "views": "9",
+    "text": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计 210 亿美元融资。两家公司将参与纽约州两座半导体工厂的贷款项目，该项目属于日本在关税协议下承诺的对美 5500 亿美元投资的一部分。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705511"
+  },
+  {
+    "post": "Financial_Express/3705510",
+    "datetime": "2026-12-16T16:54:57+00:00",
+    "views": "14",
+    "text": "据日经新闻：摩根大通(JPM.N)、美国银行(BAC.N)将为纽约州获日本支持的 210 亿美元芯片工厂提供融资。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705510"
+  },
+  {
     "post": "Financial_Express/3705509",
     "datetime": "2026-12-16T16:52:22+00:00",
-    "views": "40",
+    "views": "51",
     "text": "英国政府：对一种广泛使用的美国塑料进口产品实施最高 48.16%的临时反倾销措施。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3705508",
     "datetime": "2026-12-16T16:52:03+00:00",
-    "views": "41",
+    "views": "52",
     "text": "英国政府：该措施将于 2026 年 12 月 17 日起生效。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3705507",
     "datetime": "2026-12-16T16:52:02+00:00",
-    "views": "42",
+    "views": "53",
     "text": "Anthropic 与 Arm 合作制定 AI 操控硬件标准\n金十数据 12 月 17 日讯，Anthropic(ANT.O)与 Arm(ARM.O)联合开发 MHS 软件标准，让 Claude 等 AI 智能体能够远程操控工厂设备、实验室仪器及机器人，并支持同时操作多台设备。目前已有约 200 家企业使用该协议。双方还在标准中加入可审计的操作记录和安全限制，防止 AI 未经授权执行动作，例如限制机器人移动方向和活动范围。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3705506",
     "datetime": "2026-12-16T16:51:42+00:00",
-    "views": "46",
+    "views": "55",
     "text": "英国政府：对一种广泛使用的美国塑料产品进口征收最高 48.16% 的临时反倾销税。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3705505",
     "datetime": "2026-12-16T16:51:02+00:00",
-    "views": "49",
+    "views": "57",
     "text": "OpenAI 高管讨论春季 IPO\n据知情人士透露，部分 OpenAI 高管已探讨最早在 2 月底公开 IPO 申报文件，有望于春季完成上市。部分消息人士表示，相关计划仍存在变数，OpenAI 正在评估不同的上市方案与时间窗口。IPO 计划会受宏观事件、尤其是股市行情影响，可能快速发生变动。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3705504",
     "datetime": "2026-12-16T16:49:22+00:00",
-    "views": "56",
+    "views": "93",
     "text": "据 The Information：OpenAI 高管已讨论最早于 2 月下旬公开其 IPO 申报文件。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3705503",
     "datetime": "2026-12-16T16:47:42+00:00",
-    "views": "90",
+    "views": "97",
     "text": "消息人士透露，OpenAI 高管曾讨论过 2 月进行 IPO 的事宜。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3705502",
     "datetime": "2026-12-16T16:46:22+00:00",
-    "views": "92",
+    "views": "99",
     "text": "金十图示：2026 年 12 月 16 日（周三）全球股市指数-欧洲市场",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3705501",
     "datetime": "2026-12-16T16:44:22+00:00",
-    "views": "95",
+    "views": "99",
     "text": "谷歌推出最强网络安全 AI 模型 Gemini Titanium\n金十数据 12 月 17 日讯，谷歌(GOOG.O)推出专攻网络安全的 AI 模型 Gemini Titanium，可自动挖掘软件漏洞、验证漏洞能否被利用，并生成修复补丁。谷歌旗下 Wiz 测试发现，Titanium 在 10 小时内找出的漏洞，是通用模型经过 400 多小时扫描仍未发现的。谷歌还透露，5 组外部安全研究人员在 48 小时测试中，利用该模型发现 100 多个此前未知的严重漏洞。考虑到模型具备双重用途，谷歌暂不向公众开放，仅向经过严格审核的合作伙伴提供使用权限。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3705500",
     "datetime": "2026-12-16T16:43:02+00:00",
-    "views": "99",
+    "views": "101",
     "text": "西班牙对外银行墨西哥子公司计划为墨西哥基础设施融资提供约三分之一的资金。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3705499",
     "datetime": "2026-12-16T16:41:22+00:00",
-    "views": "133",
+    "views": "134",
     "text": "据称 Anthropic 洽谈 170 亿美元融资购买英伟达芯片\n金十数据 12 月 17 日讯，据知情人士透露，Anthropic(ANT.O)正与贷款机构洽谈筹集约 170 亿美元资金，用于购买英伟达(NVDA.O)芯片。这是英伟达今年早些时候宣布的 5000 亿美元合作计划下首笔此类交易。高盛(GS.N)、阿波罗全球管理和黑石集团(BX.N)正商谈安排相关融资。目前谈判仍处于早期阶段，融资规模及结构仍可能调整。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3705496",
     "datetime": "2026-12-16T16:34:22+00:00",
-    "views": "133",
+    "views": "134",
     "text": "钯金期货日内跌 4%，现报 861.00 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3705494",
     "datetime": "2026-12-16T16:33:02+00:00",
-    "views": "134",
+    "views": "135",
     "text": "美国至 12 月 16 日 4 个月国债竞拍-投标倍数 3.14，前值 2.83。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3705495",
     "datetime": "2026-12-16T16:33:02+00:00",
-    "views": "134",
+    "views": "135",
     "text": "美国至 12 月 16 日 4 个月国债竞拍-得标利率配置百分比 34.79%，前值 29.08%。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +182,7 @@
   {
     "post": "Financial_Express/3705493",
     "datetime": "2026-12-16T16:32:43+00:00",
-    "views": "134",
+    "views": "135",
     "text": "德国 DAX 30 指数初步收跌 1.41%，报 24786.33 点。法国股指初步收跌 1.45%，意大利股指初步收跌 0.88%、银行指数跌 1.19%，英国股指初步收跌 0.96%。希腊股市反弹 1%。",
     "media_only": false,
     "image_url": null,
@@ -57670,77 +57697,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3699079"
-  },
-  {
-    "post": "Financial_Express/3699078",
-    "datetime": "2026-12-14T16:56:42+00:00",
-    "views": "94",
-    "text": "ICE 柴油 1 月期货结算价为每吨 966.25 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699078"
-  },
-  {
-    "post": "Financial_Express/3699077",
-    "datetime": "2026-12-14T16:56:22+00:00",
-    "views": "91",
-    "text": "普京：经济和贸易战没有赢家。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699077"
-  },
-  {
-    "post": "Financial_Express/3699076",
-    "datetime": "2026-12-14T16:55:42+00:00",
-    "views": "92",
-    "text": "俄罗斯总统普京：（关于乌克兰）俄罗斯愿与乌克兰、美国及欧洲开展合作。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699076"
-  },
-  {
-    "post": "Financial_Express/3699075",
-    "datetime": "2026-12-14T16:55:23+00:00",
-    "views": "93",
-    "text": "普京：俄罗斯愿与乌克兰、美国和欧洲合作。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699075"
-  },
-  {
-    "post": "Financial_Express/3699073",
-    "datetime": "2026-12-14T16:55:22+00:00",
-    "views": "88",
-    "text": "普京：俄罗斯愿与乌克兰共同努力解决这一问题。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699073"
-  },
-  {
-    "post": "Financial_Express/3699074",
-    "datetime": "2026-12-14T16:55:22+00:00",
-    "views": "92",
-    "text": "Perry Ellis International 与 DoorDash 合作，在全国范围内为消费者提供时尚商品按需配送服务。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699074"
-  },
-  {
-    "post": "Financial_Express/3699071",
-    "datetime": "2026-12-14T16:55:02+00:00",
-    "views": "91",
-    "text": "普京就乌克兰战争向二十国集团表示：这不是入侵。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699071"
-  },
-  {
-    "post": "Financial_Express/3699072",
-    "datetime": "2026-12-14T16:55:02+00:00",
-    "views": "89",
-    "text": "普京：乌克兰宪法法院必须获得合法性认可。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699072"
   }
 ]
