@@ -1,8 +1,71 @@
 [
   {
+    "post": "Financial_Express/3704243",
+    "datetime": "2026-12-16T09:04:23+00:00",
+    "views": "1",
+    "text": "爱奇艺：将维持 ADS 在纳斯达克全球精选市场上市地位。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704243"
+  },
+  {
+    "post": "Financial_Express/3704244",
+    "datetime": "2026-12-16T09:04:23+00:00",
+    "views": "1",
+    "text": "胜华波主板 IPO 审核状态变更为“上市委会议通过”\n浙江胜华波电器股份有限公司主板 IPO 审核状态变更为“上市委会议通过”，保荐机构为国泰海通。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704244"
+  },
+  {
+    "post": "Financial_Express/3704242",
+    "datetime": "2026-12-16T09:04:22+00:00",
+    "views": "1",
+    "text": "欧元兑美元 EUR/USD 短线走低约 10 点，现报 1.0713。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704242"
+  },
+  {
+    "post": "Financial_Express/3704241",
+    "datetime": "2026-12-16T09:04:02+00:00",
+    "views": "1",
+    "text": "云洲智能科创板 IPO 审核状态变更为“已问询”\n云洲智能科创板 IPO 项目科创板 IPO 审核状态变更为“已问询”，保荐机构为中信证券。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704241"
+  },
+  {
+    "post": "Financial_Express/3704240",
+    "datetime": "2026-12-16T09:03:42+00:00",
+    "views": "1",
+    "text": "一位知情人士透露，大众汽车计划调整其中国制造汽车中部分车型的软件，以便进口至欧洲市场。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704240"
+  },
+  {
+    "post": "Financial_Express/3704239",
+    "datetime": "2026-12-16T09:03:22+00:00",
+    "views": "1",
+    "text": "欧元区 12 月制造业 PMI 初值录得 52.1，为 5 个月新低。服务业 PMI 初值录得 50.9，为 6 个月新低。综合 PMI 初值录得 51.3，为 6 个月新低。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704239"
+  },
+  {
+    "post": "Financial_Express/3704238",
+    "datetime": "2026-12-16T09:02:42+00:00",
+    "views": "1",
+    "text": "火山引擎谭待：算力优先供给模型训练与 MaaS 服务 GPU IaaS 基本停止新增\n金十数据 12 月 16 日讯，火山引擎总裁谭待表示，当前算力偏紧，公司从资源调度、技术创新等方面应对。火山引擎较早完成国产算力适配，算力优先供给模型训练与 MaaS 业务；GPU IaaS 业务占比低，仅维持存量客户，基本停止新增。MaaS 对企业更具经济性，未来企业的模型推理会更多交由 MaaS 承载，而不是租赁 GPU；公司也依托技术创新提升算力利用率，如 Seedance 通过技术改造盘活老旧芯片。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3704238"
+  },
+  {
     "post": "Financial_Express/3704237",
     "datetime": "2026-12-16T09:02:02+00:00",
-    "views": "2",
+    "views": "32",
     "text": "Anthropic 盘前涨 3.76%，现报 134.08 美元。消息面上，市场讨论 Anthropic 可能推出新模型 Fable Next，相关消息尚未获公司证实。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +74,7 @@
   {
     "post": "Financial_Express/3704236",
     "datetime": "2026-12-16T09:01:43+00:00",
-    "views": "2",
+    "views": "32",
     "text": "日本首相高市早苗表示，日本将实现稀土商业化生产的目标时间提前至 2031 年。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +83,7 @@
   {
     "post": "Financial_Express/3704235",
     "datetime": "2026-12-16T09:01:42+00:00",
-    "views": "2",
+    "views": "32",
     "text": "意大利 11 月调和 CPI 年率终值 5.6%，预期 5.6%，前值 5.60%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +92,7 @@
   {
     "post": "Financial_Express/3704233",
     "datetime": "2026-12-16T09:01:22+00:00",
-    "views": "3",
+    "views": "33",
     "text": "意大利 11 月最终协调 CPI 环比下降 0.3%，与初值相比下降 0.3%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +101,7 @@
   {
     "post": "Financial_Express/3704234",
     "datetime": "2026-12-16T09:01:22+00:00",
-    "views": "3",
+    "views": "33",
     "text": "科伦坡全股指数收盘基本持平，报 20998.53 点。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +110,7 @@
   {
     "post": "Financial_Express/3704230",
     "datetime": "2026-12-16T09:01:08+00:00",
-    "views": "3",
+    "views": "33",
     "text": "美股算力云相关股票盘前普涨\n甲骨文涨 1.56%，CoreWeave 涨 2.69%，Nebius 涨 1.37%，IREN 涨 3.29%，Applied Digital 涨 3.07%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +119,7 @@
   {
     "post": "Financial_Express/3704231",
     "datetime": "2026-12-16T09:01:08+00:00",
-    "views": "3",
+    "views": "33",
     "text": "美股光通信股盘前普涨\nLumentum 涨 2.84%，康宁涨 1.87%，Coherent 涨 2.57%，应用光电涨 3.15%，Ciena 涨 2.93%，博通涨 1.73%，迈威尔科技涨 3.04%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +128,7 @@
   {
     "post": "Financial_Express/3704232",
     "datetime": "2026-12-16T09:01:08+00:00",
-    "views": "3",
+    "views": "33",
     "text": "美国标普 500 E-MINI 期货上涨 0.7%，纳斯达克 100 期货上涨 1.1%，道琼斯期货上涨 0.3%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +137,7 @@
   {
     "post": "Financial_Express/3704229",
     "datetime": "2026-12-16T09:01:07+00:00",
-    "views": "3",
+    "views": "33",
     "text": "美股太空概念股盘前普涨\nSpaceX 涨 0.51%，Rocket Lab 涨 0.74%，Planet Labs 涨 1.78%，AST SpaceMobile 涨 2.48%，Intuitive Machines 涨 1.74%。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +146,7 @@
   {
     "post": "Financial_Express/3704228",
     "datetime": "2026-12-16T09:01:04+00:00",
-    "views": "3",
+    "views": "33",
     "text": "美股盘前：“七姐妹”普涨\n英伟达涨 1.85%，苹果涨 0.30%，微软涨 0.74%，谷歌涨 0.54%，亚马逊涨 0.46%，Meta 涨 1.01%，特斯拉涨 1.92%。",
     "media_only": false,
     "image_url": null,
@@ -57625,77 +57688,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3697810"
-  },
-  {
-    "post": "Financial_Express/3697808",
-    "datetime": "2026-12-14T09:04:43+00:00",
-    "views": "40",
-    "text": "我国成功发射卫星互联网低轨 31 组卫星\n北京时间 2026 年 12 月 14 日 15 时 25 分，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨 31 组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697808"
-  },
-  {
-    "post": "Financial_Express/3697809",
-    "datetime": "2026-12-14T09:04:43+00:00",
-    "views": "41",
-    "text": "东方通信：董事会同意清算注销控股子公司杭州东信银星金融设备\n东方通信公告，公司第十届董事会第九次会议审议通过关于清算注销控股子公司的议案，同意清算注销控股子公司杭州东信银星金融设备有限公司，并授权公司管理层办理清算注销登记等相关事宜；会议同时审议通过关于设立董事会可持续发展委员会并选举委员的议案，选举郭端端、杨小虎（独立董事）、吉树新、虞永超、张玢（职工董事）为委员，郭端端担任主任委员（召集人）。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697809"
-  },
-  {
-    "post": "Financial_Express/3697807",
-    "datetime": "2026-12-14T09:04:42+00:00",
-    "views": "40",
-    "text": "央行：为保持银行体系流动性充裕，2026 年 12 月 15 日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展 4000 亿元 14 天期逆回购操作。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697807"
-  },
-  {
-    "post": "Financial_Express/3697806",
-    "datetime": "2026-12-14T09:04:22+00:00",
-    "views": "38",
-    "text": "中国 11 月今年迄今新增人民币贷款 116400 亿元，预期 116200 亿元，前值 114200 亿元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697806"
-  },
-  {
-    "post": "Financial_Express/3697805",
-    "datetime": "2026-12-14T09:04:02+00:00",
-    "views": "38",
-    "text": "中国 11 月今年迄今社会融资规模增量 302100 亿元，预期 305000 亿元，前值 286100 亿元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697805"
-  },
-  {
-    "post": "Financial_Express/3697804",
-    "datetime": "2026-12-14T09:03:42+00:00",
-    "views": "39",
-    "text": "德意志银行首次覆盖 Anthropic, PBC，给予买入评级，目标价 170 美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697804"
-  },
-  {
-    "post": "Financial_Express/3697803",
-    "datetime": "2026-12-14T09:03:22+00:00",
-    "views": "40",
-    "text": "摩根士丹利基础设施部门关注第二季度 MinRes 道路拍卖。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697803"
-  },
-  {
-    "post": "Financial_Express/3697802",
-    "datetime": "2026-12-14T09:03:02+00:00",
-    "views": "41",
-    "text": "央行：初步统计，2026 年 11 月末社会融资规模存量为 470.67 万亿元，同比增长 7%\n金十数据 12 月 14 日讯，初步统计，2026 年 11 月末社会融资规模存量为 470.67 万亿元，同比增长 7%。其中，对实体经济发放的人民币贷款余额 279.39 万亿元，同比增长 4.5%；对实体经济发放的外币贷款折合人民币余额 1.26 万亿元，同比增长 11.5%；委托贷款余额 11.51 万亿元，同比增长 1.6%；信托贷款余额 4.47 万亿元，同比下降 2.8%；未贴现的银行承兑汇票余额 2.07 万亿元，同比下降 9.8%；企业债券余额 36.92 万亿元，同比增长 8.3%；政府债券余额 107.71 万亿元，同比增长 14.3%；非金融企业境内股票余额 12.79 万亿元，同比增长 5.3%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697802"
   }
 ]
