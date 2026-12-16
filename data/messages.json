@@ -1,8 +1,53 @@
 [
   {
+    "post": "Financial_Express/3705449",
+    "datetime": "2026-12-16T16:06:22+00:00",
+    "views": "1",
+    "text": "美国启动一项旨在监测人工智能如何影响经济的举措。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705449"
+  },
+  {
+    "post": "Financial_Express/3705448",
+    "datetime": "2026-12-16T16:06:03+00:00",
+    "views": "2",
+    "text": "法国国家统计与经济研究所（INSEE）预测，法国经济 2027 年第一季度和第二季度各增长 0.1%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705448"
+  },
+  {
+    "post": "Financial_Express/3705447",
+    "datetime": "2026-12-16T16:06:02+00:00",
+    "views": "2",
+    "text": "法国国家统计与经济研究所（INSEE）预测，到 2027 年中期，法国失业率将升至 8.5%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705447"
+  },
+  {
+    "post": "Financial_Express/3705446",
+    "datetime": "2026-12-16T16:05:43+00:00",
+    "views": "3",
+    "text": "英伟达股价转跌，此前盘中一度上涨 3.9%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705446"
+  },
+  {
+    "post": "Financial_Express/3705445",
+    "datetime": "2026-12-16T16:04:42+00:00",
+    "views": "4",
+    "text": "谷歌(GOOG.O)：Gemini Titanium 定价为每百万输入次元 6 美元，每百万输出次元 30 美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3705445"
+  },
+  {
     "post": "Financial_Express/3705444",
     "datetime": "2026-12-16T16:03:42+00:00",
-    "views": "5",
+    "views": "37",
     "text": "谷歌：Gemini Titanium 定价为每百万输入词元 6 美元，每百万输出词元 30 美元。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +56,7 @@
   {
     "post": "Financial_Express/3705443",
     "datetime": "2026-12-16T16:03:22+00:00",
-    "views": "5",
+    "views": "37",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 同比上涨 7.29%，环比上涨 0.81%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +65,7 @@
   {
     "post": "Financial_Express/3705441",
     "datetime": "2026-12-16T16:02:43+00:00",
-    "views": "36",
+    "views": "38",
     "text": "谷歌(GOOG.O)：通过新的 Fairwind Beacon 层级，已获批合作伙伴可使用 Titanium。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +74,7 @@
   {
     "post": "Financial_Express/3705442",
     "datetime": "2026-12-16T16:02:43+00:00",
-    "views": "36",
+    "views": "38",
     "text": "谷歌：推出 Gemini Titanium，这是一款面向网络防御、性能处于前沿水平的网络安全模型。通过新的 Fairwind Beacon 层级，经批准的合作伙伴可使用 Titanium。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +83,7 @@
   {
     "post": "Financial_Express/3705440",
     "datetime": "2026-12-16T16:02:22+00:00",
-    "views": "36",
+    "views": "38",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 环比上涨 0.81%，市场调查预期为环比上涨 0.8%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +92,7 @@
   {
     "post": "Financial_Express/3705439",
     "datetime": "2026-12-16T16:00:43+00:00",
-    "views": "39",
+    "views": "71",
     "text": "法国国家统计与经济研究所（INSEE）预计，2026 年第四季度法国经济将增长 0.3%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +101,7 @@
   {
     "post": "Financial_Express/3705438",
     "datetime": "2026-12-16T16:00:42+00:00",
-    "views": "39",
+    "views": "71",
     "text": "法国国家统计与经济研究所（INSEE）预计，到 2027 年年中，法国失业率将升至 8.5%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +110,7 @@
   {
     "post": "Financial_Express/3705437",
     "datetime": "2026-12-16T16:00:23+00:00",
-    "views": "39",
+    "views": "71",
     "text": "美元指数突破 106 关口，日内涨 0.65%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +119,7 @@
   {
     "post": "Financial_Express/3705436",
     "datetime": "2026-12-16T16:00:22+00:00",
-    "views": "40",
+    "views": "72",
     "text": "俄罗斯统计局：俄罗斯 11 月 CPI 同比上涨 7.29%，前月为同比上涨 6.87%（市场调查预期为同比上涨 7.2%）。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +128,7 @@
   {
     "post": "Financial_Express/3705435",
     "datetime": "2026-12-16T15:59:22+00:00",
-    "views": "74",
+    "views": "75",
     "text": "现货白银日内跌 3%，现报 41.47 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +137,7 @@
   {
     "post": "Financial_Express/3705434",
     "datetime": "2026-12-16T15:59:03+00:00",
-    "views": "76",
+    "views": "107",
     "text": "现货黄金失守 3620 美元/盎司，日内跌 2.26%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +146,7 @@
   {
     "post": "Financial_Express/3705433",
     "datetime": "2026-12-16T15:59:02+00:00",
-    "views": "75",
+    "views": "76",
     "text": "纽约期金失守 3640 美元/盎司，日内跌 2.65%。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +173,7 @@
   {
     "post": "Financial_Express/3705430",
     "datetime": "2026-12-16T15:55:22+00:00",
-    "views": "76",
+    "views": "77",
     "text": "英国首相伯纳姆办公室：预计首家哈萨克斯坦公司将于 2027 年初在伦敦启动首次公开募股（IPO）。",
     "media_only": false,
     "image_url": null,
@@ -58219,32 +58264,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3698952"
-  },
-  {
-    "post": "Financial_Express/3698951",
-    "datetime": "2026-12-14T16:06:42+00:00",
-    "views": "95",
-    "text": "伊朗方面称，周一霍尔木兹海峡附近海域又有一艘油轮起火。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698951"
-  },
-  {
-    "post": "Financial_Express/3698950",
-    "datetime": "2026-12-14T16:05:42+00:00",
-    "views": "107",
-    "text": "百事可乐股价上涨 3.1%，有望结束连续七天的下跌走势。此前有报道称，董事会正在考虑更换首席执行官拉瓜尔塔。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698950"
-  },
-  {
-    "post": "Financial_Express/3698949",
-    "datetime": "2026-12-14T16:05:02+00:00",
-    "views": "105",
-    "text": "河南粮食产量连续 10 年站稳 1300 亿斤台阶\n12 月 14 日，国家统计局河南调查总队公布了核定的 2026 年河南粮食产量——2026 年河南粮食总产量 1359.95 亿斤、较上年增加 8.97 亿斤，连续 10 年稳定在 1300 亿斤以上。（新华社）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3698949"
   }
 ]
