@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3703646",
+    "datetime": "2026-12-16T05:39:22+00:00",
+    "views": "20",
+    "text": "黄河下游河段本年度首次出现流凌\n记者从水利部黄河水利委员会了解到，受冷空气影响，今天（12 月 16 日）8 时，黄河下游山东河段垦利义和工程上首出现流凌，这是黄河下游河段本年度首次出现流凌。流凌长度 68.6 千米，密度 1%至 8%，首次流凌日期较常年偏早 5 天。截至今天 10 时，黄河累计封冻长度 300 千米，黄河凌情整体平稳。（央视新闻）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703646"
+  },
+  {
+    "post": "Financial_Express/3703645",
+    "datetime": "2026-12-16T05:39:02+00:00",
+    "views": "27",
+    "text": "Anthropic 新模型传闻提振市场情绪 美股 AI 概念股夜盘反弹\n金十数据 12 月 16 日讯， 美国夜间交易中 AI 相关股票上涨，有关 Anthropic 下一代 AI 模型的猜测、以及分析师对芯片需求的乐观评论提振了市场情绪。社交媒体上有关 Anthropic 可能推出一款名为 Fable Next 的新模型的讨论升温，推动公司股价一度上涨 3.7%。英伟达(NVDA.O)一度下跌 1.4%，随后收复失地并上涨 1.5%；Meta Platforms(META.O)上涨约 1%。Vantage Global Prime 分析师 Hebe Chen 表示：“Anthropic 再度引发的热情表明，AI 乐观情绪的火焰仍在燃烧，但投资者在押注方向上正变得越来越挑剔。”花旗分析师 Elizabeth Sun 和 Atif Malik 称：“客户反馈显示，2028 年需求将继续增长。尽管市场普遍担忧 AI 基础设施融资和数据中心建设，但核心超大规模云服务客户群体尚未出现需求放缓迹象。”",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703645"
+  },
+  {
+    "post": "Financial_Express/3703644",
+    "datetime": "2026-12-16T05:38:42+00:00",
+    "views": "31",
+    "text": "时代数字跌超 23% 朱共山被证监会立案\n截至发稿，时代数字(00451.HK)跌 23.38%。根据协鑫集成公告，控股股东协鑫集团及实控人朱共山因涉嫌信息披露违法违规，被中国证监会立案。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703644"
+  },
+  {
     "post": "Financial_Express/3703643",
     "datetime": "2026-12-16T05:36:42+00:00",
-    "views": "28",
+    "views": "52",
     "text": "港股医药外包板块涨幅扩大 歌礼制药涨逾 15%\n医药外包板块午后涨幅扩大至 3.34%，截至发稿歌礼制药-B(01672.HK)涨逾 15%，金斯瑞(01548.HK)涨近 8%，康龙化成(03759.HK)、药明合联(02268.HK)涨近 7%，药明生物(02269.HK)涨近 5%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3703642",
     "datetime": "2026-12-16T05:35:22+00:00",
-    "views": "41",
+    "views": "60",
     "text": "台湾证交所加权股价指数收高 2.1%报 36,866.52。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3703641",
     "datetime": "2026-12-16T05:34:22+00:00",
-    "views": "34",
+    "views": "52",
     "text": "沥青连续主力合约日内涨 3%，现报 4075.00 元。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3703640",
     "datetime": "2026-12-16T05:33:42+00:00",
-    "views": "32",
+    "views": "47",
     "text": "国产 GPU 完成具身智能模型 2 万步零中断训练 天数智芯正式合入 RLinf 主线\n天数智芯完成具身智能强化学习框架 RLinf 适配，相关代码已正式合入 RLinf 官方主线。开发者可直接使用官方训练示例，在天数智芯通用 GPU 上微调π0.5 模型，无需修改上层模型与算法代码。其 AI4S 团队完成两阶段验证：单机多卡连续 2 万步监督微调零中断，损失曲线与国际主流 GPU 相关系数达 0.99964；跨机 600 步强化学习后训练中，国产 GPU 承担推理采样与策略更新，仿真环境保留在原平台，训练侧成功率升至 89.6%，国际主流 GPU 方案对应成功率为 90.6%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3703639",
     "datetime": "2026-12-16T05:33:02+00:00",
-    "views": "30",
+    "views": "40",
     "text": "日经指数抹去跌幅；最新上涨 0.1%，报 58236.05 点。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3703638",
     "datetime": "2026-12-16T05:32:42+00:00",
-    "views": "29",
+    "views": "38",
     "text": "中创新航 11 月装机量达到 10.9GWh，市占率 8.9%\n中创新航 11 月国内动力电池装车量达 10.9GWh，创历史新高，市占率为 8.9%，排名第三。其中，乘用车、商用车装车量分别为 7.4GWh 和 3.5GWh，均位列全国第三。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3703636",
     "datetime": "2026-12-16T05:30:23+00:00",
-    "views": "54",
+    "views": "61",
     "text": "红枣连续主力合约日内跌 3%，现报 5125.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3703637",
     "datetime": "2026-12-16T05:30:23+00:00",
-    "views": "55",
+    "views": "63",
     "text": "美股夜盘服务器制造商和新云运营商的股价上涨，Dell Technologies Inc.上涨 2.3%，CoreWeave 上涨 2.7%。芯片制造商中，Marvell Technology Inc.和 Advanced Micro Devices Inc.领涨，涨幅均超过 2%。花旗集团表示，半导体公司对 2027 年设备和人工智能基础设施的前景依然保持乐观，没有迹象表明与人工智能相关的需求会减弱。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3703635",
     "datetime": "2026-12-16T05:30:22+00:00",
-    "views": "54",
+    "views": "60",
     "text": "锡连续主力合约日内涨 4%，现报 322700.00 元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3703634",
     "datetime": "2026-12-16T05:28:02+00:00",
-    "views": "59",
+    "views": "63",
     "text": "Anthropic 在美股夜盘交易中领涨 AI 股票 芯片需求担忧有所缓解\n人工智能相关股票在美股夜盘交易中上涨，围绕 Anthropic PBC 下一代 AI 模型的猜测以及分析师对芯片需求的乐观评论提振了市场情绪。Anthropic 股价一度上涨 3.7%，社交媒体热议一款名为 Fable Next 的潜在新模型，与此同时在 IPO 后的禁售期结束之后，投资者对于卖压的担忧似乎有所缓解。英伟达抹去一度达 1.4%的跌幅，转为上涨 1.3%。Meta Platforms Inc.股价上涨约 1%。此番上涨为 AI 股票带来些许喘息机会，此前围绕 AI 融资和盈利能力的担忧重创该类股票。但一些投资者也警告称，任何反弹都可能只是昙花一现，因为英伟达首席执行官黄仁勋面临更多审查，此前媒体报道，黄仁勋上周在与美国国会议员举行的一场闭门听证会上，披露了更多与外国公民的婚外情。“围绕 Anthropic 重新燃起的积极情绪表明，投资者对人工智能的热情依然高涨，但在选择投资押注时变得越来越谨慎，”Vantage Global Prime 市场分析师 Hebe Chen 表示。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3703633",
     "datetime": "2026-12-16T05:27:42+00:00",
-    "views": "58",
+    "views": "61",
     "text": "派杰投资：将百事(PEP.O)评级从增持下调至中性评级；将目标价从 140 美元下调至 134 美元。将宝洁(PG.N)评级从中性评级上调至超配评级；将目标价从 167 美元上调至 194 美元。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3703632",
     "datetime": "2026-12-16T05:27:22+00:00",
-    "views": "59",
+    "views": "62",
     "text": "派杰桑德勒将宝洁评级从中性上调至增持；目标价从 167 美元上调至 194 美元。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3703631",
     "datetime": "2026-12-16T05:26:42+00:00",
-    "views": "61",
+    "views": "64",
     "text": "A 股华为算力概念震荡回升，卡莱特 20cm 涨停，汉鑫科技、远东传动、赛意信息、彩讯股份、拓维信息等跟涨。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3703630",
     "datetime": "2026-12-16T05:25:43+00:00",
-    "views": "61",
+    "views": "64",
     "text": "俄罗斯国防部称对乌克兰军事目标实施了大规模打击\n据国际文传电讯社报道，俄罗斯国防部宣布已对乌克兰境内的军事目标实施了大规模打击。综合乌克兰国家通讯社（Ukrinform）等媒体披露的乌方战报，俄军于当地时间 12 月 15 日晚间至 16 日凌晨发射弹道导弹袭击了乌克兰首都基辅以及第聂伯罗（Dnipro）、巴甫洛格勒（Pavlohrad）等地。其中，基辅的袭击已造成 7 人死亡、20 人受伤，当地奥博隆区和波季利区的行政大楼、商业中心受损，一条主要供暖管道破裂导致热水泄漏；第聂伯罗市亦有 1 名平民在袭击中遇难。此次打击发生之际，俄乌双方正在白俄罗斯戈梅利州进行冲突爆发以来最大规模的战俘交换（首阶段按“500 对 500”交换，整体计划各释放 1702 人）。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3703629",
     "datetime": "2026-12-16T05:25:42+00:00",
-    "views": "60",
+    "views": "62",
     "text": "派珀·桑德勒将 百事可乐 评级从“增持”下调至“中性”；目标价从 140 美元下调至 134 美元。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3703628",
     "datetime": "2026-12-16T05:23:23+00:00",
-    "views": "63",
+    "views": "65",
     "text": "ETF 两市成交额超 3000 亿元\n截至目前，ETF 两市成交额超 3000 亿元。其中，成交额最高的非货币型 ETF 分别是中韩半导体 ETF（513310）、科创半导体 ETF（588170）、创业板 ETF（159915），成交额分别为 131.91 亿元、101.44 亿元、66.56 亿元。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3703627",
     "datetime": "2026-12-16T05:23:22+00:00",
-    "views": "62",
+    "views": "65",
     "text": "META：在印度免费提供 MUSE AI 智能体 并提供可选的订阅计划\nMETA 表示，在印度免费提供 MUSE AI 代理，并提供可选的订阅计划。MUSE  AI 智能体已集成到 Gmail、Google 日历和 Instagram。 SPACES 也将登陆印度，提供一种互动方式，使 MUSE 更具个性化。",
     "media_only": false,
     "image_url": null,
@@ -57517,23 +57544,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3697227"
-  },
-  {
-    "post": "Financial_Express/3697226",
-    "datetime": "2026-12-14T05:39:42+00:00",
-    "views": "60",
-    "text": "澳洲工党民调跌至 40 年来最低 反对党联盟强势回升\n澳大利亚总理阿尔巴尼斯领导的工党，在最新全国民调中的首选支持率跌至 25%，创下这项调查逾 40 年来最低纪录，并落后于支持率同为 26%的反对党联盟和一国党。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697226"
-  },
-  {
-    "post": "Financial_Express/3697225",
-    "datetime": "2026-12-14T05:39:02+00:00",
-    "views": "55",
-    "text": "科创 50 指数午后跌超 2%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3697225"
   }
 ]
