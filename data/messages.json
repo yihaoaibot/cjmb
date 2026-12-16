@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3705498",
     "datetime": "2026-12-16T16:37:42+00:00",
-    "views": "9",
+    "views": "45",
     "text": "Anthropic 携手 Arm 开发软件标准 助力 AI 智能体远程操控实体设备\nAnthropic PBC 正与 Arm Holdings Plc 合作开发一项软件标准，让 Claude 等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作，推动 AI 技术能够控制不同行业的实体设备。两家公司周三宣布，双方一直在共同开发 Anthropic 今年早些时候推出的 MHS 标准，旨在帮助 AI 智能体远程操作制造设备、实验室仪器等机械设备。通过 Arm 的参与，双方希望让 AI 智能体能够操作多种设备，例如控制工厂车间的多个摄像头，并在更小型的设备上运行。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3705497",
     "datetime": "2026-12-16T16:35:42+00:00",
-    "views": "47",
+    "views": "49",
     "text": "美光科技(MU.O)承诺出资 9000 万美元，加速推进爱达荷州博伊西 Lake Hazel Road 延长线和 Orchard Street 改线项目。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3705496",
     "datetime": "2026-12-16T16:34:22+00:00",
-    "views": "50",
+    "views": "51",
     "text": "钯金期货日内跌 4%，现报 861.00 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3705494",
     "datetime": "2026-12-16T16:33:02+00:00",
-    "views": "55",
+    "views": "86",
     "text": "美国至 12 月 16 日 4 个月国债竞拍-投标倍数 3.14，前值 2.83。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3705495",
     "datetime": "2026-12-16T16:33:02+00:00",
-    "views": "55",
+    "views": "86",
     "text": "美国至 12 月 16 日 4 个月国债竞拍-得标利率配置百分比 34.79%，前值 29.08%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +47,7 @@
   {
     "post": "Financial_Express/3705492",
     "datetime": "2026-12-16T16:32:43+00:00",
-    "views": "57",
+    "views": "88",
     "text": "欧洲 STOXX 600 指数初步收跌 0.91%，报 628.92 点。欧元 STOXX 50 指数初步收跌 1.01%，报 5947.76 点。富时泛欧绩优 300 指数初步收跌 0.9%，报 2502.82 点。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +56,7 @@
   {
     "post": "Financial_Express/3705493",
     "datetime": "2026-12-16T16:32:43+00:00",
-    "views": "57",
+    "views": "88",
     "text": "德国 DAX 30 指数初步收跌 1.41%，报 24786.33 点。法国股指初步收跌 1.45%，意大利股指初步收跌 0.88%、银行指数跌 1.19%，英国股指初步收跌 0.96%。希腊股市反弹 1%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +65,7 @@
   {
     "post": "Financial_Express/3705491",
     "datetime": "2026-12-16T16:32:42+00:00",
-    "views": "56",
+    "views": "87",
     "text": "美国至 12 月 16 日 4 个月国债竞拍-得标利率 4.365%，前值 4.34%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +74,7 @@
   {
     "post": "Financial_Express/3705489",
     "datetime": "2026-12-16T16:32:22+00:00",
-    "views": "56",
+    "views": "87",
     "text": "据乌克兰媒体：俄方袭击了赫梅利尼茨基州卡缅涅茨-波多利斯基区的一处能源设施。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +83,7 @@
   {
     "post": "Financial_Express/3705490",
     "datetime": "2026-12-16T16:32:22+00:00",
-    "views": "56",
+    "views": "87",
     "text": "乌克兰方面消息：俄军袭击了赫梅利尼茨基州卡缅涅茨-波多利斯基区的一处能源设施。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +92,7 @@
   {
     "post": "Financial_Express/3705488",
     "datetime": "2026-12-16T16:32:02+00:00",
-    "views": "55",
+    "views": "86",
     "text": "美国财政部拍卖四个月期国债，得标利率 4.365%，投标倍数 3.14。",
     "media_only": false,
     "image_url": null,
@@ -58075,41 +58075,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3699022"
-  },
-  {
-    "post": "Financial_Express/3699021",
-    "datetime": "2026-12-14T16:40:42+00:00",
-    "views": "33",
-    "text": "英国首相伯纳姆：伊朗绝不能拥有核武器。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699021"
-  },
-  {
-    "post": "Financial_Express/3699020",
-    "datetime": "2026-12-14T16:40:22+00:00",
-    "views": "63",
-    "text": "英国首相伯纳姆在二十国集团全体会议上发表讲话，伯纳姆告诉特朗普：希望缓和全球紧张局势。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699020"
-  },
-  {
-    "post": "Financial_Express/3699019",
-    "datetime": "2026-12-14T16:40:02+00:00",
-    "views": "64",
-    "text": "标普上调裕信银行及其子公司的评级，此前该行收购德国商业银行。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699019"
-  },
-  {
-    "post": "Financial_Express/3699018",
-    "datetime": "2026-12-14T16:39:42+00:00",
-    "views": "64",
-    "text": "明晟公司 MSCI 北欧国家指数跌 0.5%，报 399.72 点，创 11 月 26 日以来收盘新低。在十个板块中，北欧医疗保健板块领跌。Genmab A/S 跌 5.6%，在一众北欧个股里表现最差。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3699018"
   }
 ]
