@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3703099",
+    "datetime": "2026-12-16T00:08:22+00:00",
+    "views": "2",
+    "text": "中信证券：国产算力迈向正循环，2027 年板块放量可期\n中信证券指出，12 月 11 日华为表示 2026 年昇腾发货量突破百万，预计未来 5 年昇腾有望取得 10 倍增长，表明国产算力在制裁下持续突破，看好国产算力未来加速增长；近期国模国芯从推理端逐步迈向万亿参数模型预训练，国产 AI 步入正循环发展。展望 2027 年，中信证券认为国模国芯训练端及上游供应链有望实现加速突破，国产算力全产业链将受益。建议关注国产算力配套产业链及 AI 芯片设计公司等。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703099"
+  },
+  {
+    "post": "Financial_Express/3703100",
+    "datetime": "2026-12-16T00:08:22+00:00",
+    "views": "2",
+    "text": "现货黄金失守 3690 美元/盎司，日内跌 0.37%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703100"
+  },
+  {
+    "post": "Financial_Express/3703098",
+    "datetime": "2026-12-16T00:07:42+00:00",
+    "views": "6",
+    "text": "印尼表示已与美国签署修订后的贸易协议。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703098"
+  },
+  {
+    "post": "Financial_Express/3703097",
+    "datetime": "2026-12-16T00:07:22+00:00",
+    "views": "8",
+    "text": "日经 225 指数下跌 2.1%，至 56999.38 点。日本东证指数下跌 2%，至 3709.06 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703097"
+  },
+  {
+    "post": "Financial_Express/3703096",
+    "datetime": "2026-12-16T00:07:02+00:00",
+    "views": "11",
+    "text": "巴西总统卢拉表示，巴西并不担心激怒特朗普。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703096"
+  },
+  {
+    "post": "Financial_Express/3703095",
+    "datetime": "2026-12-16T00:06:42+00:00",
+    "views": "11",
+    "text": "MSCI 亚太指数下跌 1.1%至 232.30 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3703095"
+  },
+  {
     "post": "Financial_Express/3703093",
     "datetime": "2026-12-16T00:06:22+00:00",
-    "views": "1",
+    "views": "14",
     "text": "伊拉克总理下令撤销“真主旅”下属三支部队\n金十数据 12 月 16 日讯，当地时间 12 月 15 日，伊拉克总理兼武装部队总司令扎伊迪发布命令，撤销伊拉克“人民动员组织”下属的杰济拉行动司令部以及隶属于伊拉克什叶派民兵组织“真主旅”的第 45、第 46 和第 47 旅，要求相关人员解除与“真主旅”的组织隶属关系，并编入“人民动员组织”其他部队。“真主旅”是伊拉克主要什叶派民兵组织之一，长期被指“与伊朗关系密切”，其部分武装力量被纳入 2014 年为打击极端组织“伊斯兰国”而成立的“人民动员组织”。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3703094",
     "datetime": "2026-12-16T00:06:22+00:00",
-    "views": "1",
+    "views": "14",
     "text": "日本东证指数下跌 2%，至 3709.06 点。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3703092",
     "datetime": "2026-12-16T00:06:02+00:00",
-    "views": "8",
+    "views": "19",
     "text": "SKYDANCE：宣布季度现金股息为每股 0.05 美元，将于 2027 年 1 月 4 日支付。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3703091",
     "datetime": "2026-12-16T00:05:23+00:00",
-    "views": "12",
+    "views": "21",
     "text": "巴西总统卢拉：我们对特朗普没有敌意，我尊重他，但由于美国的关税，我们的关系很紧张。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3703089",
     "datetime": "2026-12-16T00:05:22+00:00",
-    "views": "12",
+    "views": "21",
     "text": "澳大利亚 11 月西太平洋领先指标月率 -0.07%，前值由-0.03%修正为-0.07%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3703090",
     "datetime": "2026-12-16T00:05:22+00:00",
-    "views": "12",
+    "views": "21",
     "text": "特朗普：美联储应该“清醒一点”，降低利率。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3703088",
     "datetime": "2026-12-16T00:03:42+00:00",
-    "views": "20",
+    "views": "25",
     "text": "华联控股：拟终止收购加拿大公司 Argentum Lithium S.A.100%股份的事项\n华联控股(000036)12 月 16 日公告，此前公告，公司拟收购加拿大公司 Argentum Lithium S.A.100%股份，从而获得 Arizaro 项目 80%的权益。12 月 15 日，公司收到智利锂业（卖方）函告：加拿大外资审查主管部门（FIRES)对本交易传达了不予批准的倾向性意见。公司拟于《补充协议》到期日（2026 年 12 月 22 日）之前终止本次交易事项。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3703087",
     "datetime": "2026-12-16T00:03:02+00:00",
-    "views": "22",
+    "views": "26",
     "text": "新西兰警方：一名男子因 2010 年矿难面临 29 项过失杀人指控。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3703086",
     "datetime": "2026-12-16T00:02:42+00:00",
-    "views": "22",
+    "views": "56",
     "text": "巴西总统卢拉表示，特朗普给竞争对手博索纳罗发放美国签证是个错误。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3703085",
     "datetime": "2026-12-16T00:02:02+00:00",
-    "views": "24",
+    "views": "58",
     "text": "韩国 KOSPI 指数盘初跌 2.6%，SK 海力士跌 4.5%，三星电子跌 2.6%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3703084",
     "datetime": "2026-12-16T00:01:02+00:00",
-    "views": "55",
+    "views": "59",
     "text": "韩国综合股价指数（KOSPI）开盘下跌 2.5%，至 4883.31 点。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3703083",
     "datetime": "2026-12-16T00:00:42+00:00",
-    "views": "53",
+    "views": "57",
     "text": "日经 225 指数上午开盘报 57486.67 点，跌幅 1.22%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3703082",
     "datetime": "2026-12-16T00:00:22+00:00",
-    "views": "54",
+    "views": "56",
     "text": "澳股下滑，银行股料将创 4 月以来最长连跌纪录\n过去 12 个月澳大利亚住房市场市值缩水约 5,000 亿澳元（合 322 亿美元），11 月份住宅房地产总市值为 11.7 万亿澳元。此外，由于美国通胀持续高企的迹象强化了美联储进一步加息的预期，亚洲股市也面临下跌压力。在新西兰，标普/新西兰 50 指数（S&P/NZX 50）下跌 0.1%至 14,213.11 点。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3703081",
     "datetime": "2026-12-15T23:59:02+00:00",
-    "views": "58",
+    "views": "60",
     "text": "10 年期日本国债收益率下跌 4.5 个基点，至 2.525%。",
     "media_only": false,
     "image_url": null,
@@ -58660,23 +58714,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3696550"
-  },
-  {
-    "post": "Financial_Express/3696549",
-    "datetime": "2026-12-14T00:08:42+00:00",
-    "views": "52",
-    "text": "穆迪对 SpaceX 440 亿美元 GPU 租赁交易给出投资级 假设芯片三年几乎无残值\n高盛与阿波罗牵头完成最新一笔巨型交易：融资 440 亿美元采购英伟达处理器，由阿波罗旗下特殊目的载体，把芯片租赁给 SpaceX，租期五年。 穆迪给这笔交易出具了投资级评级，核心原因在于：即便芯片损毁、失效，SpaceX 依旧需要支付租金。 穆迪称，租赁模式帮助 SpaceX“无需大额前置现金，即可搭建算力”，支撑其明年新增 10 吉瓦算力的计划。这笔交易涉及近 50 万颗英伟达芯片，可提供目标算力的七分之一。 这笔债务的评级，比 SpaceX 主体信用评级高出一档。但对比租车、飞机租赁业务差距明显：租车资产证券化评级最多可比企业主体高 13 档，飞机最高 9 档，背后原因是二手车、二手飞机拥有成熟庞大流通市场，而 AI 芯片二手市场深度不足。 知情人士透露，科技企业与顾问正和评级机构沟通，希望进一步拉开芯片融资与承租企业主体之间的评级差距。 尽管交易披露文件显示英伟达 H100 芯片发布三年后二手转售价格仍可达到原价的 60‑75%，但穆迪的假设是，芯片使用满三年后“残值极低甚至几乎为零”。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3696549"
-  },
-  {
-    "post": "Financial_Express/3696548",
-    "datetime": "2026-12-14T00:07:22+00:00",
-    "views": "47",
-    "text": "中共上海市委常委会决定，十二届市委十次全会 12 月 21 日召开\n中共上海市委常委会日前决定，2026 年 12 月 21 日召开中国共产党上海市第十二届委员会第十次全体会议。全会的主要议程是：审议并通过《中共上海市委关于深入学习贯彻党的二十届五中全会精神持之以恒推进全面从严治党的决定》《关于召开中国共产党上海市第十三次代表大会的决议》；听取并审议市委常委会工作报告。（上观新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3696548"
   }
 ]
