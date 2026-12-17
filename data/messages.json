@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3708721",
+    "datetime": "2026-12-17T18:52:22+00:00",
+    "views": "7",
+    "text": "据塔斯尼姆通讯社：伊朗外长阿拉格齐称，伊朗绝对不打算干涉黎巴嫩的内政；会提供建议，但不干涉。始终支持黎巴嫩，真主党会自行决定并采取行动。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708721"
+  },
+  {
+    "post": "Financial_Express/3708722",
+    "datetime": "2026-12-17T18:52:22+00:00",
+    "views": "7",
+    "text": "伊朗外长：我们正在密切关注邻国，以应对经济压力。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708722"
+  },
+  {
+    "post": "Financial_Express/3708720",
+    "datetime": "2026-12-17T18:52:02+00:00",
+    "views": "11",
+    "text": "伊朗表示，绝不会干涉黎巴嫩内政，并将在需要时提供支持。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708720"
+  },
+  {
+    "post": "Financial_Express/3708719",
+    "datetime": "2026-12-17T18:51:22+00:00",
+    "views": "18",
+    "text": "据塔斯尼姆通讯社：伊朗外长阿拉格齐称，美国总统曾多次表示，向伊朗反对派运送了武器，但不知道去了哪里；这种“不知道去了哪里”正是伊朗外交政策的结果。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708719"
+  },
+  {
     "post": "Financial_Express/3708718",
     "datetime": "2026-12-17T18:50:03+00:00",
-    "views": "19",
+    "views": "38",
     "text": "伊朗外长：伊朗高度重视与邻国的关系。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3708717",
     "datetime": "2026-12-17T18:49:02+00:00",
-    "views": "35",
+    "views": "49",
     "text": "一名知情人士透露了美国疾控中心员工会议上关于斯洛文斯基的细节。斯洛文斯基是第二位离开疾控中心主任施瓦茨的顾问。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3708716",
     "datetime": "2026-12-17T18:48:42+00:00",
-    "views": "39",
+    "views": "52",
     "text": "法拉利公司：完成第三批股票回购计划，并宣布第四批多年期股票回购计划。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3708715",
     "datetime": "2026-12-17T18:47:22+00:00",
-    "views": "48",
+    "views": "56",
     "text": "南非与古巴同意在科学和人工智能研究领域开展合作。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3708714",
     "datetime": "2026-12-17T18:46:42+00:00",
-    "views": "53",
+    "views": "60",
     "text": "报道：英伟达拟与云服务商分享新芯片收入 保留海外服务器所有权\n金十数据 12 月 18 日讯，据外媒援引知情人士报道，英伟达(NVDA.O)正向云计算服务商提出新的合作模式，计划保留美国境外数据中心服务器的所有权，并与云服务商分享收入。新模式要求云服务商承诺多年使用英伟达最新的 Vera Rubin 200 芯片，双方的收入分成比例则取决于云服务商向客户收取的 GPU 租赁价格。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3708713",
     "datetime": "2026-12-17T18:46:02+00:00",
-    "views": "59",
+    "views": "64",
     "text": "伊朗外长阿拉格齐：伊朗的敌人在军事上失败后转向经济封锁，但未能得逞。经过 47 年的非法制裁，伊朗已学会如何绕过针对该国的限制。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3708712",
     "datetime": "2026-12-17T18:45:42+00:00",
-    "views": "60",
+    "views": "64",
     "text": "南非与古巴签署科技创新协议。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3708711",
     "datetime": "2026-12-17T18:43:02+00:00",
-    "views": "86",
+    "views": "89",
     "text": "英伟达(NVDA.O)提议与云公司就新芯片的收入进行分成。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3708710",
     "datetime": "2026-12-17T18:42:42+00:00",
-    "views": "90",
+    "views": "93",
     "text": "英伟达(NVDA.O)公布了 12 月 10 日宣布的业务模式转变细节，在新方案下将保留海外芯片的所有权。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3708709",
     "datetime": "2026-12-17T18:42:02+00:00",
-    "views": "93",
+    "views": "97",
     "text": "报道：英伟达就 Vera Rubin 2000 芯片推出海外分成租赁方案\n英伟达已开始推出一种新商业模式的报价方案及相关细节：在美国境外，由英伟达保留数据中心服务器所有权，并与云服务商分成收益。知情人士透露，这家芯片厂商正争取云计算企业作出多年承诺，在该新模式下使用其最新的 Vera Rubin 200 芯片。收益分成比例取决于云服务商向客户收取的费用，一般按照底层图形处理器的每小时租用价格核算。不愿具名的知情人士称，按照英伟达的方案，每小时收益里，英伟达优先收取约 5 美元；超出该金额、最高至每小时 8 美元的部分归云服务商所有。如果单价继续高于这一档，多出的收入将由英伟达和云服务商共同分成。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3708708",
     "datetime": "2026-12-17T18:41:03+00:00",
-    "views": "91",
+    "views": "94",
     "text": "英伟达提议与云公司就新芯片的收入进行分成。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3708707",
     "datetime": "2026-12-17T18:41:02+00:00",
-    "views": "91",
+    "views": "94",
     "text": "英伟达公布 12 月 10 日宣布的业务模式转变细节，在新方案下将保留海外芯片的所有权。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3708706",
     "datetime": "2026-12-17T18:40:42+00:00",
-    "views": "95",
+    "views": "98",
     "text": "参议院已掌握足够票数推翻特朗普对爱泼斯坦法案的否决。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3708705",
     "datetime": "2026-12-17T18:38:02+00:00",
-    "views": "101",
+    "views": "103",
     "text": "洛杉矶港 11 月集装箱吞吐量增长 25%，创下历年 11 月最高纪录。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3708704",
     "datetime": "2026-12-17T18:36:42+00:00",
-    "views": "109",
+    "views": "111",
     "text": "据伊朗学生通讯社：霍尔木兹海峡交通控制指挥官称霍尔木兹海峡近期不会开放，只有在最高统帅的命令下才会开放。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3708703",
     "datetime": "2026-12-17T18:34:02+00:00",
-    "views": "119",
+    "views": "120",
     "text": "美股三大指数集体走高 纳指涨幅扩大至 4%\n金十数据 12 月 18 日讯，纳斯达克综合指数盘中涨幅扩大至 4%，标普 500 指数涨逾 3%，道指涨逾 2%，盘中涨超 1000 点。费城半导体指数上涨 7.69%，英伟达（NVDA.O）涨近 12%。",
     "media_only": false,
     "image_url": null,
@@ -54853,59 +54889,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3702592"
-  },
-  {
-    "post": "Financial_Express/3702590",
-    "datetime": "2026-12-15T18:52:44+00:00",
-    "views": "53",
-    "text": "惠誉预计，2026-2028 年期间，沙特阿美仅将 38%的经营性现金流用于资本支出。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702590"
-  },
-  {
-    "post": "Financial_Express/3702589",
-    "datetime": "2026-12-15T18:52:42+00:00",
-    "views": "51",
-    "text": "美联储威廉姆斯：关税推高了美国通胀，而非其他国家的通胀。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702589"
-  },
-  {
-    "post": "Financial_Express/3702588",
-    "datetime": "2026-12-15T18:52:02+00:00",
-    "views": "54",
-    "text": "纳指年内转跌。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702588"
-  },
-  {
-    "post": "Financial_Express/3702587",
-    "datetime": "2026-12-15T18:51:42+00:00",
-    "views": "54",
-    "text": "摩根大通将马拉松石油的目标股价从每股 430.00 美元下调至 378.00 美元，维持马拉松石油“中性”评级",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702587"
-  },
-  {
-    "post": "Financial_Express/3702585",
-    "datetime": "2026-12-15T18:51:02+00:00",
-    "views": "80",
-    "text": "美联储威廉姆斯：AI 热潮已成为美国持续性通胀推手\n金十数据 12 月 16 日讯，纽约联储主席约翰·威廉姆斯表示，人工智能热潮带来的价格压力已明显成为持续性通胀驱动因素。美国生产者价格数据也显示，AI 相关领域的通胀压力正在加剧。威廉姆斯指出，关税和能源价格对通胀的影响预计最终会逐渐消退，但 AI 供应链的需求与供应恢复平衡可能需要相当长时间。在供需失衡缓解之前，AI 热潮带来的价格压力仍将持续。随着 AI 相关商品供需逐步恢复平衡，他预计通胀将在未来三年回落，并于 2029 年达到美联储 2%的目标。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702585"
-  },
-  {
-    "post": "Financial_Express/3702586",
-    "datetime": "2026-12-15T18:51:02+00:00",
-    "views": "83",
-    "text": "美联储威廉姆斯：货币政策的关键在于限制供给冲击的传导。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702586"
   }
 ]
