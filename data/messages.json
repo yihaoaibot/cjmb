@@ -1,8 +1,53 @@
 [
   {
+    "post": "Financial_Express/3706511",
+    "datetime": "2026-12-17T05:40:23+00:00",
+    "views": "9",
+    "text": "日本东京一施工现场高空吊篮坠落，已致 3 人死亡\n据日本广播协会报道，12 月 17 日上午，3 名在东京都江户川区的一座大厦施工现场工作的工人因高空吊篮坠落死亡。 据报道，事发当时，这 3 名工人正站在吊篮上进行高处作业，吊篮因“不明原因”坠落。（环球网）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3706511"
+  },
+  {
+    "post": "Financial_Express/3706510",
+    "datetime": "2026-12-17T05:40:22+00:00",
+    "views": "9",
+    "text": "SK 海力士公布下一代 HBM 研究成果，针对不同 AI 服务优化内存架构\n金十数据 12 月 17 日讯，SK 海力士(SKHY.O)12 月 17 日披露，公司联合美国佐治亚理工学院、加州大学圣迭戈分校，在 2026 年国际电子器件会议（IEDM）上展示了下一代高带宽内存（HBM）系统与技术协同优化（STCO）平台。研究表明，不同 AI 服务对响应速度和并发处理能力的要求各异，最优内存架构也有所不同。该平台可模拟底层器件设计对 AI 服务器性能及能效的影响，将原本耗时数周甚至数月的设计验证周期缩短至数天。研究团队在 16 层堆叠 HBM 架构下对比了三种新型存储技术。模拟结果显示，对于追求快速响应的高端付费 AI 服务，非晶氧化物半导体（AOS）3DDRAM 凭借较快的读取速度和较低的刷新开销，内存能效较基准方案最高提升 22%。对于并发用户众多的免费 AI 服务，AOS3D 铁电存储器（FeRAM）凭借更大容量缓解了数据传输瓶颈，内存能效最高达到基准方案的 2.3 倍。SK 海力士计划进一步将先进封装纳入该平台，推动内存技术与系统架构协同优化。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3706510"
+  },
+  {
+    "post": "Financial_Express/3706508",
+    "datetime": "2026-12-17T05:39:03+00:00",
+    "views": "30",
+    "text": "白银连续主力合约日内涨 1%，现报 10278.00 元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3706508"
+  },
+  {
+    "post": "Financial_Express/3706509",
+    "datetime": "2026-12-17T05:39:03+00:00",
+    "views": "29",
+    "text": "日本与南方共同市场计划于 1 月启动经济伙伴关系协定谈判。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3706509"
+  },
+  {
+    "post": "Financial_Express/3706507",
+    "datetime": "2026-12-17T05:39:02+00:00",
+    "views": "30",
+    "text": "美国警方截获两辆被盗半挂卡车 追回价值超 2 亿美元英伟达芯片\n金十数据 12 月 17 日讯，当地时间 12 月 15 日，美国加州方塔纳警察局通报称，警方在洛杉矶附近截获两辆被盗的大型半挂卡车，并追回了价值超过 2 亿美元、约合 13.4 亿元人民币的英伟达芯片。警方称，12 月 9 日，位于洛杉矶东部的安大略市警方接到失窃报案后，在高速公路上截停了这辆半挂卡车。警员抓获司机、25 岁的阿姆林德·辛格，起获车辆以及所载货物。调查人员随后锁定两辆疑似尾随被盗卡车的车辆，并在洛杉矶西北部找到第二辆被盗卡车。第二名嫌疑人、36 岁的帕尔塔普·拉纳·巴努随后被捕。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3706507"
+  },
+  {
     "post": "Financial_Express/3706506",
     "datetime": "2026-12-17T05:38:02+00:00",
-    "views": "8",
+    "views": "37",
     "text": "森特股份在乌兰察布成立新能源科技公司\n企查查 APP 显示，近日，隆森云谷（乌兰察布市）新能源科技有限责任公司成立，经营范围包含：太阳能发电技术服务；充电桩销售；集中式快速充电站等。企查查股权穿透显示，该公司由森特股份间接全资持股。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +56,7 @@
   {
     "post": "Financial_Express/3706505",
     "datetime": "2026-12-17T05:37:02+00:00",
-    "views": "19",
+    "views": "41",
     "text": "印度煤矿爆炸死亡人数升至 33 人。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +65,7 @@
   {
     "post": "Financial_Express/3706504",
     "datetime": "2026-12-17T05:35:22+00:00",
-    "views": "39",
+    "views": "56",
     "text": "台湾证交所加权股价指数收高 3.8%报 38,267.23。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +74,7 @@
   {
     "post": "Financial_Express/3706503",
     "datetime": "2026-12-17T05:33:02+00:00",
-    "views": "50",
+    "views": "63",
     "text": "郑商所短纤主力合约触及涨停\n郑商所短纤主力合约触及涨停，报 7868 元/吨，现涨幅为 6.01%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +83,7 @@
   {
     "post": "Financial_Express/3706502",
     "datetime": "2026-12-17T05:32:22+00:00",
-    "views": "58",
+    "views": "67",
     "text": "《加快上海市、“人工智能+消费”发展行动方案（2026-2028 年）》公布\n上海市商务委、市经济信息化委、市发展改革委、市教委、市文化旅游局、市民政局、市委网信办、市市场监管局印发《加快上海市、“人工智能+消费”发展行动方案（2026-2028 年）》提出，力争到 2028 年，上海“人工智能+消费”规模显著提升，智能终端、具身智能、智慧服务等新型消费供给持续扩大，形成一批有全国影响力的“人工智能+消费”品牌企业；人工智能在生活服务、商贸流通、文化旅游、养老服务、教育教学等领域深度应用，打造一批具有示范效应的场景和 IP 活动；要素保障能力持续增强，包容审慎的监管环境持续优化。形成供给创新活跃、场景丰富多元、制度规范完善、生态开放协同的发展格局。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +92,7 @@
   {
     "post": "Financial_Express/3706501",
     "datetime": "2026-12-17T05:32:02+00:00",
-    "views": "60",
+    "views": "69",
     "text": "印度报业托拉斯：加尔各答 SCI 办公室发生火灾，多人被困。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +101,7 @@
   {
     "post": "Financial_Express/3706500",
     "datetime": "2026-12-17T05:31:43+00:00",
-    "views": "60",
+    "views": "71",
     "text": "瓶片连续主力合约日内涨 6%，现报 7824.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +110,7 @@
   {
     "post": "Financial_Express/3706499",
     "datetime": "2026-12-17T05:31:42+00:00",
-    "views": "61",
+    "views": "70",
     "text": "小鹏汽车灵巧手及机器人专利获授权\n企查查 APP 显示，近日，广州小鹏汽车科技有限公司申请的“灵巧手及机器人”专利获授权。专利摘要显示，本申请涉及机器人技术领域，公开了一种灵巧手及机器人，其中的灵巧手，包括手掌基座、第一手指组件和旋转驱动机构。其中的第一手指组件与手掌基座可转动连接，第一手指组件包括第一伸缩驱动机构、第一拇指组件和第一连接架，第一连接架的近掌端与第一伸缩驱动机构的近掌端可转动连接，第一连接架的远掌端与第一拇指组件的近掌端可转动连接，旋转驱动机构适于与第一连接相连接，以驱动第一伸缩驱动机构相对手掌基座转动。本申请在手掌基座上设置旋转驱动机构，旋转驱动机构和第一连接架相连接，使旋转驱动机构直接联动第一手指组件，能够提升第一手指组件的远端控制能力，进而提升灵巧手的整体抓握能力。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +119,7 @@
   {
     "post": "Financial_Express/3706498",
     "datetime": "2026-12-17T05:30:42+00:00",
-    "views": "57",
+    "views": "62",
     "text": "CPO 概念再度走强 光库科技涨超 10%\n午后 CPO 概念再度走强，光库科技涨超 10%，东山精密、炬光科技、长芯博创、德科立、仕佳光子等跟涨。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +128,7 @@
   {
     "post": "Financial_Express/3706496",
     "datetime": "2026-12-17T05:28:23+00:00",
-    "views": "65",
+    "views": "67",
     "text": "伯恩斯坦将路威酩轩和爱马仕评级下调至“与大盘持平”。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +137,7 @@
   {
     "post": "Financial_Express/3706497",
     "datetime": "2026-12-17T05:28:23+00:00",
-    "views": "66",
+    "views": "70",
     "text": "沪深两市成交额超 1 万亿元，较上日此时缩量 493 亿元。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +146,7 @@
   {
     "post": "Financial_Express/3706495",
     "datetime": "2026-12-17T05:28:22+00:00",
-    "views": "64",
+    "views": "66",
     "text": "沪深两市成交额连续第 381 个交易日突破 1 万亿元。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +155,7 @@
   {
     "post": "Financial_Express/3706494",
     "datetime": "2026-12-17T05:26:42+00:00",
-    "views": "72",
+    "views": "75",
     "text": "A 股基因检测概念午后异动拉升，贝瑞基因直线涨停，诺禾致源涨超 13%，华大智造、睿昂基因、华大基因、三元基因跟涨。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +164,7 @@
   {
     "post": "Financial_Express/3706493",
     "datetime": "2026-12-17T05:26:22+00:00",
-    "views": "72",
+    "views": "75",
     "text": "英国海事贸易组织：已收到霍尔木兹海峡发生一起事故的报告，事件日期为 12 月 16 日。据船长报告，一艘油轮在途经霍尔木兹海峡向外海航行时，遭到了不明飞行物体的撞击。全体船员均安全，无人员失踪；目前暂无环境影响的相关报告。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +173,7 @@
   {
     "post": "Financial_Express/3706492",
     "datetime": "2026-12-17T05:26:02+00:00",
-    "views": "71",
+    "views": "74",
     "text": "英国海上贸易行动办公室（UKMTO）：接到 12 月 16 日霍尔木兹海峡发生事件的报告，一艘油轮在穿越霍尔木兹海峡时遭抛射物击中。所有船员安全。",
     "media_only": false,
     "image_url": null,
@@ -55060,77 +55105,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3700366"
-  },
-  {
-    "post": "Financial_Express/3700365",
-    "datetime": "2026-12-15T05:40:42+00:00",
-    "views": "51",
-    "text": "本田拒绝了日本政府提出的提供喷气式飞机用于国防的要求。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700365"
-  },
-  {
-    "post": "Financial_Express/3700363",
-    "datetime": "2026-12-15T05:40:23+00:00",
-    "views": "48",
-    "text": "日本 10 年期国债收益率逆转跌势，最新上涨 2 个基点至 2.555%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700363"
-  },
-  {
-    "post": "Financial_Express/3700364",
-    "datetime": "2026-12-15T05:40:23+00:00",
-    "views": "48",
-    "text": "美元指数突破 106 关口，日内涨 0.08%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700364"
-  },
-  {
-    "post": "Financial_Express/3700362",
-    "datetime": "2026-12-15T05:40:22+00:00",
-    "views": "48",
-    "text": "道富集团考虑与瑞银美国银行子公司或资管部门成立合资企业\n金十数据 12 月 15 日讯，据英国《金融时报》报道，道富集团正在考虑与瑞银集团旗下美国银行子公司或资产管理部门成立合资企业。知情人士称，道富集团目前仍处于初步讨论阶段，尚未正式接洽瑞银集团。瑞士议会下院已将原定于近期就瑞银新增资本要求作出的决定推迟至明年 3 月，使瑞银集团面临的政策不确定性至少再延续三个月。根据相关计划，瑞银将被要求在瑞士境内以一级普通股资本（CET1）为其海外子公司 90%的资产价值提供支持。如果瑞银旗下美国银行子公司与道富集团达成交易，瑞银可能得以继续为其美国核心财富管理客户提供银行服务，同时减轻自身的资本压力。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700362"
-  },
-  {
-    "post": "Financial_Express/3700361",
-    "datetime": "2026-12-15T05:40:02+00:00",
-    "views": "49",
-    "text": "美元指数站上 106，为去年 3 月以来首次。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700361"
-  },
-  {
-    "post": "Financial_Express/3700360",
-    "datetime": "2026-12-15T05:39:42+00:00",
-    "views": "45",
-    "text": "美指创去年 3 月以来新高\n金十数据 12 月 15 日讯，美元指数 DXY 站上 106，为去年 3 月以来首次。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700360"
-  },
-  {
-    "post": "Financial_Express/3700359",
-    "datetime": "2026-12-15T05:39:22+00:00",
-    "views": "48",
-    "text": "伊朗警告以色列新总理\n当地时间 12 月 14 日，伊朗最高国家安全委员会秘书雷扎伊表示，以色列新任总理埃森科特可能为了巩固国内地位而对伊朗采取军事行动。雷扎伊警告称，如果埃森科特胆敢采取此类行动，就“让他的政权维持不过几个月，就像内塔尼亚胡那样下台”。(CCTV 国际时讯)",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700359"
-  },
-  {
-    "post": "Financial_Express/3700358",
-    "datetime": "2026-12-15T05:39:02+00:00",
-    "views": "16",
-    "text": "韩国央行行长表示，中东战争和主要央行政策是关键变量。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3700358"
   }
 ]
