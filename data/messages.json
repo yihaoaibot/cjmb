@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3708711",
+    "datetime": "2026-12-17T18:43:02+00:00",
+    "views": "39",
+    "text": "英伟达(NVDA.O)提议与云公司就新芯片的收入进行分成。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708711"
+  },
+  {
+    "post": "Financial_Express/3708710",
+    "datetime": "2026-12-17T18:42:42+00:00",
+    "views": "43",
+    "text": "英伟达(NVDA.O)公布了 12 月 10 日宣布的业务模式转变细节，在新方案下将保留海外芯片的所有权。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708710"
+  },
+  {
     "post": "Financial_Express/3708709",
     "datetime": "2026-12-17T18:42:02+00:00",
-    "views": "11",
+    "views": "51",
     "text": "报道：英伟达就 Vera Rubin 2000 芯片推出海外分成租赁方案\n英伟达已开始推出一种新商业模式的报价方案及相关细节：在美国境外，由英伟达保留数据中心服务器所有权，并与云服务商分成收益。知情人士透露，这家芯片厂商正争取云计算企业作出多年承诺，在该新模式下使用其最新的 Vera Rubin 200 芯片。收益分成比例取决于云服务商向客户收取的费用，一般按照底层图形处理器的每小时租用价格核算。不愿具名的知情人士称，按照英伟达的方案，每小时收益里，英伟达优先收取约 5 美元；超出该金额、最高至每小时 8 美元的部分归云服务商所有。如果单价继续高于这一档，多出的收入将由英伟达和云服务商共同分成。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3708708",
     "datetime": "2026-12-17T18:41:03+00:00",
-    "views": "26",
+    "views": "56",
     "text": "英伟达提议与云公司就新芯片的收入进行分成。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3708707",
     "datetime": "2026-12-17T18:41:02+00:00",
-    "views": "27",
+    "views": "57",
     "text": "英伟达公布 12 月 10 日宣布的业务模式转变细节，在新方案下将保留海外芯片的所有权。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3708706",
     "datetime": "2026-12-17T18:40:42+00:00",
-    "views": "34",
+    "views": "63",
     "text": "参议院已掌握足够票数推翻特朗普对爱泼斯坦法案的否决。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3708705",
     "datetime": "2026-12-17T18:38:02+00:00",
-    "views": "48",
+    "views": "73",
     "text": "洛杉矶港 11 月集装箱吞吐量增长 25%，创下历年 11 月最高纪录。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3708704",
     "datetime": "2026-12-17T18:36:42+00:00",
-    "views": "61",
+    "views": "83",
     "text": "据伊朗学生通讯社：霍尔木兹海峡交通控制指挥官称霍尔木兹海峡近期不会开放，只有在最高统帅的命令下才会开放。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3708703",
     "datetime": "2026-12-17T18:34:02+00:00",
-    "views": "80",
+    "views": "98",
     "text": "美股三大指数集体走高 纳指涨幅扩大至 4%\n金十数据 12 月 18 日讯，纳斯达克综合指数盘中涨幅扩大至 4%，标普 500 指数涨逾 3%，道指涨逾 2%，盘中涨超 1000 点。费城半导体指数上涨 7.69%，英伟达（NVDA.O）涨近 12%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3708702",
     "datetime": "2026-12-17T18:33:42+00:00",
-    "views": "85",
+    "views": "104",
     "text": "纳指涨 4.00%，现报 24387.002 点；道指涨 2.10%，现报 48921.121 点；标普 500 指数涨 3.03%，现报 7185.380 点。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3708701",
     "datetime": "2026-12-17T18:33:22+00:00",
-    "views": "86",
+    "views": "99",
     "text": "英伟达持续涨势，涨超 12%。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3708700",
     "datetime": "2026-12-17T18:32:22+00:00",
-    "views": "89",
+    "views": "100",
     "text": "Mistral AI 与英伟达(NVDA.O)联合推出 Mistral 5 Nano 和 Flash。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3708699",
     "datetime": "2026-12-17T18:32:02+00:00",
-    "views": "91",
+    "views": "101",
     "text": "Anthropic 在其他应用中新增 Claude 快速书写听写功能。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3708698",
     "datetime": "2026-12-17T18:30:22+00:00",
-    "views": "94",
+    "views": "102",
     "text": "上期所原油期货夜盘收涨 3.59%，报 582.80 元人民币/桶。沪金夜盘收涨 1.67%，沪银收涨 3.65%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3708697",
     "datetime": "2026-12-17T18:29:23+00:00",
-    "views": "102",
+    "views": "109",
     "text": "Mistral AI 与英伟达推出 Mistral 5 Nano 和 Flash。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3708696",
     "datetime": "2026-12-17T18:29:22+00:00",
-    "views": "98",
+    "views": "105",
     "text": "伊朗霍尔木兹海上交通管制指挥官：霍尔木兹海峡在可预见的未来将继续关闭，只有接到最高领袖的命令才会重新开放。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3708695",
     "datetime": "2026-12-17T18:28:42+00:00",
-    "views": "103",
+    "views": "109",
     "text": "一名中国公民在智利首都遭持枪抢劫身亡\n中国驻智利大使馆 17 日证实，一名中国公民当天在智利首都圣地亚哥遭遇持枪抢劫身亡。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3708694",
     "datetime": "2026-12-17T18:28:02+00:00",
-    "views": "103",
+    "views": "108",
     "text": "伊朗霍尔木兹海上交通管制指挥官：霍尔木兹海峡深处有大量水雷。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3708693",
     "datetime": "2026-12-17T18:24:42+00:00",
-    "views": "118",
+    "views": "125",
     "text": "标普 500 指数涨 3.00%，现报 7183.580 点；道指涨 2.05%，现报 48900.211 点；纳指涨 3.93%，现报 24370.203 点。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3708692",
     "datetime": "2026-12-17T18:24:02+00:00",
-    "views": "111",
+    "views": "117",
     "text": "标普 500 指数涨幅扩大至 3%，创盘中新高。纳斯达克 100 指数上涨 4%。",
     "media_only": false,
     "image_url": null,
@@ -54925,50 +54943,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3702574"
-  },
-  {
-    "post": "Financial_Express/3702573",
-    "datetime": "2026-12-15T18:44:43+00:00",
-    "views": "60",
-    "text": "惠誉：在基准情景假设下，预计 2027 年美国与伊朗紧张局势缓和将减轻地缘政治压力对全球信贷状况的影响。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702573"
-  },
-  {
-    "post": "Financial_Express/3702572",
-    "datetime": "2026-12-15T18:44:42+00:00",
-    "views": "59",
-    "text": "芬兰总统：气候变化如果不解决，将会毁灭我们并引发冲突。人工智能如果不共同应对，也会毁灭我们并引发冲突。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702572"
-  },
-  {
-    "post": "Financial_Express/3702571",
-    "datetime": "2026-12-15T18:44:22+00:00",
-    "views": "57",
-    "text": "惠誉评级：2027 年基准情景下，地缘政治对全球信贷的干扰有所缓解。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702571"
-  },
-  {
-    "post": "Financial_Express/3702570",
-    "datetime": "2026-12-15T18:44:02+00:00",
-    "views": "50",
-    "text": "芬兰总统斯图布：如果我们不解决气候变化问题，它将毁灭我们并引发冲突。如果我们不携手合作，人工智能也将毁灭我们并引发冲突。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702570"
-  },
-  {
-    "post": "Financial_Express/3702569",
-    "datetime": "2026-12-15T18:43:42+00:00",
-    "views": "50",
-    "text": "意大利总理梅洛尼：在峰会间隙曾多次有机会与美国总统特朗普交谈。这些交谈都很友好，特朗普询问了意大利的情况以及当前局势。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702569"
   }
 ]
