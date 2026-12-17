@@ -1,5 +1,23 @@
 [
   {
+    "post": "Financial_Express/3708782",
+    "datetime": "2026-12-17T19:31:22+00:00",
+    "views": "1",
+    "text": "WTI 1 月原油期货收报 81.51 美元/桶。NYMEX 1 月天然气期货收报 3.6070 美元/百万英热单位。NYMEX 1 月汽油期货收报 2.4621 美元/加仑，NYMEX 1 月取暖油期货收报 3.3443 美元/加仑。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708782"
+  },
+  {
+    "post": "Financial_Express/3708781",
+    "datetime": "2026-12-17T19:31:02+00:00",
+    "views": "1",
+    "text": "WTI 原油期货结算价为每桶 81.51 美元，上涨 3.17 美元，涨幅 4.05%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708781"
+  },
+  {
     "post": "Financial_Express/3708780",
     "datetime": "2026-12-17T19:30:22+00:00",
     "views": "1",
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3708778",
     "datetime": "2026-12-17T19:23:23+00:00",
-    "views": "11",
+    "views": "71",
     "text": "伊朗外长阿拉格齐：目前美伊之间虽有信息交换，但并未开展实质性谈判进程。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3708777",
     "datetime": "2026-12-17T19:23:22+00:00",
-    "views": "11",
+    "views": "71",
     "text": "伊朗外长阿拉格齐：美伊双方有信息往来。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3708776",
     "datetime": "2026-12-17T19:23:02+00:00",
-    "views": "11",
+    "views": "71",
     "text": "美国国务院发言人谈及网络系统：部门正主动加强安全防护。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3708775",
     "datetime": "2026-12-17T19:22:02+00:00",
-    "views": "41",
+    "views": "71",
     "text": "伊朗外长阿拉格齐：对美战争没有军事或经济解决方案。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3708772",
     "datetime": "2026-12-17T19:20:42+00:00",
-    "views": "40",
+    "views": "70",
     "text": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应\n英国央行周四维持利率不变，尽管由九名委员组成的货币政策委员会中，多数委员认为可能有必要加息。四名委员投票支持立即加息，另外两名委员则以不同措辞表示，下次会议可能加息。不过，他们的犹豫表明，他们希望最终无需加息。货币政策的走向如今取决于英国企业和薪资谈判各方，他们必须决定在多大程度上转嫁能源冲击带来的成本压力。英国央行行长安德鲁·贝利在投票结束后接受媒体采访时表示，目前企业正在削减成本、压缩利润率，而不是提高价格。与此同时，随着职位空缺数量骤降，劳动者似乎缺乏议价能力。第二轮效应较弱。如今，货币政策委员会必须作出的关键判断是这些第二轮效应的程度，即能源价格在多大程度上传导至物价和工资。迄今为止，多数委员认为鲜有迹象表明相关风险正在显现。贝利在采访中表示，能源价格正在下降，“我们尚未看到我们所关注的情况，即通胀向经济其他领域传导”。",
     "media_only": false,
     "image_url": null,
@@ -54799,32 +54817,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3702661"
-  },
-  {
-    "post": "Financial_Express/3702660",
-    "datetime": "2026-12-15T19:32:22+00:00",
-    "views": "39",
-    "text": "WTI 原油期货结算价为每桶 76.08 美元，下跌 1.44 美元，跌幅 1.86%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702660"
-  },
-  {
-    "post": "Financial_Express/3702659",
-    "datetime": "2026-12-15T19:32:02+00:00",
-    "views": "41",
-    "text": "美国总统特朗普：二十国集团已制定一份声明，即《多拉尔宣言》。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702659"
-  },
-  {
-    "post": "Financial_Express/3702658",
-    "datetime": "2026-12-15T19:31:42+00:00",
-    "views": "41",
-    "text": "WTI 1 月原油期货收报 76.08 美元/桶。NYMEX 1 月天然气期货收报 3.8520 美元/百万英热单位。NYMEX 1 月汽油期货收报 2.3107 美元/加仑，NYMEX 1 月取暖油期货收报 3.1343 美元/加仑。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702658"
   }
 ]
