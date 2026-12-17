@@ -1,8 +1,62 @@
 [
   {
+    "post": "Financial_Express/3708911",
+    "datetime": "2026-12-17T21:16:22+00:00",
+    "views": "1",
+    "text": "美光科技：预计 2027 自然年公司 NAND 比特出货量增速低于行业均值。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708911"
+  },
+  {
+    "post": "Financial_Express/3708909",
+    "datetime": "2026-12-17T21:15:42+00:00",
+    "views": "2",
+    "text": "富时 A50 期指连续夜盘收涨 0.57%，报 12761 点。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708909"
+  },
+  {
+    "post": "Financial_Express/3708910",
+    "datetime": "2026-12-17T21:15:42+00:00",
+    "views": "2",
+    "text": "美光预计，2027 年和 2028 年 NAND 闪存行业年度位元出货量将增长 20%至 25%左右。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708910"
+  },
+  {
+    "post": "Financial_Express/3708908",
+    "datetime": "2026-12-17T21:15:23+00:00",
+    "views": "2",
+    "text": "耐克第二季度营收为 110.2 亿美元，低于市场预期的 111.1 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708908"
+  },
+  {
+    "post": "Financial_Express/3708907",
+    "datetime": "2026-12-17T21:15:22+00:00",
+    "views": "2",
+    "text": "美光科技(MU.O)：预计 2027 财年人工智能支出将增长数倍，并带来强劲回报。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708907"
+  },
+  {
+    "post": "Financial_Express/3708906",
+    "datetime": "2026-12-17T21:14:42+00:00",
+    "views": "3",
+    "text": "美光科技：预计 2027 自然年公司 DRAM 比特出货量增速将和行业水平大体持平。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3708906"
+  },
+  {
     "post": "Financial_Express/3708905",
     "datetime": "2026-12-17T21:14:22+00:00",
-    "views": "1",
+    "views": "4",
     "text": "美光科技：DRAM 行业比特出货量 2026 自然年增速处于高 20% 区间，预计 2027 年和 2028 年增速为低 20% 区间。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +65,7 @@
   {
     "post": "Financial_Express/3708904",
     "datetime": "2026-12-17T21:14:02+00:00",
-    "views": "1",
+    "views": "4",
     "text": "美光科技(MU.O)：第一财季数据中心固态硬盘收入接近 130 亿美元，环比增长约 30%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +74,7 @@
   {
     "post": "Financial_Express/3708902",
     "datetime": "2026-12-17T21:13:43+00:00",
-    "views": "1",
+    "views": "3",
     "text": "美光科技：数据中心行业对 DRAM 的需求预测已高于此前对 2027 年和 2028 年的预期。NAND 闪存数据中心需求预测在 2028 年之前基本保持不变。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +83,7 @@
   {
     "post": "Financial_Express/3708903",
     "datetime": "2026-12-17T21:13:43+00:00",
-    "views": "1",
+    "views": "4",
     "text": "美光科技：第一财季数据中心固态硬盘营收接近 130 亿美元，环比增长约 30%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +92,7 @@
   {
     "post": "Financial_Express/3708901",
     "datetime": "2026-12-17T21:13:42+00:00",
-    "views": "1",
+    "views": "3",
     "text": "美光科技(MU.O)：到 2028 日历年，NAND 数据中心需求预测基本保持不变。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +101,7 @@
   {
     "post": "Financial_Express/3708899",
     "datetime": "2026-12-17T21:13:23+00:00",
-    "views": "1",
+    "views": "3",
     "text": "美光科技(MU.O)：预计 2026 及 2027 日历年，服务器出货量将实现 15%至 19%左右的同比增长，且 DRAM 与 NAND 的单机搭载容量均将呈现强劲增长。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +110,7 @@
   {
     "post": "Financial_Express/3708900",
     "datetime": "2026-12-17T21:13:23+00:00",
-    "views": "1",
+    "views": "3",
     "text": "2027 年和 2028 日历年 DRAM 数据中心需求预期均已强于此前预估。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +119,7 @@
   {
     "post": "Financial_Express/3708898",
     "datetime": "2026-12-17T21:13:22+00:00",
-    "views": "1",
+    "views": "4",
     "text": "美光科技(MU.O)：继续关注出口管制许可、数据中心监管与融资，以及消费者市场疲软对需求前景的影响。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +128,7 @@
   {
     "post": "Financial_Express/3708897",
     "datetime": "2026-12-17T21:12:43+00:00",
-    "views": "1",
+    "views": "3",
     "text": "美光科技：预计在 2026 及 2027 自然年，服务器产品出货量同比将实现高双位数百分比增长，同时 DRAM 和 NAND 的存储容量需求将保持强劲增长。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +137,7 @@
   {
     "post": "Financial_Express/3708896",
     "datetime": "2026-12-17T21:12:42+00:00",
-    "views": "1",
+    "views": "2",
     "text": "美光科技：持续监测出口管制许可、数据中心法规及融资情况，以及影响需求前景的消费市场疲软状况。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +146,7 @@
   {
     "post": "Financial_Express/3708895",
     "datetime": "2026-12-17T21:11:42+00:00",
-    "views": "4",
+    "views": "5",
     "text": "美光科技：仍预计 2027 年和 2028 年供需条件将保持紧张，其中 DRAM 供应比 2026 年更紧，NAND 供应与 2026 年相当。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +155,7 @@
   {
     "post": "Financial_Express/3708893",
     "datetime": "2026-12-17T21:11:23+00:00",
-    "views": "5",
+    "views": "6",
     "text": "美光科技(MU.O)：预计上半年资本支出约为 240 亿美元，预计 2027 财年下半年资本支出将高于上半年。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +164,7 @@
   {
     "post": "Financial_Express/3708894",
     "datetime": "2026-12-17T21:11:23+00:00",
-    "views": "5",
+    "views": "6",
     "text": "美光科技：预计上半年资本支出约为 240 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +173,7 @@
   {
     "post": "Financial_Express/3708892",
     "datetime": "2026-12-17T21:11:22+00:00",
-    "views": "5",
+    "views": "6",
     "text": "美光科技(MU.O)：仍预计 2027 年和 2028 年供需状况保持紧张，其中 DRAM 比 2026 年更紧张，NAND 与 2026 年一样紧张。",
     "media_only": false,
     "image_url": null,
@@ -54340,68 +54394,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3702837"
-  },
-  {
-    "post": "Financial_Express/3702836",
-    "datetime": "2026-12-15T21:16:42+00:00",
-    "views": "20",
-    "text": "德国财政部长：伊朗战争必须结束，霍尔木兹海峡必须保持开放。我们推动可再生能源发展，体现了对能源安全的需要。我们需要对人工智能进行明智的监管。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702836"
-  },
-  {
-    "post": "Financial_Express/3702834",
-    "datetime": "2026-12-15T21:16:22+00:00",
-    "views": "20",
-    "text": "加拿大央行行长麦克勒姆：我们仍在全面整合 PRIMA 模型的进程中，好的模型是不断改进的模型。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702834"
-  },
-  {
-    "post": "Financial_Express/3702835",
-    "datetime": "2026-12-15T21:16:22+00:00",
-    "views": "20",
-    "text": "加拿大央行行长麦克勒姆表示，我们仍在全面整合 PRIMA 模型的进程中，一个好的模型需要不断改进。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702835"
-  },
-  {
-    "post": "Financial_Express/3702832",
-    "datetime": "2026-12-15T21:16:03+00:00",
-    "views": "15",
-    "text": "德国财政部长克林拜尔：我们需要对人工智能进行明智的监管。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702832"
-  },
-  {
-    "post": "Financial_Express/3702833",
-    "datetime": "2026-12-15T21:16:03+00:00",
-    "views": "15",
-    "text": "富时 A50 期指连续夜盘收跌 0.56%，报 12540 点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702833"
-  },
-  {
-    "post": "Financial_Express/3702830",
-    "datetime": "2026-12-15T21:16:02+00:00",
-    "views": "15",
-    "text": "德国财政部长克林拜尔：伊朗战争必须结束，霍尔木兹海峡必须保持开放。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702830"
-  },
-  {
-    "post": "Financial_Express/3702831",
-    "datetime": "2026-12-15T21:16:02+00:00",
-    "views": "15",
-    "text": "德国财政部长克林拜尔：我们推动可再生能源发展，体现了对能源安全的需要。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3702831"
   }
 ]
