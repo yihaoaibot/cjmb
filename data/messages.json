@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3711538",
+    "datetime": "2026-12-18T16:48:42+00:00",
+    "views": "8",
+    "text": "Verisure 确认已收到 CVC 的非约束性收购提议。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711538"
+  },
+  {
     "post": "Financial_Express/3711537",
     "datetime": "2026-12-18T16:45:42+00:00",
-    "views": "11",
+    "views": "46",
     "text": "金十图示：2026 年 12 月 18 日（周五）全球股市指数-欧洲市场",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3711536",
     "datetime": "2026-12-18T16:44:02+00:00",
-    "views": "51",
+    "views": "53",
     "text": "美国财政部发布新的涉俄通用许可证。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3711535",
     "datetime": "2026-12-18T16:42:42+00:00",
-    "views": "54",
+    "views": "86",
     "text": "OpenAI 发布新一代语音模型 拓展实时视听交互能力\n金十数据 12 月 19 日讯，OpenAI 推出新一代语音模型 GPT-Live-1.2，支持实时视频交互，可同时听取语音、识别摄像头画面并作出回应，用于实时翻译、环境识别、故障排查及操作指导，同时支持手机屏幕共享。该模型已成为 ChatGPT 付费用户的默认语音模型，Free 和 Go 用户则使用轻量版本 GPT-Live-1.2Quip。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3711533",
     "datetime": "2026-12-18T16:40:42+00:00",
-    "views": "58",
+    "views": "89",
     "text": "美国北达科他州监管机构表示，由于有机氯化物污染，该州约 2-5%的石油产量（每日 2 万至 5 万桶）仍处于停产状态。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3711534",
     "datetime": "2026-12-18T16:40:42+00:00",
-    "views": "58",
+    "views": "89",
     "text": "美国财政部网站：美国发布涉伊朗通用许可，允许有序终止涉及 U M Khona and Co 的相关交易。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3711532",
     "datetime": "2026-12-18T16:40:22+00:00",
-    "views": "60",
+    "views": "90",
     "text": "美国财政部：美国发布与伊朗相关的一般许可证，授权结束与 U M KHONA 及其公司的交易。",
     "media_only": false,
     "image_url": null,
@@ -53944,14 +53953,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3705505"
-  },
-  {
-    "post": "Financial_Express/3705504",
-    "datetime": "2026-12-16T16:49:22+00:00",
-    "views": "103",
-    "text": "据 The Information：OpenAI 高管已讨论最早于 2 月下旬公开其 IPO 申报文件。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705504"
   }
 ]
