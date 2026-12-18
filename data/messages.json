@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3709717",
+    "datetime": "2026-12-18T05:59:42+00:00",
+    "views": "3",
+    "text": "星展：将药明生物(02269.HK)的评级从“持有”上调至“买入”，目标价由 36.00 港元上调至 55.80 港元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3709717"
+  },
+  {
     "post": "Financial_Express/3709716",
     "datetime": "2026-12-18T05:56:42+00:00",
-    "views": "39",
+    "views": "41",
     "text": "微信回应安卓版可被攻破：已快速完成全量修复\n金十数据 12 月 18 日讯，有市场消息称，多伦多大学公民实验室（TheCitizenLab）17 日发布深度安全研究报告，披露了知名商业间谍软件供应商 Candiru 针对安卓（Android）平台微信（WeChat）客户端开发的一套零点击远程代码执行（RCE）漏洞利用链。据悉，该漏洞利用链能够攻破中国广泛使用的微信应用程序的安卓版本，能在受害者毫无察觉、仅打开或将微信切换至前台的常规操作下，获取微信应用容器内的完整执行权限。这一消息迅速引发市场广泛关注。12 月 18 日中午，微信安全团队对记者回应称，团队于 10 月初收到 CitizenLab 的漏洞报告，已快速完成全量修复，用户无需进行任何操作，请大家放心使用。微信安全团队方面表示，按照网络安全行业的通行做法，出现此类情况，会先同步平台方，完成修复后再对外公开，这样也能最大限度降低漏洞被提前利用的风险。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3709715",
     "datetime": "2026-12-18T05:56:22+00:00",
-    "views": "40",
+    "views": "42",
     "text": "A 股半导体设备板块短线拉升，至纯科技涨停，晶升股份、京仪装备、长川科技、微导纳米、北方华创等纷纷走高。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3709714",
     "datetime": "2026-12-18T05:56:02+00:00",
-    "views": "42",
+    "views": "43",
     "text": "半导体设备板块短线拉升，至纯科技涨停\n半导体设备板块短线拉升，至纯科技涨停，晶升股份、京仪装备、长川科技、微导纳米、北方华创等纷纷走高。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3709713",
     "datetime": "2026-12-18T05:53:22+00:00",
-    "views": "47",
+    "views": "78",
     "text": "多只宽基 ETF 午后放量\n金十数据 12 月 18 日讯，科创 50ETF 华夏（588000）、科创 50ETF 易方达（588080）、沪深 300ETF 华泰柏瑞（510300）等多只宽基 ETF 放量，当前成交额分别为 51 亿、32 亿、23 亿元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3709712",
     "datetime": "2026-12-18T05:53:02+00:00",
-    "views": "46",
+    "views": "77",
     "text": "摩根大通：维持台积电台股“增持”评级，CoWoS 产能扩张至 2028 年仍强劲\n摩根大通发表研报指，CoWoS 产能扩张至 2028 年仍将保持强劲，OSAT 厂商尤其是日月光与 Amkor 带动大部分上行空间。该行预期台积电 CoWoS 产能于 2027 年底达每月约 19.5 万片晶圆，2028 年底达每月 22 万片晶圆；2028 年台积电扩产或稍慢，因更聚焦更大光罩尺寸的 CoWoS-L、CoPoS 及 SoIC，而 OSAT 在 2028 年扩产每月约 4 万片晶圆，日月光与 Amkor 累计产能达每月 10 万片晶圆。该行下调 2026 至 28 年整体 CoWoS 消耗预测分别 4%、5%及 6%，主要反映英伟达加速器需求稍弱及 Trn3 爬坡较慢，并对英伟达与 AWS 供应链表达审慎，以及 TPU 受基板供应限制；此为该行自 2025 年首季以来首次下调 CoWoS 估计。该行下调英伟达 2026 至 2028 年 CoWoS 估计 5%、4%及 11%，以更审慎看待增长。该行维持台积电台股“增持”评级，基于未来 12 个月预测市盈率约 20 倍，目标价 3300 元新台币。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3709711",
     "datetime": "2026-12-18T05:52:42+00:00",
-    "views": "43",
+    "views": "45",
     "text": "南向资金净卖出额达 10 亿港元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3709709",
     "datetime": "2026-12-18T05:52:23+00:00",
-    "views": "45",
+    "views": "46",
     "text": "多只宽基 ETF 午后放量\n科创 50ETF 华夏（588000）、科创 50ETF 易方达（588080） 、沪深 300ETF 华泰柏瑞（510300）等多只宽基 ETF 放量，当前成交额分别为 51 亿、32 亿、23 亿元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3709710",
     "datetime": "2026-12-18T05:52:23+00:00",
-    "views": "45",
+    "views": "46",
     "text": "中国政府中东问题特使翟隽会见埃及驻华大使哈姆扎\n2026 年 12 月 17 日，中国政府中东问题特使翟隽应约会见埃及驻华大使哈姆扎，就当前中东地区热点问题交换意见。（外交部）",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3709708",
     "datetime": "2026-12-18T05:52:22+00:00",
-    "views": "45",
+    "views": "46",
     "text": "中国政府中东问题特使翟隽会见埃及驻华大使哈姆扎\n金十数据 12 月 18 日讯，2026 年 12 月 17 日，中国政府中东问题特使翟隽应约会见埃及驻华大使哈姆扎，就当前中东地区热点问题交换意见。",
     "media_only": false,
     "image_url": null,
@@ -54205,23 +54214,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3703663"
-  },
-  {
-    "post": "Financial_Express/3703662",
-    "datetime": "2026-12-16T06:00:42+00:00",
-    "views": "47",
-    "text": "Eutelsat 首席执行官：欧盟的 IRIS2 卫星星座将提供军用级能力，可以替代 SpaceX 的星盾卫星。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3703662"
-  },
-  {
-    "post": "Financial_Express/3703661",
-    "datetime": "2026-12-16T06:00:22+00:00",
-    "views": "47",
-    "text": "Eutelsat 首席执行官：公司计划到 2030 年底使 OneWeb 网络中的卫星数量超过 1300 颗。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3703661"
   }
 ]
