@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3711563",
+    "datetime": "2026-12-18T17:03:42+00:00",
+    "views": "9",
+    "text": "黄仁勋复职内幕：英伟达董事会曾与多名特朗普政府官员沟通\n金十数据 12 月 19 日讯，据纽约时报报道，英伟达(NVDA.O)董事会致信美国参议员科里·布克，解释重新任命黄仁勋为 CEO 的原因，称公司当时没有明显合适的接班人，并担忧缺少黄仁勋将影响公司未来。董事会披露，黄仁勋辞职次日他们便开始与特朗普政府官员接触，并于 11 月 12 日至 16 日期间先后与国家情报总监克莱顿及财长贝森特接触。11 月 22 日，董事会代表又与副总统万斯的国家安全顾问西姆斯会谈，对方表示黄仁勋复职不会构成国家安全风险。同日，董事会决定恢复黄仁勋职务。参议员布克认为英伟达的回复仍未充分回答关键问题，要求进一步解释复职决定。美国参议院银行委员会也已要求董事会成员在明年 1 月底前接受公开听证或闭门问询。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711563"
+  },
+  {
+    "post": "Financial_Express/3711562",
+    "datetime": "2026-12-18T17:02:22+00:00",
+    "views": "16",
+    "text": "阿尔斯通：莱茵金属拟为卡塞尔工厂员工提供就业机会。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711562"
+  },
+  {
     "post": "Financial_Express/3711561",
     "datetime": "2026-12-18T17:01:23+00:00",
-    "views": "11",
+    "views": "51",
     "text": "意大利央行预计，意大利 2026 年 GDP 增长 1%，2027 年增长 0.7%，均与 10 月份的预测持平。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3711559",
     "datetime": "2026-12-18T17:01:22+00:00",
-    "views": "11",
+    "views": "51",
     "text": "微软(MSFT.O)：将关键产品和服务向混合密码技术过渡的目标时间从 2029 年底提前至 2027 年底。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3711560",
     "datetime": "2026-12-18T17:01:22+00:00",
-    "views": "11",
+    "views": "51",
     "text": "意大利央行将 2026 年意大利调和消费者物价指数通胀预测从 3.2%上调至 3.4%，并将 2027 年预测从 2.4%上调至 2.8%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3711558",
     "datetime": "2026-12-18T17:01:03+00:00",
-    "views": "13",
+    "views": "51",
     "text": "微软加入后量子密码学联盟，旨在制定行业标准，使密码算法无需重写应用程序即可更换。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3711556",
     "datetime": "2026-12-18T17:01:02+00:00",
-    "views": "13",
+    "views": "52",
     "text": "微软(MSFT.O)：将更新技术指南，并动员现场团队及合作伙伴生态系统，推进向后量子密码学迁移。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3711557",
     "datetime": "2026-12-18T17:01:02+00:00",
-    "views": "13",
+    "views": "51",
     "text": "微软(MSFT.O)：将于 2027 年 1 月下旬提供有关密码学转型计划及路线图的更多细节。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3711555",
     "datetime": "2026-12-18T17:00:44+00:00",
-    "views": "16",
+    "views": "54",
     "text": "微软将关键产品和服务向混合密码学过渡的目标时间从 2029 年底提前至 2027 年底。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3711552",
     "datetime": "2026-12-18T17:00:43+00:00",
-    "views": "15",
+    "views": "53",
     "text": "微软(MSFT.O)：将于 2027 年初在微软安全暴露管理和微软感知中推出新的安全加密及后量子密码就绪计划。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3711553",
     "datetime": "2026-12-18T17:00:43+00:00",
-    "views": "16",
+    "views": "54",
     "text": "微软将更新技术指南，并调动现场团队及合作伙伴生态体系，推进向后量子密码学迁移。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3711554",
     "datetime": "2026-12-18T17:00:43+00:00",
-    "views": "16",
+    "views": "54",
     "text": "微软将于 2027 年初在 Microsoft Security Exposure Management 和 Microsoft Perception 中推出新的安全加密与 PQC 就绪计划。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3711551",
     "datetime": "2026-12-18T17:00:42+00:00",
-    "views": "13",
+    "views": "51",
     "text": "微软(MSFT.O)：加入后量子密码学联盟，共同制定行业标准，以便在不重写应用程序的情况下更换密码算法。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3711548",
     "datetime": "2026-12-18T17:00:23+00:00",
-    "views": "13",
+    "views": "50",
     "text": "意大利央行将意大利 2026 年 HICP 通胀预测从 3.2%上调至 3.4%，并将 2027 年预测从 2.4%上调至 2.8%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3711549",
     "datetime": "2026-12-18T17:00:23+00:00",
-    "views": "14",
+    "views": "51",
     "text": "夜盘期货收盘\n国际铜夜盘收涨 0.60%，沪铜收涨 0.05%，沪铝收涨 0.29%，沪锌收涨 0.74%，沪铅收跌 0.07%，沪镍收跌 0.25%，沪锡收跌 0.13%。氧化铝夜盘收涨 0.38%，铝合金收涨 0.56%。不锈钢夜盘收跌 0.14%。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3711550",
     "datetime": "2026-12-18T17:00:23+00:00",
-    "views": "13",
+    "views": "50",
     "text": "微软将于 2027 年 1 月下旬提供有关密码学转型计划及路线图的更多细节。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3711547",
     "datetime": "2026-12-18T17:00:22+00:00",
-    "views": "13",
+    "views": "50",
     "text": "意大利央行预计意大利 2026 年 GDP 增长 1%，2027 年增长 0.7%，与 10 月预测持平。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3711546",
     "datetime": "2026-12-18T16:59:42+00:00",
-    "views": "15",
+    "views": "52",
     "text": "OpenAI 推出面向营销领域的 ChatGPT。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3711545",
     "datetime": "2026-12-18T16:56:42+00:00",
-    "views": "59",
+    "views": "63",
     "text": "英伟达董事会向国会表示，黄仁勋暂无显而易见的继任人选。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3711544",
     "datetime": "2026-12-18T16:56:22+00:00",
-    "views": "62",
+    "views": "66",
     "text": "据纽约时报：英伟达(NVDA.O)董事会向国会表示，他们担心没有黄仁勋的未来。\n🤣1",
     "media_only": false,
     "image_url": null,
@@ -53980,32 +53998,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3705525"
-  },
-  {
-    "post": "Financial_Express/3705524",
-    "datetime": "2026-12-16T17:04:42+00:00",
-    "views": "78",
-    "text": "委内瑞拉债权人委员会在一份声明中表示，尽早展开对话符合所有利益相关方的利益。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705524"
-  },
-  {
-    "post": "Financial_Express/3705523",
-    "datetime": "2026-12-16T17:04:22+00:00",
-    "views": "81",
-    "text": "委内瑞拉债权人委员会包括 54 家机构，持有政府、PDVSA 和 Elecar 欧元债券约 41%的面值。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705523"
-  },
-  {
-    "post": "Financial_Express/3705522",
-    "datetime": "2026-12-16T17:04:02+00:00",
-    "views": "78",
-    "text": "委内瑞拉债权人委员会在一份声明中表示，对当局为“协调和处理”公共部门内部债务索赔所作的努力感到“鼓舞”。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705522"
   }
 ]
