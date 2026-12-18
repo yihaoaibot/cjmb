@@ -1,8 +1,53 @@
 [
   {
+    "post": "Financial_Express/3711248",
+    "datetime": "2026-12-18T14:00:02+00:00",
+    "views": "12",
+    "text": "致联合国维和人员身亡后 以军被曝受命暂停无明确目标的炮击\n当地时间 18 日，据以色列方面消息，在发生炮击叙利亚南部联合国维和部队哨所并造成 4 名联合国维和士兵死亡的事件后，以色列国防军总参谋长扎米尔 18 日当天向所有战区下达指令，要求暂停一切“并非直接打击明确敌方目标”的火炮和迫击炮射击，直至另行通知。据称，这一命令适用于以色列国防军在各战区的军事行动。不过以色列国防军尚未就此发表正式官方声明。（央视新闻）",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711248"
+  },
+  {
+    "post": "Financial_Express/3711247",
+    "datetime": "2026-12-18T13:59:42+00:00",
+    "views": "16",
+    "text": "12 月 17 日美国有效联邦基金利率为 4.14%，成交额 880 亿美元；12 月 16 日为 4.14%，成交额 820 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711247"
+  },
+  {
+    "post": "Financial_Express/3711246",
+    "datetime": "2026-12-18T13:59:22+00:00",
+    "views": "20",
+    "text": "美国为商业航天活动设立许可例外条款。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711246"
+  },
+  {
+    "post": "Financial_Express/3711245",
+    "datetime": "2026-12-18T13:59:02+00:00",
+    "views": "22",
+    "text": "俄罗斯正考虑将粮食零出口关税政策延长至 2027 年第一季度。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711245"
+  },
+  {
+    "post": "Financial_Express/3711244",
+    "datetime": "2026-12-18T13:58:42+00:00",
+    "views": "28",
+    "text": "阿里云发布 Linux Kernel kTLS 本地提权漏洞风险通告，阿里云安全关注到，Linux Kernel kTLS 模块存在本地提权漏洞（CVE-2026-145930，又称 “Dirty Wrap”）。在 Linux 内核 kTLS 子系统的 tls_sw_sendmsg_locked() 明文克隆与数据拷贝路径中，由于 splice/sendpage 等零拷贝操作未正确更新或重置拷贝游标（sg.curr），导致后续明文拷贝发生缓冲区回绕并向普通用户仅具只读权限的文件页缓存（page cache）写入数据，非特权本地用户可借此篡改只读系统文件或特权二进制文件的内存缓存，破坏数据完整性并实现本地权限提升。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3711244"
+  },
+  {
     "post": "Financial_Express/3711243",
     "datetime": "2026-12-18T13:58:02+00:00",
-    "views": "3",
+    "views": "34",
     "text": "美联储威廉姆斯：需求驱动型通胀要求采取更紧缩的货币政策\n金十数据 12 月 18 日讯，美联储威廉姆斯周五表示，推动高通胀的因素正在发生变化，这表明美联储有必要采取更加紧缩的货币政策立场。威廉姆斯表示：“我们正在从以供给冲击为主，逐步转向更多由需求冲击驱动的局面。我认为，这确实意味着利率需要适度提高，以确保供需保持平衡，并使当前的通胀压力随着时间推移逐步消退，而不是进一步扩散或变得更加持久。”",
     "media_only": false,
     "image_url": null,
@@ -11,7 +56,7 @@
   {
     "post": "Financial_Express/3711242",
     "datetime": "2026-12-18T13:57:03+00:00",
-    "views": "15",
+    "views": "40",
     "text": "美国通过临时规定放宽对部分航天物项的出口管制。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +65,7 @@
   {
     "post": "Financial_Express/3711241",
     "datetime": "2026-12-18T13:56:43+00:00",
-    "views": "21",
+    "views": "45",
     "text": "美国国债回报持续落后于现金，创逾 40 年来最差表现\n金十数据 12 月 18 日讯，今年以来，美国国债为投资者带来的回报再次低于现金，创下逾 40 年来最严重的多年期相对回报落后纪录。根据美国银行汇编的数据，期限超过 12 个月的美国中长期国债 2026 年回报率基本持平，而作为现金替代指标的三个月期美国国库券回报率超过 3%。这意味着美国中长期国债即将在六年内第五次跑输现金，为 1981 年有记录以来首次出现这种情况。这一低迷表现表明，新冠疫情及其引发的通胀飙升仍在持续冲击华尔街。彼时的通胀飙升及随后出现的多轮通胀冲击，促使美联储多次加息，给债券持有者造成资本损失。美国政府大规模发行债务进一步压低了债券价格，随后 AI 热潮又推动科技企业掀起创纪录的发债浪潮，削弱了市场对美国国债的需求，进一步加剧了债券市场的困境。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +74,7 @@
   {
     "post": "Financial_Express/3711240",
     "datetime": "2026-12-18T13:56:22+00:00",
-    "views": "26",
+    "views": "46",
     "text": "印度考虑要求航空公司购买印度制造的小型飞机。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +83,7 @@
   {
     "post": "Financial_Express/3711239",
     "datetime": "2026-12-18T13:55:42+00:00",
-    "views": "31",
+    "views": "48",
     "text": "美国为商业太空活动设立许可例外。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +92,7 @@
   {
     "post": "Financial_Express/3711238",
     "datetime": "2026-12-18T13:55:03+00:00",
-    "views": "38",
+    "views": "54",
     "text": "美光科技美股盘前跌超 7%，现报 799.5 美元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +101,7 @@
   {
     "post": "Financial_Express/3711237",
     "datetime": "2026-12-18T13:54:22+00:00",
-    "views": "47",
+    "views": "58",
     "text": "俄罗斯总参谋长：恢复削减战略武器条约谈判的前景渺茫。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +110,7 @@
   {
     "post": "Financial_Express/3711236",
     "datetime": "2026-12-18T13:54:03+00:00",
-    "views": "51",
+    "views": "60",
     "text": "伊拉克总理办公室表示，扎伊迪称有重大经济举措来振兴朱尔夫萨哈尔的土地。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +119,7 @@
   {
     "post": "Financial_Express/3711235",
     "datetime": "2026-12-18T13:54:02+00:00",
-    "views": "50",
+    "views": "58",
     "text": "罗马尼亚方面表示，油轮船长失踪，其余 13 名船员均安全。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +128,7 @@
   {
     "post": "Financial_Express/3711233",
     "datetime": "2026-12-18T13:53:43+00:00",
-    "views": "51",
+    "views": "58",
     "text": "伊拉克总理办公室表示，总理扎伊迪称他不会放松让流离失所者返回家园的努力。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +137,7 @@
   {
     "post": "Financial_Express/3711234",
     "datetime": "2026-12-18T13:53:43+00:00",
-    "views": "52",
+    "views": "59",
     "text": "印度正考虑要求航空公司购买印度制造的小型飞机。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +146,7 @@
   {
     "post": "Financial_Express/3711232",
     "datetime": "2026-12-18T13:53:23+00:00",
-    "views": "54",
+    "views": "61",
     "text": "美国在一项临时规则中放宽了对部分太空相关物品的出口管制。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +155,7 @@
   {
     "post": "Financial_Express/3711231",
     "datetime": "2026-12-18T13:53:03+00:00",
-    "views": "58",
+    "views": "64",
     "text": "瑞银将耐克的目标价从 33 美元下调至 32 美元。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +164,7 @@
   {
     "post": "Financial_Express/3711229",
     "datetime": "2026-12-18T13:52:43+00:00",
-    "views": "57",
+    "views": "63",
     "text": "福斯达国内 10 万特大型空分装置发货\n据福斯达深冷消息，12 月 18 日，福斯达国内 10 万等级特大型空分项目的发货仪式在兴中路基地举行。本次发运的 10 万等级空分装置是公司迄今承接的最大等级项目。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +173,7 @@
   {
     "post": "Financial_Express/3711230",
     "datetime": "2026-12-18T13:52:43+00:00",
-    "views": "60",
+    "views": "65",
     "text": "美联储威廉姆斯：利率或需要进一步上调\n纽约联储行长约翰·威廉姆斯周五称，为维持美国经济平衡，利率或将进一步上行，主因旺盛需求持续助推通胀。 他表示：“当前需求走强，这意味着需要适度抬升利率，确保供需维持平衡。” 上周美联储官员一致投票加息 25 个基点，为本年第二次加息。通胀已连续近六年高于 2%目标，美联储意在压低通胀。物价压力自 2022 年疫情后高点回落，但近两年再度反弹，诱因包括关税、伊朗局势推高能源价格以及 AI 领域投资热潮。 另外，威廉姆斯周五表示，他原本预期任职至 2028 年 6 月，2018 年 6 月就任时，他理解自己的任期为 10 年。",
     "media_only": false,
     "image_url": null,
@@ -54988,77 +55033,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3705096"
-  },
-  {
-    "post": "Financial_Express/3705094",
-    "datetime": "2026-12-16T14:00:43+00:00",
-    "views": "2",
-    "text": "美联储理事鲍曼：重要的是，不能让价格压力加剧并进一步广泛蔓延。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705094"
-  },
-  {
-    "post": "Financial_Express/3705095",
-    "datetime": "2026-12-16T14:00:43+00:00",
-    "views": "2",
-    "text": "Rapid7 将英伟达 Garak AI 测试工具加入 Metasploit。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705095"
-  },
-  {
-    "post": "Financial_Express/3705093",
-    "datetime": "2026-12-16T14:00:42+00:00",
-    "views": "2",
-    "text": "美联储理事鲍曼：通胀仍处于高位，且比预期的更为顽固。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705093"
-  },
-  {
-    "post": "Financial_Express/3705092",
-    "datetime": "2026-12-16T14:00:23+00:00",
-    "views": "32",
-    "text": "美联储监管副主席鲍曼：失业率高估了劳动力市场的健康状况。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705092"
-  },
-  {
-    "post": "Financial_Express/3705091",
-    "datetime": "2026-12-16T14:00:22+00:00",
-    "views": "32",
-    "text": "美联储理事鲍曼：关注油价下跌是否会持续，以及超级智能投资的强劲步伐能否延续。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705091"
-  },
-  {
-    "post": "Financial_Express/3705089",
-    "datetime": "2026-12-16T13:59:43+00:00",
-    "views": "2",
-    "text": "土耳其总统埃尔多安证实，土耳其已就 S400 问题与印度尼西亚接触。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705089"
-  },
-  {
-    "post": "Financial_Express/3705090",
-    "datetime": "2026-12-16T13:59:43+00:00",
-    "views": "33",
-    "text": "土耳其总统埃尔多安：如果欧盟坚持这一“错误”，我们将另寻替代方案。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705090"
-  },
-  {
-    "post": "Financial_Express/3705088",
-    "datetime": "2026-12-16T13:59:42+00:00",
-    "views": "2",
-    "text": "土耳其总统埃尔多安表示，“欧盟制造”草案违反了关税同盟原则。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3705088"
   }
 ]
