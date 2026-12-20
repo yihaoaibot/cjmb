@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3712631",
     "datetime": "2026-12-20T00:45:03+00:00",
-    "views": "53",
+    "views": "55",
     "text": "正牌官网也会藏“毒”？国家安全部提示\n国家安全部微信公众号发文，近日，有攻击者利用网站优化平台 Optimizely 的漏洞，向 BBC、CNN、汇丰银行、Zoom、宜家等 178 个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。此次被波及的 178 个机构覆盖金融、科技、零售、传媒、航空、医疗等行业，相关网站的访问者遍布全球。用户只是像往常一样打开网页、复制地址、填写表单，财产和信息就可能在不知不觉中被“顺走”。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3712630",
     "datetime": "2026-12-20T00:45:02+00:00",
-    "views": "46",
+    "views": "48",
     "text": "比亚迪李云飞：比亚迪 Ti7（方程豹钛 7）将于明年 2 月中旬在澳洲上市。目前 Ti7 全球销量接近 40 万台。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3712629",
     "datetime": "2026-12-20T00:38:02+00:00",
-    "views": "89",
+    "views": "90",
     "text": "比亚迪李云飞：比亚迪 Ti7 （方程豹钛 7） 将于明年 2 月中旬在澳洲上市。目前 Ti7 全球销量接近 40 万台。",
     "media_only": false,
     "image_url": null,
@@ -30868,50 +30868,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3709180"
-  },
-  {
-    "post": "Financial_Express/3709178",
-    "datetime": "2026-12-18T00:58:02+00:00",
-    "views": "33",
-    "text": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026 版）》。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3709178"
-  },
-  {
-    "post": "Financial_Express/3709179",
-    "datetime": "2026-12-18T00:58:02+00:00",
-    "views": "33",
-    "text": "马杜罗穿着囚服戴着镣铐出庭\n综合路透社、美联社、CNN 等多家媒体报道，12 月 17 日，委内瑞拉总统马杜罗与妻子西利娅·弗洛雷斯在纽约再次出庭。 庭审期间，马杜罗身穿囚服和蓝色皮鞋，脚踝戴着镣铐，全程都在做笔记。马杜罗的律师敦促联邦法官驳回对其提出的指控，理由是他应享有刑事豁免权。根据一项被视为外交基石的长期国际法原则，在任国家元首享有外国法院的起诉豁免权。然而，法律专家表示，马杜罗面临着巨大的挑战。（中新社）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3709179"
-  },
-  {
-    "post": "Financial_Express/3709176",
-    "datetime": "2026-12-18T00:57:42+00:00",
-    "views": "34",
-    "text": "纽约期金突破 3720 美元/盎司，日内跌 0.41%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3709176"
-  },
-  {
-    "post": "Financial_Express/3709177",
-    "datetime": "2026-12-18T00:57:42+00:00",
-    "views": "34",
-    "text": "现货黄金突破 3700 美元/盎司，日内涨 0.13%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3709177"
-  },
-  {
-    "post": "Financial_Express/3709175",
-    "datetime": "2026-12-18T00:57:22+00:00",
-    "views": "40",
-    "text": "美元指数跌破 105 关口，日内跌 0.07%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3709175"
   }
 ]
