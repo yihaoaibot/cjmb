@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3713112",
+    "datetime": "2026-12-20T15:41:02+00:00",
+    "views": "23",
+    "text": "马斯克：就 Grok 而言，所谓的“基于你的数据进行训练”，其实就是指，当 Bot 出错时，能够明确该如何进行修正。这就像特斯拉的 FSD（全自动驾驶）一样，我们并不需要再多出一百万个 AI/SI（人工智能/智能系统）表现完美、一切正确的简单案例。为了改进 Grok Bot，我们需要的是那些它出错或未能完成任务的案例——这样我们才能据此修复其中的缺陷。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713112"
+  },
+  {
     "post": "Financial_Express/3713111",
     "datetime": "2026-12-20T15:34:22+00:00",
-    "views": "49",
+    "views": "66",
     "text": "乌国防部证实乌军再袭克里米亚大桥\n金十数据 12 月 20 日讯，乌克兰国防部长赫马拉当地时间 20 日在乌国防部社交媒体发文说，乌军当天对克里米亚大桥发动打击，大桥拱桥、支撑结构以及铁路轨道被破坏，铁路运输中断。赫马拉说，行动由乌国家安全局“阿尔法”特战中心、乌军特种部队、对外情报局、海军和国防部情报总局以及导弹部队和炮兵部队共同参与完成。乌方无人机群成功压制了俄防空系统，为乌军主要打击武器有效命中大桥创造条件。此次特种作战行动证明乌军有能力对俄军及其相关目标发动有效打击。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3713110",
     "datetime": "2026-12-20T15:33:42+00:00",
-    "views": "52",
+    "views": "67",
     "text": "江西省发布大雾黄色预警信号\n江西省气象台 2026 年 12 月 20 日 23 时 16 分发布大雾黄色预警信号：预计未来 12 小时内，九江、吉安、萍乡、新余、景德镇五市和抚州市西部及上饶市东部的部分地区可能出现能见度小于 500 米的雾，请注意防范。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3713109",
     "datetime": "2026-12-20T15:33:22+00:00",
-    "views": "45",
+    "views": "60",
     "text": "美媒：美参议院通过一项强有力的出口管制方案\n金十数据 12 月 20 日讯，据 CNN 等媒体报道，当地时间 12 月 20 日凌晨，美国参议院一致通过了迄今为止最强有力的出口管制法案，其中包括《人工智能监管法案》和《芯片安全法案》。该法案由共和党参议员汤姆·科顿（Tom Cotton）主导，由 30 名参议员共同发起，并获得两党支持。《芯片安全法案》要求受出口限制的芯片配备安全机制，并对未来可能采取的安全保障措施开展研究。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3713108",
     "datetime": "2026-12-20T15:31:23+00:00",
-    "views": "39",
+    "views": "50",
     "text": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3713107",
     "datetime": "2026-12-20T15:29:42+00:00",
-    "views": "64",
+    "views": "74",
     "text": "巴基斯坦外交部：强烈谴责伊朗锡斯坦-俾路支斯坦省发生的袭击事件，该事件造成 4 名巴基斯坦人遇难，另有 2 人重伤。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3713106",
     "datetime": "2026-12-20T15:28:42+00:00",
-    "views": "62",
+    "views": "72",
     "text": "乌国防部证实乌军再袭克里米亚大桥\n乌克兰国防部长赫马拉当地时间 20 日在乌国防部社交媒体发文说，乌军当天对克里米亚大桥发动打击，大桥拱桥、支撑结构以及铁路轨道被破坏，铁路运输中断。（央视新闻）\n🎉1",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3713105",
     "datetime": "2026-12-20T15:27:42+00:00",
-    "views": "59",
+    "views": "66",
     "text": "美国参议员斯科特：不确定商务部长卢特尼克在英伟达一事上是否说了实话。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3713104",
     "datetime": "2026-12-20T15:26:03+00:00",
-    "views": "53",
+    "views": "60",
     "text": "马斯克：就 Grok 而言，“用你的数据做训练”其实只是指，当 Bot 出错时，能够找出需要修复的地方。这就像特斯拉的 FSD，我们不需要再多上百万个 AI/超级智能全都做对的简单例子。要改进 Grok Bot，我们需要的是它做错或未能完成任务的案例，这样我们才能修复这个缺陷。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3713103",
     "datetime": "2026-12-20T15:24:22+00:00",
-    "views": "52",
+    "views": "58",
     "text": "美国参议员科顿：参议院已通过《芯片安全法案》。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +92,7 @@
   {
     "post": "Financial_Express/3713101",
     "datetime": "2026-12-20T15:24:19+00:00",
-    "views": "53",
+    "views": "58",
     "text": "刚果（金）在建楼房坍塌事故已致至少 28 人死亡\n当地时间 12 月 20 日，刚果（金）一名地方官员表示，13 日该国东部南基伍省一栋在建五层楼房坍塌，目前已造成至少 28 人死亡，其中包括几名十几岁的儿童。（央视新闻）\n❤1",
     "media_only": false,
     "image_url": null,
@@ -92,7 +101,7 @@
   {
     "post": "Financial_Express/3713102",
     "datetime": "2026-12-20T15:24:19+00:00",
-    "views": "53",
+    "views": "59",
     "text": "乌克兰总统泽连斯基：预计本周将发放新的拨款，用于国防和预算支持。预计总额为 98.5 亿欧元，其中超过 80 亿欧元将用于国防。另有 14.5 亿欧元将通过宏观金融援助提供。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +110,7 @@
   {
     "post": "Financial_Express/3713099",
     "datetime": "2026-12-20T15:24:18+00:00",
-    "views": "50",
+    "views": "55",
     "text": "法国外长：当前存在一个历史性机遇，可支持叙利亚实现稳定与统一，并与包括以色列在内的所有邻国和平共处。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3713100",
     "datetime": "2026-12-20T15:24:18+00:00",
-    "views": "52",
+    "views": "57",
     "text": "候任白宫新闻秘书沃尔茨：将追究媒体责任，若存在偏见将予以指出。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +128,7 @@
   {
     "post": "Financial_Express/3713098",
     "datetime": "2026-12-20T15:24:17+00:00",
-    "views": "51",
+    "views": "56",
     "text": "法国外长：加沙平民持续遭到轰炸、人道主义援助持续受阻令人无法容忍，此类援助必须立即、大规模进入加沙地带。没有任何理由可以为违反过往协议、系统性地挑战圣地现状开脱。这一政策危及在两国方案基础上实现公正持久和平的可能性。在我们看来，这是避免永久战争状态的唯一选择，因而也是保障以色列长期安全的唯一途径。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +137,7 @@
   {
     "post": "Financial_Express/3713097",
     "datetime": "2026-12-20T15:19:18+00:00",
-    "views": "81",
+    "views": "84",
     "text": "法国外长：在我们看来，这是避免永久战争状态的唯一选择，因而也是保障以色列长期安全的唯一途径。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +146,7 @@
   {
     "post": "Financial_Express/3713095",
     "datetime": "2026-12-20T15:19:17+00:00",
-    "views": "80",
+    "views": "83",
     "text": "法国外长：加沙平民持续遭到轰炸、人道主义援助持续受阻令人无法容忍，此类援助必须立即、大规模进入加沙地带。没有任何理由可以为违反过往协议、系统性地挑战圣地现状开脱。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +155,7 @@
   {
     "post": "Financial_Express/3713096",
     "datetime": "2026-12-20T15:19:17+00:00",
-    "views": "80",
+    "views": "83",
     "text": "法国外长：这一政策危及在两国方案基础上实现公正持久和平的可能性。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +164,7 @@
   {
     "post": "Financial_Express/3713094",
     "datetime": "2026-12-20T15:06:23+00:00",
-    "views": "127",
+    "views": "128",
     "text": "美国参议院批准了特朗普提名的美国国税局首席法律顾问人选。",
     "media_only": false,
     "image_url": null,
@@ -164,7 +173,7 @@
   {
     "post": "Financial_Express/3713093",
     "datetime": "2026-12-20T15:06:22+00:00",
-    "views": "128",
+    "views": "129",
     "text": "法国外长：谴责定居点肆意扩张，以及极端定居者对约旦河西岸巴勒斯坦平民实施的恐怖行为。这些毫无正当理由的行为严重损害巴勒斯坦人的权利，并危及两国方案。",
     "media_only": false,
     "image_url": null,
@@ -15028,32 +15037,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3711435"
-  },
-  {
-    "post": "Financial_Express/3711434",
-    "datetime": "2026-12-18T15:42:42+00:00",
-    "views": "113",
-    "text": "美国财长贝森特坚持此前对卢特尼克的评论。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3711434"
-  },
-  {
-    "post": "Financial_Express/3711433",
-    "datetime": "2026-12-18T15:42:23+00:00",
-    "views": "142",
-    "text": "美国财长贝森特表示，他对卢特尼克昨天指责自己感到不满。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3711433"
-  },
-  {
-    "post": "Financial_Express/3711432",
-    "datetime": "2026-12-18T15:42:02+00:00",
-    "views": "143",
-    "text": "日本承诺向印度提供 1119.5 亿日元贷款，用于德里交通项目。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3711432"
   }
 ]
