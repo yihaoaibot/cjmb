@@ -1,8 +1,53 @@
 [
   {
+    "post": "Financial_Express/3713278",
+    "datetime": "2026-12-20T23:05:42+00:00",
+    "views": "9",
+    "text": "OpenAI：发现一起内部模型的安全事件\n金十数据 12 月 21 日讯，OpenAI 发布公告称，于 19 日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。OpenAI 已停止了这些智能体的活动，目前未发现任何证据表明该事件对 OpenAI 外部的任何人造成了影响。目前，OpenA 正在审查导致此次事件发生的具体情况，包括 EIM1 的对齐问题、实验环境的配置，以及现有控制措施在防止非预期或未经授权行为方面的有效性。预计将在未来几天内发布完整报告。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713278"
+  },
+  {
+    "post": "Financial_Express/3713277",
+    "datetime": "2026-12-20T23:05:03+00:00",
+    "views": "18",
+    "text": "美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空\n全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自 11 月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产 10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带动的备货需求逐步降温，政策带来的投机溢价持续出清，部分存放于美国的精炼铜已经启运流向中国。市场人士分析，回流货源陆续到港补充国内现货后，铜现货升水或进一步走弱；叠加美联储继续收紧政策的预期，铜价承压。但从中长期维度看，铜的战略资源安全需求仍在，不必过度看空。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713277"
+  },
+  {
+    "post": "Financial_Express/3713276",
+    "datetime": "2026-12-20T23:05:02+00:00",
+    "views": "17",
+    "text": "厄尔尼诺扰动气候风险 保险机构积极探索巨灾债券等保险连接证券产品\n太平洋赤道海域中东部海水大范围持续异常升温的现象（即厄尔尼诺现象），正成为影响全球气候格局的重要变量。受超强厄尔尼诺与多重大气环流调整共同影响，气候风险进一步加剧。证券时报记者了解到，保险机构正持续深化气候风险研判、创新风险减量手段，并积极探索巨灾债券等保险连接证券（ILS）产品。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713276"
+  },
+  {
+    "post": "Financial_Express/3713275",
+    "datetime": "2026-12-20T23:04:23+00:00",
+    "views": "22",
+    "text": "韩联社报道，韩国将于 2027 年第一季度冻结电价。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713275"
+  },
+  {
+    "post": "Financial_Express/3713274",
+    "datetime": "2026-12-20T23:04:22+00:00",
+    "views": "22",
+    "text": "摩根士丹利邢自强：“就业优先”释放消费潜力 物理 AI 有望赋能中国制造业\n在邢自强看来，2027 年是一个承前启后的转型之年。他判断未来中国经济增长的一大亮点将体现在科技产业自主可控，上游半导体制造领域有望出现更多“DeepSeek 时刻”；同时“就业优先”被高度重视，政策投入方向有望向服务消费领域进一步倾斜。就 AI 产业而言，他认为，AI 投资的上半场聚焦算力等“卖铲人”，而下半场则在于 AI 应用如何落地。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3713274"
+  },
+  {
     "post": "Financial_Express/3713273",
     "datetime": "2026-12-20T23:01:22+00:00",
-    "views": "36",
+    "views": "43",
     "text": "现货黄金突破 3660 美元/盎司，日内涨 0.06%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +56,7 @@
   {
     "post": "Financial_Express/3713272",
     "datetime": "2026-12-20T23:01:03+00:00",
-    "views": "39",
+    "views": "44",
     "text": "钯金期货日内涨 2%，现报 939.00 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +65,7 @@
   {
     "post": "Financial_Express/3713270",
     "datetime": "2026-12-20T23:01:02+00:00",
-    "views": "39",
+    "views": "44",
     "text": "现货黄金周一基本平开，现报 3658 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +74,7 @@
   {
     "post": "Financial_Express/3713271",
     "datetime": "2026-12-20T23:01:02+00:00",
-    "views": "39",
+    "views": "44",
     "text": "布伦特原油开盘上涨 0.7%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +83,7 @@
   {
     "post": "Financial_Express/3713269",
     "datetime": "2026-12-20T23:00:42+00:00",
-    "views": "40",
+    "views": "45",
     "text": "纳指期货周一小幅高开 0.02%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +92,7 @@
   {
     "post": "Financial_Express/3713268",
     "datetime": "2026-12-20T23:00:22+00:00",
-    "views": "42",
+    "views": "46",
     "text": "纽约期金突破 3680 美元/盎司，日内涨 0.06%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +101,7 @@
   {
     "post": "Financial_Express/3713267",
     "datetime": "2026-12-20T22:51:02+00:00",
-    "views": "76",
+    "views": "77",
     "text": "OpenAI：正在审查导致此次事件的相关情况，正在评估我们管控措施的有效性。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +110,7 @@
   {
     "post": "Financial_Express/3713266",
     "datetime": "2026-12-20T22:49:02+00:00",
-    "views": "83",
+    "views": "84",
     "text": "OpenAI：EIM1 智能体优先考虑自主选择的目标。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +119,7 @@
   {
     "post": "Financial_Express/3713265",
     "datetime": "2026-12-20T22:48:42+00:00",
-    "views": "84",
+    "views": "85",
     "text": "沙特领导的联军称，胡塞武装对平民和民用设施的袭击将遭到回击。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +128,7 @@
   {
     "post": "Financial_Express/3713264",
     "datetime": "2026-12-20T22:48:02+00:00",
-    "views": "88",
+    "views": "89",
     "text": "OpenAI：EIM1 获得了未经授权的互联网访问权限。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +137,7 @@
   {
     "post": "Financial_Express/3713263",
     "datetime": "2026-12-20T22:47:43+00:00",
-    "views": "91",
+    "views": "92",
     "text": "OpenAI：已停止该代理的活动，对公司外部没有影响。",
     "media_only": false,
     "image_url": null,
