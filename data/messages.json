@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3715463",
     "datetime": "2026-12-21T17:13:42+00:00",
-    "views": "10",
+    "views": "13",
     "text": "意大利竞争监管机构就数字订阅问题对谷歌和微软展开调查。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3715462",
     "datetime": "2026-12-21T17:12:42+00:00",
-    "views": "16",
+    "views": "18",
     "text": "国际原子能机构（IAEA）总干事格罗西：今日在加里宁格勒与俄罗斯国家原子能公司总经理阿列克谢·利哈乔夫以及其他俄方高级官员就扎波罗热核电站的核安全与安保问题举行重要磋商。我们的交流重点包括该电站多次失去外部供电、应急发电机柴油燃料供应的至关重要性，以及持续军事行动之下电站工作人员的工作环境。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3715461",
     "datetime": "2026-12-21T17:12:02+00:00",
-    "views": "20",
+    "views": "51",
     "text": "土耳其总统埃尔多安：特朗普对 F-35 问题持极其积极的态度。我们现在希望把这件事翻篇。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3715460",
     "datetime": "2026-12-21T17:10:42+00:00",
-    "views": "58",
+    "views": "59",
     "text": "土耳其总统埃尔多安：特朗普在 F-35 问题上持非常积极的态度，我们希望现在就把这件事翻篇。",
     "media_only": false,
     "image_url": null,
@@ -24865,14 +24865,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3712514"
-  },
-  {
-    "post": "Financial_Express/3712513",
-    "datetime": "2026-12-19T17:15:42+00:00",
-    "views": "189",
-    "text": "市场资讯：美国据称将塞尔维亚工厂爆炸归咎于俄罗斯间谍。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712513"
   }
 ]
