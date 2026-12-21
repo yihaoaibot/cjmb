@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3715207",
+    "datetime": "2026-12-21T14:00:03+00:00",
+    "views": "3",
+    "text": "12 月 18 日美国有效联邦基金利率为 4.14%，交易量为 860 亿美元；12 月 17 日为 4.14%，交易量为 880 亿美元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715207"
+  },
+  {
     "post": "Financial_Express/3715206",
     "datetime": "2026-12-21T13:58:02+00:00",
-    "views": "2",
+    "views": "35",
     "text": "OpenAI 推出新模型 GPT‑Ada 助力物理学家在宇宙学和粒子物理学领域取得进展\n金十数据 12 月 21 日讯，OpenAI 宣布，通过 Voyager 计划推出的首款模型 GPT‑Ada 已帮助物理学家在宇宙学和粒子物理学领域取得新进展。在宇宙学领域，研究人员借助 GPT‑Ada，整合多个研究团队数十年来的成果，构建了迄今为止 M 理论框架下最简单的稳定宇宙加速膨胀模型。M 理论是统一引力与量子力学的主要候选理论之一。该模型利用真空量子涨落产生的卡西米尔力，帮助维持额外空间维度的稳定。研究人员还借助 GPT‑Ada 开展稳定性检验和数值计算，为更精确地研究宇宙加速膨胀现象提供了新途径。在粒子物理领域，物理学家 Nathaniel Craig 借助 GPT‑Ada，提出了一种在保持时间连续的情况下模拟完整粒子物理标准模型的方法。GPT‑Ada 从理论上证明，通过精心设计粒子间的相互作用，可以在保留必要物理规律的同时，排除多余镜像粒子对低能模拟的干扰。这一进展有望帮助科学家利用经典计算机和量子计算机，研究标准模型中所有基本粒子相互作用的实时演化。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3715204",
     "datetime": "2026-12-21T13:53:23+00:00",
-    "views": "35",
+    "views": "66",
     "text": "OpenAI：推出 OpenAI Voyager。通过 Voyager 提供的首个模型是 GPT-Ada。尚未发布的 GPT-Ada 模型在芯片设计方面表现更佳。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3715202",
     "datetime": "2026-12-21T13:51:42+00:00",
-    "views": "65",
+    "views": "66",
     "text": "OpenAI 推出 Voyager 计划 首次向合作伙伴开放 GPT-Ada 模型\nOpenAI 宣布推出全新计划 OpenAI Voyager，旨在帮助企业和研究机构接触前沿人工智能技术。OpenAI 将向合作伙伴开放仍处于开发阶段的 AI 能力，并与其共同开发全新能力，其中部分功能可能针对特定合作伙伴量身定制。该计划首款开放的模型为 GPT-Ada。OpenAI 表示，尽管仍在探索该模型的能力，但其已在公司内部带来变革性影响，能够显著改善经过高度优化的软件，部分性能提升甚至超过新一代硬件预期带来的增益。OpenAI 表示，GPT-Ada 尤其擅长芯片设计和物理工程等领域的工作。此外，一名工程师借助该模型仅用两天便独立构建了一个 JavaScript 引擎，目前已在 OpenAI 内部投入使用，并正准备部署至生产环境。OpenAI 表示，将利用从合作项目中获得的经验，在确保安全的前提下，加快面向所有用户的模型迭代。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3715200",
     "datetime": "2026-12-21T13:50:23+00:00",
-    "views": "68",
+    "views": "69",
     "text": "钯金期货日内跌 1%，现报 909.05 美元/盎司。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3715201",
     "datetime": "2026-12-21T13:50:23+00:00",
-    "views": "68",
+    "views": "69",
     "text": "OPENAI: 与一小部分外部公司和研究机构合作启动 OPENAI VOYAGER 项目。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3715199",
     "datetime": "2026-12-21T13:50:22+00:00",
-    "views": "67",
+    "views": "68",
     "text": "OPENAI：GPT-ADA 在网络安全方面达到关键阈值，在生物和化学能力以及人工智能自我改进方面达到高阈值。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3715198",
     "datetime": "2026-12-21T13:50:03+00:00",
-    "views": "66",
+    "views": "126",
     "text": "OPENAI：通过 VOYAGER 推出 GPT-ADA 模型，用于芯片设计、软件工程、动画、游戏开发、机器人技术及其他应用。",
     "media_only": false,
     "image_url": null,
@@ -23317,14 +23326,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3712433"
-  },
-  {
-    "post": "Financial_Express/3712432",
-    "datetime": "2026-12-19T14:00:23+00:00",
-    "views": "123",
-    "text": "也门胡塞武装：我们的武装部队在吉赞地区开展了三次军事行动，目标包括 Aqaba 营地、沙特第 11 旅营地，以及第二次遭到袭击的 Al-Mudaya 发电站。造成了数十人伤亡，其中包括沙特士兵和军官，并使目标发电站及营地遭受了严重破坏。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712432"
   }
 ]
