@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3715517",
+    "datetime": "2026-12-21T18:34:02+00:00",
+    "views": "6",
+    "text": "纽约证券交易所将依据规则撤销 LNOK 全部错误成交交易。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715517"
+  },
+  {
+    "post": "Financial_Express/3715518",
+    "datetime": "2026-12-21T18:34:02+00:00",
+    "views": "6",
+    "text": "英伟达 CEO 黄仁勋周一向员工发送了年终信。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715518"
+  },
+  {
     "post": "Financial_Express/3715516",
     "datetime": "2026-12-21T18:31:42+00:00",
-    "views": "12",
+    "views": "25",
     "text": "纽约证券交易所：拟撤销美国东部时间 12 月 20 日 21:00 至今日 8:00 之间的交易。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3715515",
     "datetime": "2026-12-21T18:30:42+00:00",
-    "views": "21",
+    "views": "31",
     "text": "Hugging Face 首席执行官表示，美国司法部对英伟达与 Hugging Face 交易的审查是“错误的”。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3715514",
     "datetime": "2026-12-21T18:30:22+00:00",
-    "views": "22",
+    "views": "32",
     "text": "上期所原油期货夜盘收跌 1.15%，报 577.90 元人民币/桶。沪金夜盘收跌 0.82%，沪银收跌 1.93%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3715513",
     "datetime": "2026-12-21T18:30:02+00:00",
-    "views": "23",
+    "views": "33",
     "text": "Hugging Face 首席执行官表示，愿意与参议员沃伦会面讨论交易。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3715512",
     "datetime": "2026-12-21T18:19:23+00:00",
-    "views": "104",
+    "views": "112",
     "text": "Anthropic 公布 Claude 安全对齐训练方法 承认难以识别隐蔽风险\n金十数据 12 月 22 日讯，Anthropic(ANT.O)于 12 月 21 日发布两份技术报告，披露 Claude 的 AI 对齐训练方法及评估机制。公司表示，模型训练主要分为预训练、监督微调和强化学习三个阶段，并在各阶段加入安全对齐措施，包括过滤不当训练样本、增加对齐数据及通过奖励机制引导安全行为。在评估方面，Anthropic 会测试模型是否存在欺骗、作弊或鲁莽操作等行为，并利用内部真实使用记录及其他 AI 模型进行压力测试。不过，公司承认现有评估机制仍存在盲区，较容易发现明显失当行为，却难以识别隐蔽或罕见风险，随着模型能力增强，评估难度也在上升。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3715511",
     "datetime": "2026-12-21T18:16:42+00:00",
-    "views": "119",
+    "views": "127",
     "text": "美联储在固定利率逆回购操作中总计接纳了 9 个对手方的 2.96 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3715510",
     "datetime": "2026-12-21T18:16:22+00:00",
-    "views": "94",
+    "views": "132",
     "text": "9 家交易对手在美联储逆回购操作中获得 2.96 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3715509",
     "datetime": "2026-12-21T18:15:42+00:00",
-    "views": "105",
+    "views": "111",
     "text": "美国民主党人准备提前推动恢复奥巴马医改医保补贴。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3715508",
     "datetime": "2026-12-21T18:15:22+00:00",
-    "views": "113",
+    "views": "119",
     "text": "民主党计划明年初推动恢复奥巴马医改补贴\n金十数据 12 月 22 日讯，据华尔街日报报道，美国民主党计划在明年重新掌控国会后，推动恢复《平价医疗法案》（ACA）的增强型补贴。即将出任众议院议长的杰弗里斯表示，众议院民主党人计划在明年首月推动延长补贴，并撤销特朗普政府对医疗补助计划（Medicaid）的削减措施。这项补贴此前覆盖超过 2000 万美国人，到期后导致部分民众面临保费上涨或失去保险。不过，相关法案在参议院至少需要四名共和党议员支持，最终还需获得特朗普认可。特朗普政府表示，若加强反欺诈措施并取消零保费保险计划，可能考虑恢复补贴。美国国会预算办公室（CBO）估计，延长补贴三年将使 2026 至 2035 年联邦财政赤字增加约 800 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3715507",
     "datetime": "2026-12-21T18:13:02+00:00",
-    "views": "130",
+    "views": "135",
     "text": "Anthropic：发布新版 Claude“宪章”，Claude 应向人类报告违法行为，希望 Claude 能够提供帮助且保持诚实，希望 Claude 以谦逊态度对待权力和自主性。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3715506",
     "datetime": "2026-12-21T18:12:02+00:00",
-    "views": "132",
+    "views": "136",
     "text": "美国加州州长纽森：仅今年一年，加州电网就新增了超过 8000 兆瓦的公用事业规模清洁能源——这是该州历史上最大的单年增幅。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3715505",
     "datetime": "2026-12-21T18:10:02+00:00",
-    "views": "139",
+    "views": "142",
     "text": "美据报在伊拉克袭击伊朗目标\n金十数据 12 月 22 日讯，当地时间 12 月 21 日，美国“阿克西奥斯新闻网（Axios）”记者巴拉克·拉维德援引美国官员消息在社交媒体发文称，美国在伊拉克发动了针对伊朗相关人员的袭击。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3715504",
     "datetime": "2026-12-21T18:08:22+00:00",
-    "views": "148",
+    "views": "152",
     "text": "据华尔街日报：美国民主党人准备提前推动恢复奥巴马医改补贴。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3715503",
     "datetime": "2026-12-21T18:08:02+00:00",
-    "views": "150",
+    "views": "153",
     "text": "美据报在伊拉克袭击伊朗目标\n美国“阿克西奥斯新闻网（Axios）”记者巴拉克·拉维德援引美国官员消息在社交媒体发文称，美国在伊拉克发动了针对伊朗相关人员的袭击。 (CCTV 国际时讯)",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3715502",
     "datetime": "2026-12-21T18:07:42+00:00",
-    "views": "157",
+    "views": "160",
     "text": "迪士尼表示，《复仇者联盟》周末全球票房达 9.772 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3715501",
     "datetime": "2026-12-21T18:07:22+00:00",
-    "views": "114",
+    "views": "147",
     "text": "据伊朗国家媒体：当地省长称，周日在伊朗首都附近发生的爆炸事件与安全有关，两名遇难者均供职于一家私营科技公司。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3715500",
     "datetime": "2026-12-21T18:07:02+00:00",
-    "views": "110",
+    "views": "143",
     "text": "土耳其总统埃尔多安：安卡拉同时寻求扩大与印度尼西亚的国防工业合作。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3715499",
     "datetime": "2026-12-21T18:06:02+00:00",
-    "views": "116",
+    "views": "118",
     "text": "格陵兰和丹麦也为可能遭受的美国袭击做了军事准备，双方领导人就最坏情况下的应急措施达成一致。",
     "media_only": false,
     "image_url": null,
@@ -25126,23 +25144,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3712538"
-  },
-  {
-    "post": "Financial_Express/3712537",
-    "datetime": "2026-12-19T18:33:42+00:00",
-    "views": "137",
-    "text": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判\n金十数据 12 月 20 日讯，当地时间 12 月 19 日，俄罗斯外交部官网刊登副外长加卢津接受专访的文章。加卢津表示，俄方愿意在条件成熟时参加下一轮乌克兰问题俄美乌三方谈判。他表示，此类会晤已取得实际成效，尤其是在人道主义方面，但现在讨论会谈时间和地点还为时尚早。加卢津表示，此前俄美乌三方谈判时，欧洲方面以各种借口试图插手，但未能提出任何建设性建议。加卢津表示，俄方并未拒绝与欧洲对话，也未对整个欧洲关闭大门。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712537"
-  },
-  {
-    "post": "Financial_Express/3712536",
-    "datetime": "2026-12-19T18:33:22+00:00",
-    "views": "135",
-    "text": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判\n当地时间 12 月 19 日，俄罗斯外交部官网刊登副外长加卢津接受专访的文章。加卢津表示，俄方愿意在条件成熟时参加下一轮乌克兰问题俄美乌三方谈判。他表示，此类会晤已取得实际成效，尤其是在人道主义方面，但现在讨论会谈时间和地点还为时尚早。加卢津表示，此前俄美乌三方谈判时，欧洲方面以各种借口试图插手，但未能提出任何建设性建议。加卢津表示，俄方并未拒绝与欧洲对话，也未对整个欧洲关闭大门。 (央视新闻)",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712536"
   }
 ]
