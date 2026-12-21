@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3715594",
+    "datetime": "2026-12-21T19:51:42+00:00",
+    "views": "9",
+    "text": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6\nAnthropic 推出 Claude Opus 5.6 和 Sonnet 5.6。Sonnet 5.6 定价为每百万输入 Token 2 美元，每百万输出 Token 10 美元，Opus 5.6 定价为每百万输入 Token 4 美元，每百万输出 Token 20 美元。据介绍，Claude Opus 5.6 相较 Claude Opus 5.5 有实质性提升，且价格不变。它比 Opus 5.5 更审慎，会深入阅读资料，并做更多工作来核查自己的成果。它在视觉与空间感知方面进步尤为明显，在构建模拟与可视化、协助前端网页工作、阅读密集图表与文档、制作 3D 模型以及自行生成图像和视频方面，都远胜 Opus 5.5。Claude Sonnet 5.6 的智能水平相较 Claude Sonnet 5.5 也有大幅提升，且每 token 价格相同。它在大批量工作中更可靠。两款模型正在日常主动式智能体 Claude Duet 中逐步上线，它们提升的空间能力也助力了 Claude 3D Builds——这是一种新型 artifact，Claude 可以轻松根据用户指令创建并完善 3D 模型。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715594"
+  },
+  {
     "post": "Financial_Express/3715593",
     "datetime": "2026-12-21T19:50:22+00:00",
-    "views": "15",
+    "views": "20",
     "text": "美国财长贝森特表示，已有超过 900 万个特朗普账户被认领。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3715592",
     "datetime": "2026-12-21T19:46:22+00:00",
-    "views": "30",
+    "views": "32",
     "text": "美国在燃油供应紧张之际推进计划，日炼油产能提升 4 万桶\n受多地战事与供应扰动冲击，全球能源市场承压，特朗普政府向七家美国炼油厂拨付联邦资金，目标是把国内燃油日产量提升 4 万桶。美国能源部称，这笔合计 2600 万美元的联邦资金依据 1950 年《国防生产法》安排，将配套 1.04 亿美元民间资本，投入设备升级、重启装置等工程；资金流向阿肯色州、加州、路易斯安那州、新泽西州、得州境内，Delek US Holdings、PBF Energy 旗下炼油设施。美国炼厂虽已满负荷运转，但国内装置当前原油日处理量约 1800 万桶，低于本世纪初近 1900 万桶的峰值。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3715591",
     "datetime": "2026-12-21T19:46:02+00:00",
-    "views": "34",
+    "views": "36",
     "text": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，编程与视觉能力升级\n金十数据 12 月 22 日讯，Anthropic(ANT.O)推出新一代 AI 模型 Claude Opus 5.6 和 Sonnet 5.6，重点提升编程、分析及视觉理解能力。Opus 5.6 在复杂编程、3D 建模、图表识别和前端开发方面取得明显进步；Sonnet 5.6 则强化日常办公及企业任务处理能力，并成为 Claude 免费版默认模型。安全方面，两款模型新增生物研究、网络安全、密码学及 AI 模型预训练等领域的使用限制，部分高风险请求将转交旧版本模型处理。此外，Anthropic 推出 Claude3D Builds，支持用户通过文字指令创建和修改 3D 模型。定价方面，两款模型 API 价格均与上一代持平：Opus 5.6 输入和输出价格分别为每百万词元 4 美元和 20 美元，Sonnet 5.6 分别为 2 美元和 10 美元。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3715590",
     "datetime": "2026-12-21T19:45:42+00:00",
-    "views": "35",
+    "views": "67",
     "text": "特朗普再次呼吁美联储降低利率。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3715589",
     "datetime": "2026-12-21T19:45:02+00:00",
-    "views": "37",
+    "views": "69",
     "text": "美国总统特朗普：房利美和房地美将匹配员工对特朗普账户的缴款。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3715588",
     "datetime": "2026-12-21T19:44:02+00:00",
-    "views": "40",
+    "views": "71",
     "text": "布伦特原油期货结算价为每桶 90.61 美元，上涨 59 美分，涨幅 0.66%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3715587",
     "datetime": "2026-12-21T19:43:42+00:00",
-    "views": "40",
+    "views": "71",
     "text": "加州总检察长邦塔指控：DraftKings 的每日梦幻体育游戏属于非法庄家投注以及奖池售卖行为。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3715586",
     "datetime": "2026-12-21T19:43:22+00:00",
-    "views": "40",
+    "views": "71",
     "text": "加州总检察长邦塔表示，正寻求责令 DraftKings 交出非法所得、支付民事罚款并进行赔偿。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3715585",
     "datetime": "2026-12-21T19:43:02+00:00",
-    "views": "43",
+    "views": "74",
     "text": "Anthropic(ANT.O)：新版 Claude 模型“初期采取谨慎策略”，可能导致部分请求被拦截。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +92,7 @@
   {
     "post": "Financial_Express/3715584",
     "datetime": "2026-12-21T19:42:22+00:00",
-    "views": "74",
+    "views": "75",
     "text": "美国总统特朗普感谢 Anthropic 的 Tom Brown 为特朗普账户捐款。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3715581",
     "datetime": "2026-12-21T19:41:42+00:00",
-    "views": "39",
+    "views": "69",
     "text": "美国总统特朗普称赞埃隆·马斯克和 SpaceX 为特朗普账户捐款。",
     "media_only": false,
     "image_url": null,
