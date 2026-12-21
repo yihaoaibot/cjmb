@@ -1,5 +1,145 @@
 <!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="cjmb-base" content="/cjmb/"><link rel="icon" href="/cjmb/favicon.ico" sizes="any"><link rel="icon" href="/cjmb/favicon.svg" type="image/svg+xml"><title>今日新闻快报 · 最新快讯流</title><style>:root{--bg:#f5f6f7;--surface:#ffffff;--line:#ececec;--text:#222;--muted:#8a8f99;--strong:#111;--accent:#f85959;--accent-soft:#fff2f2;--topbar:rgba(255,255,255,.98)}html.dark{--bg:#131416;--surface:#1a1b1f;--line:#2a2d33;--text:#ececec;--muted:#9aa0a6;--strong:#fff;--accent:#ff6b6b;--accent-soft:rgba(248,89,89,.14);--topbar:rgba(19,20,22,.96)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,PingFang SC,Hiragino Sans GB,Microsoft YaHei,Noto Sans CJK SC,Source Han Sans SC,sans-serif}.topbar{position:sticky;top:0;z-index:30;background:var(--topbar);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.topbar-inner{max-width:820px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:8px;height:20px;border-radius:999px;background:var(--accent)}.brand-title{font-size:24px;font-weight:800;letter-spacing:-.01em;color:var(--strong)}.tools{display:flex;gap:8px;align-items:center;min-width:0;flex:1;justify-content:flex-end}.search,.btn,.topic-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;font-size:13px;padding:8px 12px}.search{min-width:0;width:240px;max-width:100%}.btn,.topic-btn{cursor:pointer}.topic-btn.is-active{background:var(--accent-soft);color:var(--accent);border-color:#f8595938;font-weight:700}.icon-btn{width:34px;height:34px;padding:0;display:inline-flex;align-items:center;justify-content:center;font-size:16px;line-height:1}.page{max-width:820px;margin:0 auto;padding:12px 12px 24px}.notice{display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--accent-soft);color:var(--accent);border:1px solid rgba(248,89,89,.18);border-radius:12px;padding:12px 14px;margin-bottom:14px;font-size:13px}.date-group{margin-top:14px}.date-title{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--strong);display:flex;align-items:center;gap:8px}.date-title:before{content:"";width:6px;height:6px;border-radius:999px;background:var(--accent)}.feed{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}.item{display:grid;grid-template-columns:56px 1fr;gap:0;padding:12px 12px 11px;border-top:1px solid var(--line)}.item:first-child{border-top:none}.time{font-size:12px;color:var(--accent);font-weight:700;line-height:1.4;padding-top:2px}.content{min-width:0}.text{color:var(--strong);font-size:16px;line-height:1.58;font-weight:500;word-break:break-word;white-space:pre-wrap}.toggle{margin-top:6px;border:none;background:transparent;color:var(--muted);cursor:pointer;padding:0;font-size:12px}@media(max-width:640px){.topbar-inner{padding:10px;gap:8px;flex-wrap:wrap}.brand{width:100%;justify-content:center}.brand-title{font-size:22px}.tools{width:100%;justify-content:center;flex-wrap:nowrap}.search{flex:1;width:auto;min-width:0;max-width:none}.btn{padding:7px 10px;font-size:12px}.icon-btn{width:32px;height:32px;font-size:15px}.page{padding:10px 8px 20px}.date-group{margin-top:12px}.date-title{font-size:13px;margin-bottom:6px}.feed{border-radius:8px}.item{grid-template-columns:48px 1fr;gap:0;padding:10px 10px 9px}.time{font-size:12px;padding-top:1px}.text{font-size:15px;line-height:1.52}}
-</style></head> <body> <script id="page-state" type="application/json">{"updated":"2026-12-21T02:36:55.649598+00:00","clsvipUpdated":"2026-12-21T02:37:02.986247+00:00"}</script> <header class="topbar"><div class="topbar-inner"><div class="brand"><span class="brand-mark"></span><div class="brand-title">今日新闻快报</div></div><div class="tools"><input id="searchInput" data-testid="search-input" class="search" placeholder="搜索最新快讯关键词"><button id="refreshBtn" data-testid="refresh-btn" class="btn">刷新</button><button id="themeBtn" data-testid="theme-btn" class="btn icon-btn" aria-label="切换主题" title="切换主题">主题</button></div></div></header> <main class="page"><div id="updateNotice" class="notice"><span>检测到新内容，点击刷新查看最新快讯流。</span><button class="btn" id="noticeRefreshBtn">立即刷新</button></div><div id="topicSwitch" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;"><button class="topic-btn" type="button" id="topic-main" data-topic="main">快讯</button><button class="topic-btn" type="button" id="topic-clsvip" data-topic="vip">VIP</button></div><p style="margin:6px 0 0;color:var(--muted);font-size:12px;">为保证流畅度，快讯最多展示 320 条，VIP 最多展示 120 条。</p> <div id="mainTopic"><section class="date-group"><h2 class="date-title">12月21日</h2><div class="feed"><article class="item" data-search="丸红将在印度设立规模高达 730 亿日元的房地产基金。"><div class="time">10:35</div><div class="content"><div class="text" data-full="丸红将在印度设立规模高达 730 亿日元的房地产基金。" data-short="丸红将在印度设立规模高达 730 亿日元的房地产基金。">丸红将在印度设立规模高达 730 亿日元的房地产基金。</div></div></article><article class="item" data-search="越南国家油气集团（petrovietnam gas）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（lng）货物。"><div class="time">10:35</div><div class="content"><div class="text" data-full="越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。" data-short="越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。">越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。</div></div></article><article class="item" data-search="美团旗下 ai 助手“小美”全新上线
+</style></head> <body> <script id="page-state" type="application/json">{"updated":"2026-12-21T03:16:09.459083+00:00","clsvipUpdated":"2026-12-21T03:16:22.425946+00:00"}</script> <header class="topbar"><div class="topbar-inner"><div class="brand"><span class="brand-mark"></span><div class="brand-title">今日新闻快报</div></div><div class="tools"><input id="searchInput" data-testid="search-input" class="search" placeholder="搜索最新快讯关键词"><button id="refreshBtn" data-testid="refresh-btn" class="btn">刷新</button><button id="themeBtn" data-testid="theme-btn" class="btn icon-btn" aria-label="切换主题" title="切换主题">主题</button></div></div></header> <main class="page"><div id="updateNotice" class="notice"><span>检测到新内容，点击刷新查看最新快讯流。</span><button class="btn" id="noticeRefreshBtn">立即刷新</button></div><div id="topicSwitch" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;"><button class="topic-btn" type="button" id="topic-main" data-topic="main">快讯</button><button class="topic-btn" type="button" id="topic-clsvip" data-topic="vip">VIP</button></div><p style="margin:6px 0 0;color:var(--muted);font-size:12px;">为保证流畅度，快讯最多展示 320 条，VIP 最多展示 120 条。</p> <div id="mainTopic"><section class="date-group"><h2 class="date-title">12月21日</h2><div class="feed"><article class="item" data-search="pimco 等巨头展望 2027 年新兴市场交易策略 将更加注重筛选投资标的
+在新兴市场，美联储的降息和美元走弱曾经推动债券及货币汇率普遍上涨，投资者在全球追逐更高收益。到 2025 年末时，这种乐观共识已经根深蒂固，以至于美国银行策略师 david hauner 当时曾感叹道：“新兴市场空头已经绝迹。”然而，又到一年岁末时，这一次市场情绪明显趋于谨慎。随着美联储重新转向加息，力图最终遏制疫情后的通胀飙升，美元持续走强，导致新兴市场货币贬值，进而导致该市场债券投资回报下降。因此，贝莱德和 t. rowe price group inc.等一些大型投资公司短期内倾向于投资以美元计价的发展中国家债券，这既能避免汇率损失，又能在一定程度上抵御潜在的政治和经济冲击。而另一些投资者则变得更加挑剔，将目光投向收益率诱人或有望受益于经济改革的市场。“展望 2027 年，我们对新兴市场的投资将更加精挑细选，”摩根大通私人银行亚洲利率及外汇策略主管 yuxuan tang 表示。她说，美元走强和美国债券收益率高企正在造成“充满挑战的组合效应”。"><div class="time">11:14</div><div class="content"><div class="text" data-full="Pimco 等巨头展望 2027 年新兴市场交易策略 将更加注重筛选投资标的
+在新兴市场，美联储的降息和美元走弱曾经推动债券及货币汇率普遍上涨，投资者在全球追逐更高收益。到 2025 年末时，这种乐观共识已经根深蒂固，以至于美国银行策略师 David Hauner 当时曾感叹道：“新兴市场空头已经绝迹。”然而，又到一年岁末时，这一次市场情绪明显趋于谨慎。随着美联储重新转向加息，力图最终遏制疫情后的通胀飙升，美元持续走强，导致新兴市场货币贬值，进而导致该市场债券投资回报下降。因此，贝莱德和 T. Rowe Price Group Inc.等一些大型投资公司短期内倾向于投资以美元计价的发展中国家债券，这既能避免汇率损失，又能在一定程度上抵御潜在的政治和经济冲击。而另一些投资者则变得更加挑剔，将目光投向收益率诱人或有望受益于经济改革的市场。“展望 2027 年，我们对新兴市场的投资将更加精挑细选，”摩根大通私人银行亚洲利率及外汇策略主管 Yuxuan Tang 表示。她说，美元走强和美国债券收益率高企正在造成“充满挑战的组合效应”。" data-short="Pimco 等巨头展望 2027 年新兴市场交易策略 将更加注重筛选投资标的
+在新兴市场，美联储的降息和美元走弱曾经推动债券及货币汇率普遍上涨，投资者在全球追逐更高收益。到 2025 年末时，这种乐观共识已经根深蒂固，以至于美国银行策略师 David Hauner 当时曾感叹道：“新兴市场空头已经绝迹。”然而，又到一年岁末时，这一次市场情绪明显趋于谨慎。随着...">Pimco 等巨头展望 2027 年新兴市场交易策略 将更加注重筛选投资标的
+在新兴市场，美联储的降息和美元走弱曾经推动债券及货币汇率普遍上涨，投资者在全球追逐更高收益。到 2025 年末时，这种乐观共识已经根深蒂固，以至于美国银行策略师 David Hauner 当时曾感叹道：“新兴市场空头已经绝迹。”然而，又到一年岁末时，这一次市场情绪明显趋于谨慎。随着...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="中证 1000 指数期货连续主力合约日内涨 3%，现报 6160.00 点。"><div class="time">11:14</div><div class="content"><div class="text" data-full="中证 1000 指数期货连续主力合约日内涨 3%，现报 6160.00 点。" data-short="中证 1000 指数期货连续主力合约日内涨 3%，现报 6160.00 点。">中证 1000 指数期货连续主力合约日内涨 3%，现报 6160.00 点。</div></div></article><article class="item" data-search="韩国 kospi 指数涨幅扩大至 2%。"><div class="time">11:14</div><div class="content"><div class="text" data-full="韩国 KOSPI 指数涨幅扩大至 2%。" data-short="韩国 KOSPI 指数涨幅扩大至 2%。">韩国 KOSPI 指数涨幅扩大至 2%。</div></div></article><article class="item" data-search="大唐新能源在宁夏成立能源公司，含合同能源管理业务
+企查查 app 显示，近日，大唐海原能源有限公司成立，经营范围包含：合同能源管理；发电技术服务；储能技术服务；太阳能发电技术服务；风力发电技术服务等。企查查股权穿透显示，该公司由大唐新能源全资持股。"><div class="time">11:13</div><div class="content"><div class="text" data-full="大唐新能源在宁夏成立能源公司，含合同能源管理业务
+企查查 APP 显示，近日，大唐海原能源有限公司成立，经营范围包含：合同能源管理；发电技术服务；储能技术服务；太阳能发电技术服务；风力发电技术服务等。企查查股权穿透显示，该公司由大唐新能源全资持股。" data-short="大唐新能源在宁夏成立能源公司，含合同能源管理业务
+企查查 APP 显示，近日，大唐海原能源有限公司成立，经营范围包含：合同能源管理；发电技术服务；储能技术服务；太阳能发电技术服务；风力发电技术服务等。企查查股权穿透显示，该公司由大唐新能源全资持股。">大唐新能源在宁夏成立能源公司，含合同能源管理业务
+企查查 APP 显示，近日，大唐海原能源有限公司成立，经营范围包含：合同能源管理；发电技术服务；储能技术服务；太阳能发电技术服务；风力发电技术服务等。企查查股权穿透显示，该公司由大唐新能源全资持股。</div></div></article><article class="item" data-search="以军称在拉法摧毁逾 60 公里地下通道
+以色列国防军发言人 12 月 20 日称，以军已在加沙地带南部拉法地区摧毁超过 60 公里地下通道，其中包括一条长逾 16 公里、深约 30 米的地下通道。以军称，巴勒斯坦伊斯兰抵抗运动（哈马斯）系统性地将当地公共设施用于军事目的，包括医院和学校。以军还将当地地面建筑遭到破坏归因于哈马斯在平民区域内及地下部署军事设施。对此，哈马斯方面暂未作出回应。（cctv 国际时讯）"><div class="time">11:13</div><div class="content"><div class="text" data-full="以军称在拉法摧毁逾 60 公里地下通道
+以色列国防军发言人 12 月 20 日称，以军已在加沙地带南部拉法地区摧毁超过 60 公里地下通道，其中包括一条长逾 16 公里、深约 30 米的地下通道。以军称，巴勒斯坦伊斯兰抵抗运动（哈马斯）系统性地将当地公共设施用于军事目的，包括医院和学校。以军还将当地地面建筑遭到破坏归因于哈马斯在平民区域内及地下部署军事设施。对此，哈马斯方面暂未作出回应。（CCTV 国际时讯）" data-short="以军称在拉法摧毁逾 60 公里地下通道
+以色列国防军发言人 12 月 20 日称，以军已在加沙地带南部拉法地区摧毁超过 60 公里地下通道，其中包括一条长逾 16 公里、深约 30 米的地下通道。以军称，巴勒斯坦伊斯兰抵抗运动（哈马斯）系统性地将当地公共设施用于军事目的，包括医院和学校。以军还将当地地面建筑遭到破坏归因于哈马斯在平民区域内及地下部署军事设施。...">以军称在拉法摧毁逾 60 公里地下通道
+以色列国防军发言人 12 月 20 日称，以军已在加沙地带南部拉法地区摧毁超过 60 公里地下通道，其中包括一条长逾 16 公里、深约 30 米的地下通道。以军称，巴勒斯坦伊斯兰抵抗运动（哈马斯）系统性地将当地公共设施用于军事目的，包括医院和学校。以军还将当地地面建筑遭到破坏归因于哈马斯在平民区域内及地下部署军事设施。...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="青云科技等成立人工智能科技公司
+企查查 app 显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用设备销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由青云科技等共同持股。"><div class="time">11:11</div><div class="content"><div class="text" data-full="青云科技等成立人工智能科技公司
+企查查 APP 显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用设备销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由青云科技等共同持股。" data-short="青云科技等成立人工智能科技公司
+企查查 APP 显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用设备销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由青云科技等共同持股。">青云科技等成立人工智能科技公司
+企查查 APP 显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用设备销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由青云科技等共同持股。</div></div></article><article class="item" data-search="韩国 kospi 指数上涨 2%，报 5255.21 点。"><div class="time">11:11</div><div class="content"><div class="text" data-full="韩国 KOSPI 指数上涨 2%，报 5255.21 点。" data-short="韩国 KOSPI 指数上涨 2%，报 5255.21 点。">韩国 KOSPI 指数上涨 2%，报 5255.21 点。</div></div></article><article class="item" data-search="韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题
+韩国国防部 21 日说，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或缩减规模问题。韩国国防部发言人郑缤娜在当天举行的例行记者会上说，包括上周举行的韩美防长会谈在内，近期韩美双方防务部门通过定期或非定期磋商，都没有讨论过驻韩美军的撤军或缩减。美国总统特朗普 18 日在佛罗里达州海湖庄园会见韩国总统李在明时表示，美韩正在就驻韩美军问题进行讨论，希望达成一项让美军继续驻扎韩国、同时令各方满意的协议。他还称美国向韩国提供驻军却未获得相应回报，暗示韩方应承担更多驻韩美军费用。特朗普同时称，如果无法与韩国就贸易和军费开支达成协议，美国将被迫从韩国撤军。（新华社）"><div class="time">11:08</div><div class="content"><div class="text" data-full="韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题
+韩国国防部 21 日说，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或缩减规模问题。韩国国防部发言人郑缤娜在当天举行的例行记者会上说，包括上周举行的韩美防长会谈在内，近期韩美双方防务部门通过定期或非定期磋商，都没有讨论过驻韩美军的撤军或缩减。美国总统特朗普 18 日在佛罗里达州海湖庄园会见韩国总统李在明时表示，美韩正在就驻韩美军问题进行讨论，希望达成一项让美军继续驻扎韩国、同时令各方满意的协议。他还称美国向韩国提供驻军却未获得相应回报，暗示韩方应承担更多驻韩美军费用。特朗普同时称，如果无法与韩国就贸易和军费开支达成协议，美国将被迫从韩国撤军。（新华社）" data-short="韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题
+韩国国防部 21 日说，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或缩减规模问题。韩国国防部发言人郑缤娜在当天举行的例行记者会上说，包括上周举行的韩美防长会谈在内，近期韩美双方防务部门通过定期或非定期磋商，都没有讨论过驻韩美军的撤军或缩减。美国总统特朗普 18 日在佛罗里达州海湖庄园...">韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题
+韩国国防部 21 日说，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或缩减规模问题。韩国国防部发言人郑缤娜在当天举行的例行记者会上说，包括上周举行的韩美防长会谈在内，近期韩美双方防务部门通过定期或非定期磋商，都没有讨论过驻韩美军的撤军或缩减。美国总统特朗普 18 日在佛罗里达州海湖庄园...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="西安警方通报：涉中金相关信息不实
+西安雁塔公安 12 月 21 日发布警情通报：2026 年 12 月 19 日 18 时许，我局接中国国际金融股份有限公司报警，称在公司举办年度投资策略会期间，有网民在网络发布相关信息，对公司名誉造成影响。经初步核查，相关信息与事实不符，目前相关调查工作正在进一步开展。公安机关提示：网络不是法外之地，请广大网民不信谣、不传谣，共同营造清朗网络环境。对经查证确属恶意编造、传播网络谣言的行为，公安机关将依法处理，维护良好网络秩序和公众合法权益。"><div class="time">11:07</div><div class="content"><div class="text" data-full="西安警方通报：涉中金相关信息不实
+西安雁塔公安 12 月 21 日发布警情通报：2026 年 12 月 19 日 18 时许，我局接中国国际金融股份有限公司报警，称在公司举办年度投资策略会期间，有网民在网络发布相关信息，对公司名誉造成影响。经初步核查，相关信息与事实不符，目前相关调查工作正在进一步开展。公安机关提示：网络不是法外之地，请广大网民不信谣、不传谣，共同营造清朗网络环境。对经查证确属恶意编造、传播网络谣言的行为，公安机关将依法处理，维护良好网络秩序和公众合法权益。" data-short="西安警方通报：涉中金相关信息不实
+西安雁塔公安 12 月 21 日发布警情通报：2026 年 12 月 19 日 18 时许，我局接中国国际金融股份有限公司报警，称在公司举办年度投资策略会期间，有网民在网络发布相关信息，对公司名誉造成影响。经初步核查，相关信息与事实不符，目前相关调查工作正在进一步开展。公安机关提示：网络不是法外之地，请广大网民不信谣、不传谣...">西安警方通报：涉中金相关信息不实
+西安雁塔公安 12 月 21 日发布警情通报：2026 年 12 月 19 日 18 时许，我局接中国国际金融股份有限公司报警，称在公司举办年度投资策略会期间，有网民在网络发布相关信息，对公司名誉造成影响。经初步核查，相关信息与事实不符，目前相关调查工作正在进一步开展。公安机关提示：网络不是法外之地，请广大网民不信谣、不传谣...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="甲醇连续主力合约日内跌 1%，现报 3197.00 元。"><div class="time">11:06</div><div class="content"><div class="text" data-full="甲醇连续主力合约日内跌 1%，现报 3197.00 元。" data-short="甲醇连续主力合约日内跌 1%，现报 3197.00 元。">甲醇连续主力合约日内跌 1%，现报 3197.00 元。</div></div></article><article class="item" data-search="菲总统马科斯提名参议员索托担任副总统
+据菲律宾媒体报道，菲总统马科斯 21 日提名参议员维森特·索托担任副总统。 根据菲律宾宪法，提名人选须经参议院、众议院全体表决确认后方可就职。（新华社）"><div class="time">11:06</div><div class="content"><div class="text" data-full="菲总统马科斯提名参议员索托担任副总统
+据菲律宾媒体报道，菲总统马科斯 21 日提名参议员维森特·索托担任副总统。 根据菲律宾宪法，提名人选须经参议院、众议院全体表决确认后方可就职。（新华社）" data-short="菲总统马科斯提名参议员索托担任副总统
+据菲律宾媒体报道，菲总统马科斯 21 日提名参议员维森特·索托担任副总统。 根据菲律宾宪法，提名人选须经参议院、众议院全体表决确认后方可就职。（新华社）">菲总统马科斯提名参议员索托担任副总统
+据菲律宾媒体报道，菲总统马科斯 21 日提名参议员维森特·索托担任副总统。 根据菲律宾宪法，提名人选须经参议院、众议院全体表决确认后方可就职。（新华社）</div></div></article><article class="item" data-search="《河南省加快新一代通信网建设实施方案（2026—2030 年）》正式发布
+河南省通信管理局、省委网信办、省发展改革委、省工业和信息化厅等四部门联合近日印发《河南省加快新一代通信网建设实施方案（2026—2030 年）》。《方案》围绕加快新一代通信网建设部署 6 大重点任务，明确 16 项关键性指标、22 项重点工程，谋划 178 个重大项目，提出到 2030 年底，完成投入 650 亿元以上，建成覆盖完善、性能领先的新一代通信网，全国重要的信息通信枢纽和信息集散中心地位进一步确立和巩固提升。5g-a、万兆光网实现重点区域部署应用，6g 网络适时建设，基础网络建设水平和用户规模保持全国前列。低轨卫星互联网、低空信息基础设施部署应用，空天地一体化全域覆盖能力基本形成。车联网、工业互联网、量子通信网等融合网络实现创新发展、深度赋能。关键核心技术取得突破，通信网产业生态支撑体系更加完善，网络智能绿色安全水平不断提升，网络韧性持续增强，应急通信保障坚强有力。新一代通信网对全省经济社会高质量发展的支撑作用显著增强。"><div class="time">11:06</div><div class="content"><div class="text" data-full="《河南省加快新一代通信网建设实施方案（2026—2030 年）》正式发布
+河南省通信管理局、省委网信办、省发展改革委、省工业和信息化厅等四部门联合近日印发《河南省加快新一代通信网建设实施方案（2026—2030 年）》。《方案》围绕加快新一代通信网建设部署 6 大重点任务，明确 16 项关键性指标、22 项重点工程，谋划 178 个重大项目，提出到 2030 年底，完成投入 650 亿元以上，建成覆盖完善、性能领先的新一代通信网，全国重要的信息通信枢纽和信息集散中心地位进一步确立和巩固提升。5G-A、万兆光网实现重点区域部署应用，6G 网络适时建设，基础网络建设水平和用户规模保持全国前列。低轨卫星互联网、低空信息基础设施部署应用，空天地一体化全域覆盖能力基本形成。车联网、工业互联网、量子通信网等融合网络实现创新发展、深度赋能。关键核心技术取得突破，通信网产业生态支撑体系更加完善，网络智能绿色安全水平不断提升，网络韧性持续增强，应急通信保障坚强有力。新一代通信网对全省经济社会高质量发展的支撑作用显著增强。" data-short="《河南省加快新一代通信网建设实施方案（2026—2030 年）》正式发布
+河南省通信管理局、省委网信办、省发展改革委、省工业和信息化厅等四部门联合近日印发《河南省加快新一代通信网建设实施方案（2026—2030 年）》。《方案》围绕加快新一代通信网建设部署 6 大重点任务，明确 16 项关键性指标、22 项重点工程，谋划 178 个重大项目，提出到 2030...">《河南省加快新一代通信网建设实施方案（2026—2030 年）》正式发布
+河南省通信管理局、省委网信办、省发展改革委、省工业和信息化厅等四部门联合近日印发《河南省加快新一代通信网建设实施方案（2026—2030 年）》。《方案》围绕加快新一代通信网建设部署 6 大重点任务，明确 16 项关键性指标、22 项重点工程，谋划 178 个重大项目，提出到 2030...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="金十图示：2026 年 12 月 21 日（周一）全球汽车制造商市值变化"><div class="time">11:06</div><div class="content"><div class="text" data-full="金十图示：2026 年 12 月 21 日（周一）全球汽车制造商市值变化" data-short="金十图示：2026 年 12 月 21 日（周一）全球汽车制造商市值变化">金十图示：2026 年 12 月 21 日（周一）全球汽车制造商市值变化</div></div></article><article class="item" data-search="金十图示：2026 年 12 月 21 日（周一）全球富豪榜"><div class="time">11:05</div><div class="content"><div class="text" data-full="金十图示：2026 年 12 月 21 日（周一）全球富豪榜" data-short="金十图示：2026 年 12 月 21 日（周一）全球富豪榜">金十图示：2026 年 12 月 21 日（周一）全球富豪榜</div></div></article><article class="item" data-search="上海能源交易所发布关于上海碳市场 2027 年全年休市安排的通知
+
+各交易主体：
+
+根据《国务院办公厅关于 2027 年部分节假日安排的通知》（国办发明电〔2026〕10 号）精神，现将上海碳市场 2027 年全年休市安排通知如下：
+
+一、元旦
+
+1 月 1 日（星期五）至 1 月 3 日（星期日）休市，1 月 4 日（星期一）起照常开市。
+
+二、春节
+
+2 月 5 日（星期五）至 2 月 13 日（星期六）休市，2 月 15 日（星期一）起照常开市。1 月 31 日（星期日）、2 月 14 日（星期日）为周末休市。
+
+三、清明节
+
+4 月 3 日（星期六）至 4 月 5 日（星期一）休市，4 月 6 日（星期二）起照常开市。
+
+四、劳动节
+
+5 月 1 日（星期六）至 5 月 5 日（星期三）休市，5 月 6 日（星期四）起照常开市。5 月 8 日（星期六）为周末休市。
+
+五、端午节
+
+6 月 9 日（星期三）休市，6 月 10 日（星期四）起照常开市。
+
+六、中秋节
+
+9 月 15 日（星期三）休市，9 月 16 日（星期四）起照常开市。
+
+七、国庆节
+
+10 月 1 日（星期五）至 10 月 7 日（星期四）休市，10 月 8 日（星期五）起照常开市。9 月 26 日（星期日）、10 月 9 日（星期六）为周末休市。
+
+请各交易主体据此安排好有关工作。
+
+特此通知。"><div class="time">11:05</div><div class="content"><div class="text" data-full="上海能源交易所发布关于上海碳市场 2027 年全年休市安排的通知
+
+各交易主体：
+
+根据《国务院办公厅关于 2027 年部分节假日安排的通知》（国办发明电〔2026〕10 号）精神，现将上海碳市场 2027 年全年休市安排通知如下：
+
+一、元旦
+
+1 月 1 日（星期五）至 1 月 3 日（星期日）休市，1 月 4 日（星期一）起照常开市。
+
+二、春节
+
+2 月 5 日（星期五）至 2 月 13 日（星期六）休市，2 月 15 日（星期一）起照常开市。1 月 31 日（星期日）、2 月 14 日（星期日）为周末休市。
+
+三、清明节
+
+4 月 3 日（星期六）至 4 月 5 日（星期一）休市，4 月 6 日（星期二）起照常开市。
+
+四、劳动节
+
+5 月 1 日（星期六）至 5 月 5 日（星期三）休市，5 月 6 日（星期四）起照常开市。5 月 8 日（星期六）为周末休市。
+
+五、端午节
+
+6 月 9 日（星期三）休市，6 月 10 日（星期四）起照常开市。
+
+六、中秋节
+
+9 月 15 日（星期三）休市，9 月 16 日（星期四）起照常开市。
+
+七、国庆节
+
+10 月 1 日（星期五）至 10 月 7 日（星期四）休市，10 月 8 日（星期五）起照常开市。9 月 26 日（星期日）、10 月 9 日（星期六）为周末休市。
+
+请各交易主体据此安排好有关工作。
+
+特此通知。" data-short="上海能源交易所发布关于上海碳市场 2027 年全年休市安排的通知
+
+各交易主体：
+
+根据《国务院办公厅关于 2027 年部分节假日安排的通知》（国办发明电〔2026〕10 号）精神，现将上海碳市场 2027 年全年休市安排通知如下：
+
+一、元旦
+
+1 月 1 日（星期五）至 1 月 3 日（星期日）休市，1 月 4 日（星期一）起照常开市。
+
+二、春节
+
+2...">上海能源交易所发布关于上海碳市场 2027 年全年休市安排的通知
+
+各交易主体：
+
+根据《国务院办公厅关于 2027 年部分节假日安排的通知》（国办发明电〔2026〕10 号）精神，现将上海碳市场 2027 年全年休市安排通知如下：
+
+一、元旦
+
+1 月 1 日（星期五）至 1 月 3 日（星期日）休市，1 月 4 日（星期一）起照常开市。
+
+二、春节
+
+2...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="韩国总统办公室：认为央行迁址与国家信用状况无关。"><div class="time">11:05</div><div class="content"><div class="text" data-full="韩国总统办公室：认为央行迁址与国家信用状况无关。" data-short="韩国总统办公室：认为央行迁址与国家信用状况无关。">韩国总统办公室：认为央行迁址与国家信用状况无关。</div></div></article><article class="item" data-search="深证成指涨 1.01%，现报 10831.095 点；上证指数涨 0.22%，现报 3627.845 点；创业板指涨 1.16%，现报 2365.576 点。"><div class="time">11:04</div><div class="content"><div class="text" data-full="深证成指涨 1.01%，现报 10831.095 点；上证指数涨 0.22%，现报 3627.845 点；创业板指涨 1.16%，现报 2365.576 点。" data-short="深证成指涨 1.01%，现报 10831.095 点；上证指数涨 0.22%，现报 3627.845 点；创业板指涨 1.16%，现报 2365.576 点。">深证成指涨 1.01%，现报 10831.095 点；上证指数涨 0.22%，现报 3627.845 点；创业板指涨 1.16%，现报 2365.576 点。</div></div></article><article class="item" data-search="中证 1000 股指期货(im)主力合约日内涨超 3%
+中证 1000 股指期货(im)主力合约日内涨超 3%，现报 6148.2 点。"><div class="time">11:04</div><div class="content"><div class="text" data-full="中证 1000 股指期货(IM)主力合约日内涨超 3%
+中证 1000 股指期货(IM)主力合约日内涨超 3%，现报 6148.2 点。" data-short="中证 1000 股指期货(IM)主力合约日内涨超 3%
+中证 1000 股指期货(IM)主力合约日内涨超 3%，现报 6148.2 点。">中证 1000 股指期货(IM)主力合约日内涨超 3%
+中证 1000 股指期货(IM)主力合约日内涨超 3%，现报 6148.2 点。</div></div></article><article class="item" data-search="软件开发板块掀涨停潮
+软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关 etf 方面，软件 etf 嘉实（159852）涨 5.98%，成交额 5.28 亿元，软件 etf 易方达（562930）涨 6.19%，成交额 5698.74 万元。"><div class="time">11:02</div><div class="content"><div class="text" data-full="软件开发板块掀涨停潮
+软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关 ETF 方面，软件 ETF 嘉实（159852）涨 5.98%，成交额 5.28 亿元，软件 ETF 易方达（562930）涨 6.19%，成交额 5698.74 万元。" data-short="软件开发板块掀涨停潮
+软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关 ETF 方面，软件 ETF 嘉实（159852）涨 5.98%，成交额 5.28 亿元，软件 ETF 易方达（562930）涨 6.19%，成交额 5698.74 万元。">软件开发板块掀涨停潮
+软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关 ETF 方面，软件 ETF 嘉实（159852）涨 5.98%，成交额 5.28 亿元，软件 ETF 易方达（562930）涨 6.19%，成交额 5698.74 万元。</div></div></article><article class="item" data-search="吉林科研团队研发出可穿戴汗液传感器
+金十数据 12 月 21 日讯，据吉林发布，据中国科学院长春应用化学研究所消息，长春应化所研究团队联合吉林大学第一医院、吉林大学第二医院等单位，成功研制出一款贴合皮肤的全集成可穿戴汗液传感器。这套设备如同贴在体表的微型“肝脏代谢监测站”，无需采血即可实时追踪汗液中肌酸、乳酸两项肝脏代谢相关指标，为慢性肝病无创连续监测提供了全新技术方案。"><div class="time">11:02</div><div class="content"><div class="text" data-full="吉林科研团队研发出可穿戴汗液传感器
+金十数据 12 月 21 日讯，据吉林发布，据中国科学院长春应用化学研究所消息，长春应化所研究团队联合吉林大学第一医院、吉林大学第二医院等单位，成功研制出一款贴合皮肤的全集成可穿戴汗液传感器。这套设备如同贴在体表的微型“肝脏代谢监测站”，无需采血即可实时追踪汗液中肌酸、乳酸两项肝脏代谢相关指标，为慢性肝病无创连续监测提供了全新技术方案。" data-short="吉林科研团队研发出可穿戴汗液传感器
+金十数据 12 月 21 日讯，据吉林发布，据中国科学院长春应用化学研究所消息，长春应化所研究团队联合吉林大学第一医院、吉林大学第二医院等单位，成功研制出一款贴合皮肤的全集成可穿戴汗液传感器。这套设备如同贴在体表的微型“肝脏代谢监测站”，无需采血即可实时追踪汗液中肌酸、乳酸两项肝脏代谢相关指标，为慢性肝病无创连续监测提供了...">吉林科研团队研发出可穿戴汗液传感器
+金十数据 12 月 21 日讯，据吉林发布，据中国科学院长春应用化学研究所消息，长春应化所研究团队联合吉林大学第一医院、吉林大学第二医院等单位，成功研制出一款贴合皮肤的全集成可穿戴汗液传感器。这套设备如同贴在体表的微型“肝脏代谢监测站”，无需采血即可实时追踪汗液中肌酸、乳酸两项肝脏代谢相关指标，为慢性肝病无创连续监测提供了...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="丸红将在印度设立规模高达 730 亿日元的房地产基金。"><div class="time">10:35</div><div class="content"><div class="text" data-full="丸红将在印度设立规模高达 730 亿日元的房地产基金。" data-short="丸红将在印度设立规模高达 730 亿日元的房地产基金。">丸红将在印度设立规模高达 730 亿日元的房地产基金。</div></div></article><article class="item" data-search="越南国家油气集团（petrovietnam gas）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（lng）货物。"><div class="time">10:35</div><div class="content"><div class="text" data-full="越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。" data-short="越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。">越南国家油气集团（PETROVIETNAM GAS）：寻求 1 月 6 日交付的 320-340 万百万英热单位现货液化天然气（LNG）货物。</div></div></article><article class="item" data-search="美团旗下 ai 助手“小美”全新上线
 12 月 21 日消息，美团全新“小美”正式上线，作为美团基于 personal agent（个人智能体）架构打造的 a 助手，全新小美具备持续记忆、情景感知与跨时间执行能力，与美团覆盖全国的实体门店信息及生活服务履约网络深度结合，帮助用户处理日常饮食、采买、出行与生活安排。"><div class="time">10:34</div><div class="content"><div class="text" data-full="美团旗下 AI 助手“小美”全新上线
 12 月 21 日消息，美团全新“小美”正式上线，作为美团基于 Personal Agent（个人智能体）架构打造的 A 助手，全新小美具备持续记忆、情景感知与跨时间执行能力，与美团覆盖全国的实体门店信息及生活服务履约网络深度结合，帮助用户处理日常饮食、采买、出行与生活安排。" data-short="美团旗下 AI 助手“小美”全新上线
 12 月 21 日消息，美团全新“小美”正式上线，作为美团基于 Personal Agent（个人智能体）架构打造的 A 助手，全新小美具备持续记忆、情景感知与跨时间执行能力，与美团覆盖全国的实体门店信息及生活服务履约网络深度结合，帮助用户处理日常饮食、采买、出行与生活安排。">美团旗下 AI 助手“小美”全新上线
@@ -627,39 +767,11 @@ SpaceX 推迟了周日星舰火箭的发射尝试，将这款飞行器的第 16 
 哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥 20 日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成 8 人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成 5 人受伤。（新华社）"><div class="time">04:57</div><div class="content"><div class="text" data-full="哥伦比亚中西部发生武装袭击致 8 死 5 伤
 哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥 20 日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成 8 人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成 5 人受伤。（新华社）" data-short="哥伦比亚中西部发生武装袭击致 8 死 5 伤
 哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥 20 日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成 8 人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成 5 人受伤。（新华社）">哥伦比亚中西部发生武装袭击致 8 死 5 伤
-哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥 20 日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成 8 人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成 5 人受伤。（新华社）</div></div></article><article class="item" data-search="spacex 最早可能于（当地时间）周一再次尝试。"><div class="time">04:56</div><div class="content"><div class="text" data-full="SpaceX 最早可能于（当地时间）周一再次尝试。" data-short="SpaceX 最早可能于（当地时间）周一再次尝试。">SpaceX 最早可能于（当地时间）周一再次尝试。</div></div></article><article class="item" data-search="spacex：因恶劣天气推迟从德克萨斯州进行的第 16 次星舰发射。"><div class="time">04:56</div><div class="content"><div class="text" data-full="SpaceX：因恶劣天气推迟从德克萨斯州进行的第 16 次星舰发射。" data-short="SpaceX：因恶劣天气推迟从德克萨斯州进行的第 16 次星舰发射。">SpaceX：因恶劣天气推迟从德克萨斯州进行的第 16 次星舰发射。</div></div></article><article class="item" data-search="spacex 推迟星舰火箭发射尝试。"><div class="time">04:55</div><div class="content"><div class="text" data-full="SpaceX 推迟星舰火箭发射尝试。" data-short="SpaceX 推迟星舰火箭发射尝试。">SpaceX 推迟星舰火箭发射尝试。</div></div></article><article class="item" data-search="太空出差也要仪式感拉满！朱杨柱连续在轨突破 200 天
-神舟二十四号乘组指令长汤洪波，航天员武毅、朱杨柱在轨工作生活已近四周，目前在轨工作进展顺利。朱杨柱连续在轨时长突破 200 天，队友们在核心舱内与他一起庆祝。（央视新闻）"><div class="time">04:51</div><div class="content"><div class="text" data-full="太空出差也要仪式感拉满！朱杨柱连续在轨突破 200 天
-神舟二十四号乘组指令长汤洪波，航天员武毅、朱杨柱在轨工作生活已近四周，目前在轨工作进展顺利。朱杨柱连续在轨时长突破 200 天，队友们在核心舱内与他一起庆祝。（央视新闻）" data-short="太空出差也要仪式感拉满！朱杨柱连续在轨突破 200 天
-神舟二十四号乘组指令长汤洪波，航天员武毅、朱杨柱在轨工作生活已近四周，目前在轨工作进展顺利。朱杨柱连续在轨时长突破 200 天，队友们在核心舱内与他一起庆祝。（央视新闻）">太空出差也要仪式感拉满！朱杨柱连续在轨突破 200 天
-神舟二十四号乘组指令长汤洪波，航天员武毅、朱杨柱在轨工作生活已近四周，目前在轨工作进展顺利。朱杨柱连续在轨时长突破 200 天，队友们在核心舱内与他一起庆祝。（央视新闻）</div></div></article><article class="item" data-search="哥伦比亚中西部发生武装袭击致 8 死 5 伤。"><div class="time">04:50</div><div class="content"><div class="text" data-full="哥伦比亚中西部发生武装袭击致 8 死 5 伤。" data-short="哥伦比亚中西部发生武装袭击致 8 死 5 伤。">哥伦比亚中西部发生武装袭击致 8 死 5 伤。</div></div></article><article class="item" data-search="沙特民防部门表示，吉赞的危险已经解除。"><div class="time">04:50</div><div class="content"><div class="text" data-full="沙特民防部门表示，吉赞的危险已经解除。" data-short="沙特民防部门表示，吉赞的危险已经解除。">沙特民防部门表示，吉赞的危险已经解除。</div></div></article><article class="item" data-search="国产 gpu 开启具身智能训练验证 性能与商业化迎来关键考验
-国产 gpu 企业正在加速推进具身智能生态适配。近日，天数智芯宣布完成对具身智能大规模强化学习框架 rlinf 的适配，相关代码正式合入 rlinf 官方主线。在此基础上，公司完成视觉语言动作模型π0.5 的两阶段训练验证，单台多卡服务器连续 2 万步监督微调零中断。"><div class="time">04:49</div><div class="content"><div class="text" data-full="国产 GPU 开启具身智能训练验证 性能与商业化迎来关键考验
-国产 GPU 企业正在加速推进具身智能生态适配。近日，天数智芯宣布完成对具身智能大规模强化学习框架 RLinf 的适配，相关代码正式合入 RLinf 官方主线。在此基础上，公司完成视觉语言动作模型π0.5 的两阶段训练验证，单台多卡服务器连续 2 万步监督微调零中断。" data-short="国产 GPU 开启具身智能训练验证 性能与商业化迎来关键考验
-国产 GPU 企业正在加速推进具身智能生态适配。近日，天数智芯宣布完成对具身智能大规模强化学习框架 RLinf 的适配，相关代码正式合入 RLinf 官方主线。在此基础上，公司完成视觉语言动作模型π0.5 的两阶段训练验证，单台多卡服务器连续 2 万步监督微调零中断。">国产 GPU 开启具身智能训练验证 性能与商业化迎来关键考验
-国产 GPU 企业正在加速推进具身智能生态适配。近日，天数智芯宣布完成对具身智能大规模强化学习框架 RLinf 的适配，相关代码正式合入 RLinf 官方主线。在此基础上，公司完成视觉语言动作模型π0.5 的两阶段训练验证，单台多卡服务器连续 2 万步监督微调零中断。</div></div></article><article class="item" data-search="伊朗总统与阿塞拜疆总统强调加强双边关系，并对分裂性举动保持警惕。"><div class="time">04:48</div><div class="content"><div class="text" data-full="伊朗总统与阿塞拜疆总统强调加强双边关系，并对分裂性举动保持警惕。" data-short="伊朗总统与阿塞拜疆总统强调加强双边关系，并对分裂性举动保持警惕。">伊朗总统与阿塞拜疆总统强调加强双边关系，并对分裂性举动保持警惕。</div></div></article><article class="item" data-search="沙特民防部门发布贾赞省潜在危险警报。"><div class="time">04:44</div><div class="content"><div class="text" data-full="沙特民防部门发布贾赞省潜在危险警报。" data-short="沙特民防部门发布贾赞省潜在危险警报。">沙特民防部门发布贾赞省潜在危险警报。</div></div></article><article class="item" data-search="沙特民防部门发布吉赞省潜在危险警报。"><div class="time">04:44</div><div class="content"><div class="text" data-full="沙特民防部门发布吉赞省潜在危险警报。" data-short="沙特民防部门发布吉赞省潜在危险警报。">沙特民防部门发布吉赞省潜在危险警报。</div></div></article><article class="item" data-search="星舰即将进行 16 次试飞，目标实现两级火箭同时回收
-金十数据 12 月 21 日讯，spacex(spcx.o)正准备于美国中部时间下午 3:10（北京时间 5:10）左右，在得克州星际基地开展第 16 次星舰试飞。spacex 将在此次试飞中再次尝试同时回收星舰上面级和超重型助推器。如果成功，这将是 spacex 首次在同一次飞行任务中实现火箭两级同时回收。而在 36 天前的第 15 次试飞中，公司首次成功回收星舰上级飞船。当时，星舰上级飞船绕地球飞行 14 圈后返回星际基地，并利用 spacex 发射塔上的“机甲”（mechazilla）机械臂（又称“筷子”）完成捕获。不过，spacex 未能在第 15 次试飞中回收超重型助推器，而是将其引导至墨西哥湾海上溅落。助推器在触及水面前启动飞行终止系统，随后发生爆炸。"><div class="time">04:41</div><div class="content"><div class="text" data-full="星舰即将进行 16 次试飞，目标实现两级火箭同时回收
-金十数据 12 月 21 日讯，SpaceX(SPCX.O)正准备于美国中部时间下午 3:10（北京时间 5:10）左右，在得克州星际基地开展第 16 次星舰试飞。SpaceX 将在此次试飞中再次尝试同时回收星舰上面级和超重型助推器。如果成功，这将是 SpaceX 首次在同一次飞行任务中实现火箭两级同时回收。而在 36 天前的第 15 次试飞中，公司首次成功回收星舰上级飞船。当时，星舰上级飞船绕地球飞行 14 圈后返回星际基地，并利用 SpaceX 发射塔上的“机甲”（Mechazilla）机械臂（又称“筷子”）完成捕获。不过，SpaceX 未能在第 15 次试飞中回收超重型助推器，而是将其引导至墨西哥湾海上溅落。助推器在触及水面前启动飞行终止系统，随后发生爆炸。" data-short="星舰即将进行 16 次试飞，目标实现两级火箭同时回收
-金十数据 12 月 21 日讯，SpaceX(SPCX.O)正准备于美国中部时间下午 3:10（北京时间 5:10）左右，在得克州星际基地开展第 16 次星舰试飞。SpaceX 将在此次试飞中再次尝试同时回收星舰上面级和超重型助推器。如果成功，这将是 SpaceX 首次在同一次飞行任务中实现火箭两级同时回...">星舰即将进行 16 次试飞，目标实现两级火箭同时回收
-金十数据 12 月 21 日讯，SpaceX(SPCX.O)正准备于美国中部时间下午 3:10（北京时间 5:10）左右，在得克州星际基地开展第 16 次星舰试飞。SpaceX 将在此次试飞中再次尝试同时回收星舰上面级和超重型助推器。如果成功，这将是 SpaceX 首次在同一次飞行任务中实现火箭两级同时回...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="spacex：随星舰 42 返回的几台猛禽发动机已在麦格雷戈试验场再次点火，以收集有关重复使用的数据。"><div class="time">04:41</div><div class="content"><div class="text" data-full="SpaceX：随星舰 42 返回的几台猛禽发动机已在麦格雷戈试验场再次点火，以收集有关重复使用的数据。" data-short="SpaceX：随星舰 42 返回的几台猛禽发动机已在麦格雷戈试验场再次点火，以收集有关重复使用的数据。">SpaceX：随星舰 42 返回的几台猛禽发动机已在麦格雷戈试验场再次点火，以收集有关重复使用的数据。</div></div></article><article class="item" data-search="马斯克回应阿克曼：清理主信息流换阅读体验是值得的
-比尔·阿克曼问马斯克，为什么 x 不再在回复、转发和点赞旁边显示帖子的浏览量。马斯克回应称，点进帖子仍可看到浏览量；如果用户不喜欢这一点，就更不会喜欢他接下来把所有互动指标从主信息流中移除的做法。他认为减少主信息流中的像素干扰是值得的。"><div class="time">04:36</div><div class="content"><div class="text" data-full="马斯克回应阿克曼：清理主信息流换阅读体验是值得的
-比尔·阿克曼问马斯克，为什么 X 不再在回复、转发和点赞旁边显示帖子的浏览量。马斯克回应称，点进帖子仍可看到浏览量；如果用户不喜欢这一点，就更不会喜欢他接下来把所有互动指标从主信息流中移除的做法。他认为减少主信息流中的像素干扰是值得的。" data-short="马斯克回应阿克曼：清理主信息流换阅读体验是值得的
-比尔·阿克曼问马斯克，为什么 X 不再在回复、转发和点赞旁边显示帖子的浏览量。马斯克回应称，点进帖子仍可看到浏览量；如果用户不喜欢这一点，就更不会喜欢他接下来把所有互动指标从主信息流中移除的做法。他认为减少主信息流中的像素干扰是值得的。">马斯克回应阿克曼：清理主信息流换阅读体验是值得的
-比尔·阿克曼问马斯克，为什么 X 不再在回复、转发和点赞旁边显示帖子的浏览量。马斯克回应称，点进帖子仍可看到浏览量；如果用户不喜欢这一点，就更不会喜欢他接下来把所有互动指标从主信息流中移除的做法。他认为减少主信息流中的像素干扰是值得的。</div></div></article><article class="item" data-search="债市聚焦 1 月通胀与就业数据，美债面临新一轮考验
-金十数据 12 月 21 日讯，美债市场正将目光投向年末假期之后的通胀和就业数据，以判断 10 年期美债收益率能否维持在 5%左右。这一水平距离数十年来的高位已不远。交易员认为，美联储在 1 月下旬的议息会议上加息的可能性不低，因为官员始终未能将通胀率降至 2%的目标。通胀前景仍是市场关注焦点。美国失业率已降至 4%，为 2025 年初以来最低水平，同时消费者信心持续回升，表明今年推动美债收益率走高的通胀压力依然存在。摩根大通资管投资组合经理普里娅·米斯拉表示：“明年初，通胀数据将成为最重要的指标，因为它将反映美联储未来可能进一步加息的幅度。”她指出，债券市场的一个关键问题在于“金融环境与美联储货币政策之间的相互作用”。米斯拉表示，摩根大通资管倾向于持有美国国债，因为“久期资产正在发挥对冲风险资产的作用，而且市场已经计入 2027 年两次加息的预期”。"><div class="time">04:35</div><div class="content"><div class="text" data-full="债市聚焦 1 月通胀与就业数据，美债面临新一轮考验
-金十数据 12 月 21 日讯，美债市场正将目光投向年末假期之后的通胀和就业数据，以判断 10 年期美债收益率能否维持在 5%左右。这一水平距离数十年来的高位已不远。交易员认为，美联储在 1 月下旬的议息会议上加息的可能性不低，因为官员始终未能将通胀率降至 2%的目标。通胀前景仍是市场关注焦点。美国失业率已降至 4%，为 2025 年初以来最低水平，同时消费者信心持续回升，表明今年推动美债收益率走高的通胀压力依然存在。摩根大通资管投资组合经理普里娅·米斯拉表示：“明年初，通胀数据将成为最重要的指标，因为它将反映美联储未来可能进一步加息的幅度。”她指出，债券市场的一个关键问题在于“金融环境与美联储货币政策之间的相互作用”。米斯拉表示，摩根大通资管倾向于持有美国国债，因为“久期资产正在发挥对冲风险资产的作用，而且市场已经计入 2027 年两次加息的预期”。" data-short="债市聚焦 1 月通胀与就业数据，美债面临新一轮考验
-金十数据 12 月 21 日讯，美债市场正将目光投向年末假期之后的通胀和就业数据，以判断 10 年期美债收益率能否维持在 5%左右。这一水平距离数十年来的高位已不远。交易员认为，美联储在 1 月下旬的议息会议上加息的可能性不低，因为官员始终未能将通胀率降至 2%的目标。通胀前景仍是市场关注焦点。美国失业率已...">债市聚焦 1 月通胀与就业数据，美债面临新一轮考验
-金十数据 12 月 21 日讯，美债市场正将目光投向年末假期之后的通胀和就业数据，以判断 10 年期美债收益率能否维持在 5%左右。这一水平距离数十年来的高位已不远。交易员认为，美联储在 1 月下旬的议息会议上加息的可能性不低，因为官员始终未能将通胀率降至 2%的目标。通胀前景仍是市场关注焦点。美国失业率已...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="spacex 发布星舰第 16 次试飞直播。"><div class="time">04:30</div><div class="content"><div class="text" data-full="SpaceX 发布星舰第 16 次试飞直播。" data-short="SpaceX 发布星舰第 16 次试飞直播。">SpaceX 发布星舰第 16 次试飞直播。</div></div></article><article class="item" data-search="美参议院通过两党医疗法案，延长医疗项目资金至 2027 年
-金十数据 12 月 21 日讯，据华盛顿邮报报道，美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年，同时实施其他改革。参议院财政委员会主席、爱达荷州共和党参议员 mike crapo 表示，医疗法案将使患者更容易获得治疗，并称相关改革符合常识，能够解决美国医疗体系长期存在的问题。"><div class="time">04:24</div><div class="content"><div class="text" data-full="美参议院通过两党医疗法案，延长医疗项目资金至 2027 年
-金十数据 12 月 21 日讯，据华盛顿邮报报道，美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年，同时实施其他改革。参议院财政委员会主席、爱达荷州共和党参议员 Mike Crapo 表示，医疗法案将使患者更容易获得治疗，并称相关改革符合常识，能够解决美国医疗体系长期存在的问题。" data-short="美参议院通过两党医疗法案，延长医疗项目资金至 2027 年
-金十数据 12 月 21 日讯，据华盛顿邮报报道，美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年，同时实施其他改革。参议院财政委员会主席、爱达荷州共和党参议员 Mike Crap...">美参议院通过两党医疗法案，延长医疗项目资金至 2027 年
-金十数据 12 月 21 日讯，据华盛顿邮报报道，美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年，同时实施其他改革。参议院财政委员会主席、爱达荷州共和党参议员 Mike Crap...</div><button class="toggle">展开全文</button></div></article><article class="item" data-search="美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年。"><div class="time">04:19</div><div class="content"><div class="text" data-full="美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年。" data-short="美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年。">美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至 2027 年。</div></div></article><article class="item" data-search="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-金十数据 12 月 21 日讯，当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。"><div class="time">04:19</div><div class="content"><div class="text" data-full="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-金十数据 12 月 21 日讯，当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。" data-short="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-金十数据 12 月 21 日讯，当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。">以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-金十数据 12 月 21 日讯，当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。</div></div></article><article class="item" data-search="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。（央视新闻）"><div class="time">04:18</div><div class="content"><div class="text" data-full="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。（央视新闻）" data-short="以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。（央视新闻）">以防长：若 90 天内哈马斯未能解除武装 以方将自行采取行动
-当地时间 20 日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在 90 天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。（央视新闻）</div></div></article><article class="item" data-search="欧洲之星：（就数据安全事件）已立即采取行动以控制该事件。"><div class="time">04:14</div><div class="content"><div class="text" data-full="欧洲之星：（就数据安全事件）已立即采取行动以控制该事件。" data-short="欧洲之星：（就数据安全事件）已立即采取行动以控制该事件。">欧洲之星：（就数据安全事件）已立即采取行动以控制该事件。</div></div></article><article class="item" data-search="欧洲之星就数据安全事件发表声明：没有客户支付、护照或密码信息遭到泄露。"><div class="time">04:14</div><div class="content"><div class="text" data-full="欧洲之星就数据安全事件发表声明：没有客户支付、护照或密码信息遭到泄露。" data-short="欧洲之星就数据安全事件发表声明：没有客户支付、护照或密码信息遭到泄露。">欧洲之星就数据安全事件发表声明：没有客户支付、护照或密码信息遭到泄露。</div></div></article></div></section></div> <div id="vipTopic" style="display:none;"> <section class="date-group"> <h2 class="date-title">12月21日 · VIP</h2> <div class="feed"> <article class="item" data-search="【盘中宝】全球ai产业高速发展，该领域已成为头部厂商战略布局的核心赛道未来行业市场规模或超300亿，这家企业具备全链路能力
+哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥 20 日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成 8 人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成 5 人受伤。（新华社）</div></div></article><article class="item" data-search="spacex 最早可能于（当地时间）周一再次尝试。"><div class="time">04:56</div><div class="content"><div class="text" data-full="SpaceX 最早可能于（当地时间）周一再次尝试。" data-short="SpaceX 最早可能于（当地时间）周一再次尝试。">SpaceX 最早可能于（当地时间）周一再次尝试。</div></div></article></div></section></div> <div id="vipTopic" style="display:none;"> <section class="date-group"> <h2 class="date-title">12月21日 · VIP</h2> <div class="feed"> <article class="item" data-search="【风口研报·公司】基于cpu+dsp+npu架构研发端侧ai芯片，这家公司第一代存内计算芯片快速起量，第二代soc已进入流片阶段、有望于2027年实现首批客户导入
+
+#炬芯科技"> <div class="time">10:58</div> <div class="content"> <div class="text">【风口研报·公司】基于CPU+DSP+NPU架构研发端侧AI芯片，这家公司第一代存内计算芯片快速起量，第二代SOC已进入流片阶段、有望于2027年实现首批客户导入
+
+#炬芯科技</div> <div style="margin-top:8px;font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap;"> <span>文本帖</span> </div> </div> </article><article class="item" data-search="【盘中宝】全球ai产业高速发展，该领域已成为头部厂商战略布局的核心赛道未来行业市场规模或超300亿，这家企业具备全链路能力
 
 #天融信
 #移远通信"> <div class="time">10:21</div> <div class="content"> <div class="text">【盘中宝】全球AI产业高速发展，该领域已成为头部厂商战略布局的核心赛道未来行业市场规模或超300亿，这家企业具备全链路能力
