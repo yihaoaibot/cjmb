@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3718034",
+    "datetime": "2026-12-22T19:31:22+00:00",
+    "views": "19",
+    "text": "WTI 原油期货结算价为每桶 84.34 美元，上涨 2.67 美元，涨幅 3.27%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718034"
+  },
+  {
     "post": "Financial_Express/3718033",
     "datetime": "2026-12-22T19:31:02+00:00",
-    "views": "3",
+    "views": "24",
     "text": "美国原油期货结算价为每桶 84.34 美元，上涨 2.67 美元，涨幅 3.27%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3718032",
     "datetime": "2026-12-22T19:30:02+00:00",
-    "views": "16",
+    "views": "27",
     "text": "OpenAI：事后看来，对代理集群实验的临时限制可能比严格必要的更为保守。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3718031",
     "datetime": "2026-12-22T19:29:42+00:00",
-    "views": "22",
+    "views": "31",
     "text": "“大空头”迈克尔·伯里：也新建了 Medley 头寸。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3718030",
     "datetime": "2026-12-22T19:29:22+00:00",
-    "views": "26",
+    "views": "34",
     "text": "“大空头”迈克尔·伯里：Birkenstock 目前已成为我的重仓股之一。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3718029",
     "datetime": "2026-12-22T19:28:22+00:00",
-    "views": "29",
+    "views": "37",
     "text": "OpenAI：于 10 月 20 日恢复代理集群实验，初始限制为 64 个并发代理，10 月 28 日提升至 2048 个代理。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3718028",
     "datetime": "2026-12-22T19:28:02+00:00",
-    "views": "34",
+    "views": "40",
     "text": "西方石油公司成交量激增，股价最新上涨 3.0%。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3718027",
     "datetime": "2026-12-22T19:27:42+00:00",
-    "views": "36",
+    "views": "42",
     "text": "“大空头”迈克尔·伯里：已对 Azoom 和 Integral Group 建立新头寸。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3718026",
     "datetime": "2026-12-22T19:25:42+00:00",
-    "views": "50",
+    "views": "55",
     "text": "OpenAI 发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3718025",
     "datetime": "2026-12-22T19:25:03+00:00",
-    "views": "53",
+    "views": "58",
     "text": "OpenAI：自 9 月 10 日至 10 月 20 日，因等待安全案例审批，暂停了代理集群实验近六周。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +92,7 @@
   {
     "post": "Financial_Express/3718024",
     "datetime": "2026-12-22T19:25:02+00:00",
-    "views": "53",
+    "views": "58",
     "text": "OpenAI：从 9 月到 11 月，我们在主线前沿强化学习及后期训练运行中，至少记录了 41 次模型输出暂停。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +101,7 @@
   {
     "post": "Financial_Express/3718023",
     "datetime": "2026-12-22T19:24:42+00:00",
-    "views": "57",
+    "views": "62",
     "text": "OpenAI： 如今公司每一项涉及推理的研究任务，都必须配有获批的安全论证报告。该报告以证据为依据，说明我们如何管控新工作负载与新能力带来的风险。本次更新介绍了我们流程的变化，同时附上一份最新前沿强化学习训练中经过脱敏处理的安全论证案例。 我们公开这些内容，旨在发起讨论，推动各方共同迭代，形成通用的最佳实践与技术防护手段。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +110,7 @@
   {
     "post": "Financial_Express/3718022",
     "datetime": "2026-12-22T19:24:02+00:00",
-    "views": "61",
+    "views": "65",
     "text": "特朗普：（谈及与以色列总理的会面））我对这次会面感觉良好，气氛很好。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3718021",
     "datetime": "2026-12-22T19:23:22+00:00",
-    "views": "65",
+    "views": "69",
     "text": "OpenAI 要求所有研究推理任务均提交安全评估方案。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +128,7 @@
   {
     "post": "Financial_Express/3718019",
     "datetime": "2026-12-22T19:22:22+00:00",
-    "views": "67",
+    "views": "69",
     "text": "OpenAI 发布关于安全案件处理方式的更新。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +137,7 @@
   {
     "post": "Financial_Express/3718018",
     "datetime": "2026-12-22T19:21:02+00:00",
-    "views": "69",
+    "views": "71",
     "text": "智利参议院批准胡安·安德烈斯·丰泰内出任智利央行理事会成员。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +146,7 @@
   {
     "post": "Financial_Express/3718017",
     "datetime": "2026-12-22T19:18:23+00:00",
-    "views": "84",
+    "views": "86",
     "text": "丹东早茬草莓价格大跳水 种植户开始转种蓝莓\n2024 年和 2025 年当地新增温室大棚面积都在 4000 亩左右，2026 年预计新增面积将有所减少。玖玖草莓农场总经理徐岗介绍，目前蓝莓占 60%左右、草莓占 40%左右，企业主力已转向蓝莓。东港主栽品种红颜已种植 20 多年，当地至今仍没有出现能够真正代替红颜的新主栽品种。（央视财经）",
     "media_only": false,
     "image_url": null,
@@ -146,7 +155,7 @@
   {
     "post": "Financial_Express/3718016",
     "datetime": "2026-12-22T19:18:22+00:00",
-    "views": "79",
+    "views": "81",
     "text": "OpenAI 为 ChatGPT 新增金融服务能力\nOpenAI 表示，已为 ChatGPT 更新扩充分析工具与金融数据，面向金融机构开放。该公司称，GPT‑6.3 Astra 的金融推理能力提升，可梳理金融文件、财报电话会议纪要。OpenAI 新增两套金融数据集，包含市场一致预期、非上市公司档案等信息。本次更新面向银行、资管机构与投资公司，现有企业客户可申请开通。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +164,7 @@
   {
     "post": "Financial_Express/3718015",
     "datetime": "2026-12-22T19:17:22+00:00",
-    "views": "78",
+    "views": "79",
     "text": "智利参议院批准胡安·安德烈斯·丰泰内出任智利央行董事会成员。",
     "media_only": false,
     "image_url": null,
@@ -41794,32 +41803,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3713193"
-  },
-  {
-    "post": "Financial_Express/3713191",
-    "datetime": "2026-12-20T19:31:42+00:00",
-    "views": "124",
-    "text": "比尔·阿克曼：为何不将政府持有的房利美和房地美部分股份划入“特朗普账户”，让下一代在为首套房储蓄时能占得先机？假设这些公司将于第一季度上市，我们估计将创造超过 4000 亿美元的股价价值。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3713191"
-  },
-  {
-    "post": "Financial_Express/3713192",
-    "datetime": "2026-12-20T19:31:42+00:00",
-    "views": "127",
-    "text": "比尔·阿克曼：我们需要让年轻人能够负担得起购房，因为这有助于稳定社会、促进家庭形成，并提供一种投资资产，帮助人们在退休时积累更多储蓄。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3713192"
-  },
-  {
-    "post": "Financial_Express/3713190",
-    "datetime": "2026-12-20T19:31:22+00:00",
-    "views": "123",
-    "text": "Scale AI 的一项新基准测试显示，Anthropic、谷歌和 Meta 的模型在诚实性、记忆力和社交线索方面表现不佳，即便是表现最好的模型也仅解决了 51.8%的日常通用任务。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3713190"
   }
 ]
