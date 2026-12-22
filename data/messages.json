@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3718033",
+    "datetime": "2026-12-22T19:31:02+00:00",
+    "views": "3",
+    "text": "美国原油期货结算价为每桶 84.34 美元，上涨 2.67 美元，涨幅 3.27%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718033"
+  },
+  {
+    "post": "Financial_Express/3718032",
+    "datetime": "2026-12-22T19:30:02+00:00",
+    "views": "16",
+    "text": "OpenAI：事后看来，对代理集群实验的临时限制可能比严格必要的更为保守。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718032"
+  },
+  {
+    "post": "Financial_Express/3718031",
+    "datetime": "2026-12-22T19:29:42+00:00",
+    "views": "22",
+    "text": "“大空头”迈克尔·伯里：也新建了 Medley 头寸。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718031"
+  },
+  {
+    "post": "Financial_Express/3718030",
+    "datetime": "2026-12-22T19:29:22+00:00",
+    "views": "26",
+    "text": "“大空头”迈克尔·伯里：Birkenstock 目前已成为我的重仓股之一。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718030"
+  },
+  {
     "post": "Financial_Express/3718029",
     "datetime": "2026-12-22T19:28:22+00:00",
-    "views": "1",
+    "views": "29",
     "text": "OpenAI：于 10 月 20 日恢复代理集群实验，初始限制为 64 个并发代理，10 月 28 日提升至 2048 个代理。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3718028",
     "datetime": "2026-12-22T19:28:02+00:00",
-    "views": "13",
+    "views": "34",
     "text": "西方石油公司成交量激增，股价最新上涨 3.0%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3718027",
     "datetime": "2026-12-22T19:27:42+00:00",
-    "views": "18",
+    "views": "36",
     "text": "“大空头”迈克尔·伯里：已对 Azoom 和 Integral Group 建立新头寸。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3718026",
     "datetime": "2026-12-22T19:25:42+00:00",
-    "views": "36",
+    "views": "50",
     "text": "OpenAI 发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3718025",
     "datetime": "2026-12-22T19:25:03+00:00",
-    "views": "40",
+    "views": "53",
     "text": "OpenAI：自 9 月 10 日至 10 月 20 日，因等待安全案例审批，暂停了代理集群实验近六周。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3718024",
     "datetime": "2026-12-22T19:25:02+00:00",
-    "views": "40",
+    "views": "53",
     "text": "OpenAI：从 9 月到 11 月，我们在主线前沿强化学习及后期训练运行中，至少记录了 41 次模型输出暂停。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3718023",
     "datetime": "2026-12-22T19:24:42+00:00",
-    "views": "45",
+    "views": "57",
     "text": "OpenAI： 如今公司每一项涉及推理的研究任务，都必须配有获批的安全论证报告。该报告以证据为依据，说明我们如何管控新工作负载与新能力带来的风险。本次更新介绍了我们流程的变化，同时附上一份最新前沿强化学习训练中经过脱敏处理的安全论证案例。 我们公开这些内容，旨在发起讨论，推动各方共同迭代，形成通用的最佳实践与技术防护手段。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3718022",
     "datetime": "2026-12-22T19:24:02+00:00",
-    "views": "51",
+    "views": "61",
     "text": "特朗普：（谈及与以色列总理的会面））我对这次会面感觉良好，气氛很好。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3718021",
     "datetime": "2026-12-22T19:23:22+00:00",
-    "views": "57",
+    "views": "65",
     "text": "OpenAI 要求所有研究推理任务均提交安全评估方案。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3718019",
     "datetime": "2026-12-22T19:22:22+00:00",
-    "views": "60",
+    "views": "67",
     "text": "OpenAI 发布关于安全案件处理方式的更新。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3718018",
     "datetime": "2026-12-22T19:21:02+00:00",
-    "views": "62",
+    "views": "69",
     "text": "智利参议院批准胡安·安德烈斯·丰泰内出任智利央行理事会成员。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3718017",
     "datetime": "2026-12-22T19:18:23+00:00",
-    "views": "81",
+    "views": "84",
     "text": "丹东早茬草莓价格大跳水 种植户开始转种蓝莓\n2024 年和 2025 年当地新增温室大棚面积都在 4000 亩左右，2026 年预计新增面积将有所减少。玖玖草莓农场总经理徐岗介绍，目前蓝莓占 60%左右、草莓占 40%左右，企业主力已转向蓝莓。东港主栽品种红颜已种植 20 多年，当地至今仍没有出现能够真正代替红颜的新主栽品种。（央视财经）",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3718016",
     "datetime": "2026-12-22T19:18:22+00:00",
-    "views": "76",
+    "views": "79",
     "text": "OpenAI 为 ChatGPT 新增金融服务能力\nOpenAI 表示，已为 ChatGPT 更新扩充分析工具与金融数据，面向金融机构开放。该公司称，GPT‑6.3 Astra 的金融推理能力提升，可梳理金融文件、财报电话会议纪要。OpenAI 新增两套金融数据集，包含市场一致预期、非上市公司档案等信息。本次更新面向银行、资管机构与投资公司，现有企业客户可申请开通。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3718015",
     "datetime": "2026-12-22T19:17:22+00:00",
-    "views": "75",
+    "views": "78",
     "text": "智利参议院批准胡安·安德烈斯·丰泰内出任智利央行董事会成员。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +164,7 @@
   {
     "post": "Financial_Express/3718014",
     "datetime": "2026-12-22T19:14:22+00:00",
-    "views": "85",
+    "views": "87",
     "text": "加拿大国家铁路公司：仍致力于与加拿大卡车司机工会铁路会议进行集体谈判。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +173,7 @@
   {
     "post": "Financial_Express/3718013",
     "datetime": "2026-12-22T19:14:02+00:00",
-    "views": "88",
+    "views": "89",
     "text": "美国食品药品监督管理局正在评估 SharkNinja 一款 LED 美容面罩相关的安全隐患。",
     "media_only": false,
     "image_url": null,
@@ -41785,23 +41821,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3713190"
-  },
-  {
-    "post": "Financial_Express/3713189",
-    "datetime": "2026-12-20T19:29:43+00:00",
-    "views": "122",
-    "text": "以色列国防军：由于纵火和暴力事件，数名巴勒斯坦人受伤，已被送往医院接受治疗。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3713189"
-  },
-  {
-    "post": "Financial_Express/3713188",
-    "datetime": "2026-12-20T19:29:42+00:00",
-    "views": "118",
-    "text": "以色列国防军：不久前，接到报告称吉瓦特·罗嫩附近地区发生一起纵火袭击事件，随后布林地区又发生多起纵火袭击。接到报告后，以色列国防军、以色列安全局和边境警察部队被派往该地区。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3713188"
   }
 ]
