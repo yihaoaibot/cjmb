@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3716134",
+    "datetime": "2026-12-22T03:29:22+00:00",
+    "views": "9",
+    "text": "中证 500ETF 嘉实大幅放量\n中证 500ETF 嘉实（159922）近 5 分钟成交额 11.58 亿元，较昨日全天放量超 200%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3716134"
+  },
+  {
     "post": "Financial_Express/3716133",
     "datetime": "2026-12-22T03:28:22+00:00",
-    "views": "11",
+    "views": "50",
     "text": "大摩：博通 Jalapeno 芯片出现正面迹象，维持“增持”评级\n摩根士丹利发表报告指，博通用于人工智能推理的客制化 ASIC Jalapeno 开始出现正面迹象，维持“增持”评级，目标价 470 美元。该行一般对未经验证的新产品放量持审慎态度，包括仍未获验证的 Jalapeno；惟随着明年年底放量临近，近期已见多项证明点，包括多家机构对架构的详细技术拆解，以及 Semianalysis 推理基准测试显示，在低延迟 tokens per watt 方面，每瓦效能较 Rubin 高 17 倍。该行认为，在更广泛效能数据出台前，仍难以全面评估有关基准，惟至少显示在部分工作负载上功能强劲；业界反馈仍指英伟达的 Rubin 在广泛人工智能工作负载上表现最佳，ASIC 则针对其中一部分优化。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3716132",
     "datetime": "2026-12-22T03:27:02+00:00",
-    "views": "48",
+    "views": "53",
     "text": "网络安全板块震荡走弱，证通电子触及跌停\n网络安全板块震荡走弱，证通电子触及跌停，格尔软件、电科数字、二六三、华胜天成此前跌停，奇安信-U 跌超 10%，山石网科、华是科技、安博通、旋极信息、盛邦安全等跟跌。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3716131",
     "datetime": "2026-12-22T03:26:42+00:00",
-    "views": "49",
+    "views": "54",
     "text": "创业板 ETF 上午尾盘放量\n创业板 ETF 易方达（159915）、创业板 ETF 广发（159952）上午尾盘放量，近 5 分钟成交额分别为 7.69 亿元，4.61 亿元。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3716130",
     "datetime": "2026-12-22T03:25:42+00:00",
-    "views": "56",
+    "views": "91",
     "text": "机构：OpenAI 借 GPT-Ada 自主编写软件栈绕开英伟达“软件护城河” GB300 性能反超 Rubin\n金十数据 12 月 22 日讯，知名半导体分析机构 SemiAnalysis 最新披露，OpenAI 已利用其模型 GPT-Ada 以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的大部分“软件护城河”，使上一代 GB300 取得了比运行在英伟达官方软件栈上的 Rubin 更优的表现。其公布的 Kimi K3.1 Pro(2.8T)推理基准测试曲线显示，搭载 GPT-Ada 优化软件栈的 GB300 NVL72，在每美元总拥有成本产出 Token 数(Total Tokens per $1 TCO)上全面反超运行英伟达原生软件栈(Dynamo-LLM)的 Vera Rubin NVL72——在 500 至 600 tok/s/user 的交互速度区间，性能优势分别达到 1.98 倍和 2.10 倍(800+ 区间仍保持 1.23 倍优势)。SemiAnalysis 指出，如果下一代模型能够使用/goal 指令重写更优秀的软件栈，并将英伟达生态系统的功能“复制粘贴”到其他芯片生态中，英伟达长期依赖的“软件护城河”价值将受到质疑。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3716129",
     "datetime": "2026-12-22T03:25:22+00:00",
-    "views": "57",
+    "views": "61",
     "text": "Omdia：第三季度 Apple 在中国大陆地区 PC 出货量增长 77%\nApple 在 2026 年第三季度继续保持在中国大陆超小型台式机细分市场的领先地位，推动其 PC 出货量同比增长 77%，并跃居至第三位。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3716128",
     "datetime": "2026-12-22T03:24:02+00:00",
-    "views": "95",
+    "views": "97",
     "text": "机构：OpenAI 借 GPT-Ada 自主编写软件栈绕开英伟达“软件护城河” GB300 性能反超 Rubin\n知名半导体分析机构 SemiAnalysis 最新披露，OpenAI 已利用其模型 GPT-Ada 以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的大部分“软件护城河”，使上一代 GB300 取得了比运行在英伟达官方软件栈上的 Rubin 更优的表现。其公布的 Kimi K3.1 Pro(2.8T)推理基准测试曲线显示，搭载 GPT-Ada 优化软件栈的 GB300 NVL72，在每美元总拥有成本产出 Token 数(Total Tokens per $1 TCO)上全面反超运行英伟达原生软件栈(Dynamo-LLM)的 Vera Rubin NVL72——在 500 至 600 tok/s/user 的交互速度区间，性能优势分别达到 1.98 倍和 2.10 倍(800+ 区间仍保持 1.23 倍优势)。SemiAnalysis 指出，如果下一代模型能够使用/goal 指令重写更优秀的软件栈，并将英伟达生态系统的功能“复制粘贴”到其他芯片生态中，英伟达长期依赖的“软件护城河”价值将受到质疑。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3716127",
     "datetime": "2026-12-22T03:23:02+00:00",
-    "views": "92",
+    "views": "93",
     "text": "蔚来正与光谷洽谈新能源零部件制造基地项目\n金十数据 12 月 22 日讯，据中国光谷公众号消息，日前获悉，蔚来正在与光谷洽谈新能源零部件制造基地项目。这是继蔚来能源总部、蔚能之后，蔚来在光谷的又一次追投，双方合作正从能源服务向新能源产业链制造环节纵深推进。",
     "media_only": false,
     "image_url": null,
@@ -29176,14 +29185,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3712704"
-  },
-  {
-    "post": "Financial_Express/3712703",
-    "datetime": "2026-12-20T03:30:22+00:00",
-    "views": "130",
-    "text": "受降雪影响 安徽 29 条水上客运航线全部关停\n金十数据 12 月 20 日讯，从安徽省地方海事管理服务中心了解到，受降雪影响，安徽全省 29 条水路客运航线已于昨天全部关停，部分港口、船闸也临时关停。今天（12 月 20 日）降雪仍在持续，安徽省水路客运通航条件还不具备，目前还有 131 个港口，11 座船闸关停。安徽各地水运部门及时开展形势研判，加强预警叫应和信息推送，安排专人对客运航线、港口作业、船闸运行“关停撤转”情况进行抽查，并严格落实 24 小时值班值守。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712703"
   }
 ]
