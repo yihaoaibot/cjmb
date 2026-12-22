@@ -1,5 +1,32 @@
 [
   {
+    "post": "Financial_Express/3715952",
+    "datetime": "2026-12-22T01:28:02+00:00",
+    "views": "1",
+    "text": "韩国预计 2027 年 GDP 增长 3.9%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715952"
+  },
+  {
+    "post": "Financial_Express/3715951",
+    "datetime": "2026-12-22T01:27:42+00:00",
+    "views": "2",
+    "text": "ETF 开盘：能源 ETF 领涨 2.91%，黄金 ETF 领跌 1.42%\nETF 开盘涨跌不一，能源 ETF（159945）领涨 2.91%，溢价率为 2.84%，港股通汽车 ETF（526020）涨 1.51%，巴西 ETF（520870）涨 1.50%，黄金 ETF（159812）领跌 1.42%，中韩半导体 ETF（513310）跌 1.39%，黄金股 ETF（159562）跌 1.38%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715951"
+  },
+  {
+    "post": "Financial_Express/3715950",
+    "datetime": "2026-12-22T01:27:02+00:00",
+    "views": "2",
+    "text": "减速器板块高开，粤宏远 A 涨停\n减速器板块高开，粤宏远 A 涨停，丰立智能、长盈精密、英搏尔、纽泰格、高测股份跟涨。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3715950"
+  },
+  {
     "post": "Financial_Express/3715949",
     "datetime": "2026-12-22T01:26:03+00:00",
     "views": "2",
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3715946",
     "datetime": "2026-12-22T01:25:43+00:00",
-    "views": "2",
+    "views": "32",
     "text": "LG 电子扩大与谷歌汽车软件合作，将测试 3D 渲染及 Gemini 车载功能\n12 月 22 日，LG 电子宣布扩大与谷歌在汽车软件领域的战略合作，将谷歌汽车软件及服务整合至 LG 汽车平台，并测试 3D 渲染、谷歌 Gemini 应用等车载功能。双方合作涉及 Android Automotive OS（AAOS）、AAOS SDV 及内置谷歌服务的汽车平台。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3715947",
     "datetime": "2026-12-22T01:25:43+00:00",
-    "views": "2",
+    "views": "32",
     "text": "A 股三大股指开盘齐跌，上证指数跌 0.11%，深证成指跌 0.21%，创业板指跌 0.22%。",
     "media_only": false,
     "image_url": null,
@@ -39,7 +66,7 @@
     "post": "Financial_Express/3715945",
     "datetime": "2026-12-22T01:25:42+00:00",
     "views": "2",
-    "text": "A 股开盘，上证指数跌 0.11%，深证成指跌 0.21%，创业板指跌 0.22%。",
+    "text": "A 股开盘，上证指数跌 0.11%，深证成指跌 0.21%，创业板指跌 0.22%，减肥药板块涨幅居前。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3715945"
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3715941",
     "datetime": "2026-12-22T01:22:02+00:00",
-    "views": "32",
+    "views": "62",
     "text": "央行公开市场今日净回笼 1,490.0 亿元人民币。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3715938",
     "datetime": "2026-12-22T01:21:23+00:00",
-    "views": "33",
+    "views": "63",
     "text": "港股开盘，恒指开跌 0.08%，科指开跌 0.45%，理想汽车(02015.HK)涨 2.22%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3715939",
     "datetime": "2026-12-22T01:21:23+00:00",
-    "views": "33",
+    "views": "93",
     "text": "港股开盘：恒生指数跌 0.08%，恒生科技指数跌 0.45%\n京东集团-SW 跌 1.62%，阿里巴巴-W 跌 1.66%，ASMPT 跌 1.75%，MINIMAX-W 跌 3.07%，智谱跌 3.54%，农夫山泉跌 4.95%，迅策跌 5.42%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3715940",
     "datetime": "2026-12-22T01:21:23+00:00",
-    "views": "33",
+    "views": "93",
     "text": "央行进行 2,470 亿元人民币隔夜逆回购操作 操作利率 1.25%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3715937",
     "datetime": "2026-12-22T01:21:22+00:00",
-    "views": "33",
+    "views": "63",
     "text": "中国央行：今日开展 2470 亿元隔夜逆回购操作，投标量 2470 亿元，中标量 2470 亿元，操作利率为 1.25%，与此前持平。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3715936",
     "datetime": "2026-12-22T01:21:02+00:00",
-    "views": "33",
+    "views": "63",
     "text": "片山：预算必须推动向增长型经济的转型。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3715935",
     "datetime": "2026-12-22T01:20:42+00:00",
-    "views": "33",
+    "views": "63",
     "text": "片山：预算正处于促使工资增长与投资增加的临界点。",
     "media_only": false,
     "image_url": null,
@@ -28006,32 +28033,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3712650"
-  },
-  {
-    "post": "Financial_Express/3712649",
-    "datetime": "2026-12-20T01:27:42+00:00",
-    "views": "143",
-    "text": "智利勒令英美资源集团旗下铜矿停产 10 天\n金十数据 12 月 20 日讯， 英美资源集团旗下位于智利的 Los Bronces 铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产 10 天。智利环境监管机构 SMA 周六表示，位于圣地亚哥附近山区的 Los Bronces 铜矿最新发生的泄漏事故导致含有大量金属的酸性浸出液流入马波乔河的一条支流。英美资源将这些事故归咎于厄尔尼诺天气现象期间安第斯山脉积雪异常迅速地融化，给其防泄漏系统带来了压力。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712649"
-  },
-  {
-    "post": "Financial_Express/3712648",
-    "datetime": "2026-12-20T01:27:22+00:00",
-    "views": "142",
-    "text": "澳大利亚内政部：作为预防措施，在调查继续进行期间，该部门已将部分在线表格和门户网站下线。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712648"
-  },
-  {
-    "post": "Financial_Express/3712647",
-    "datetime": "2026-12-20T01:27:02+00:00",
-    "views": "140",
-    "text": "澳大利亚内政部：内政部正在应对一起影响有限数量非核心在线服务的网络事件。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3712647"
   }
 ]
