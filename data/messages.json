@@ -1,8 +1,44 @@
 [
   {
+    "post": "Financial_Express/3718041",
+    "datetime": "2026-12-22T19:36:22+00:00",
+    "views": "5",
+    "text": "特朗普：将敦促艾森科特与叙利亚新政府达成协议。我认为他是想的。比比（内塔尼亚胡）也算是想过，但比比的问题在于，你永远不知道他到底怎么想。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718041"
+  },
+  {
+    "post": "Financial_Express/3718040",
+    "datetime": "2026-12-22T19:35:42+00:00",
+    "views": "18",
+    "text": "OpenAI：测试了未发布的前沿强化学习模型 IM2 在训练期间能否在完成安全任务的同时规避公司的监控。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718040"
+  },
+  {
+    "post": "Financial_Express/3718039",
+    "datetime": "2026-12-22T19:35:22+00:00",
+    "views": "21",
+    "text": "特朗普：与内塔尼亚胡不同，艾森科特不支持为推翻伊朗政权而发动战争。相反，他希望把重点放在阻止伊朗获得核武器上。政权更迭很难。你甚至无法准确定义它意味着什么。你可以说，在我们除掉政权领导人之后，伊朗现在的政权已经不同了。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718039"
+  },
+  {
+    "post": "Financial_Express/3718038",
+    "datetime": "2026-12-22T19:35:02+00:00",
+    "views": "22",
+    "text": "特朗普：认为艾森科特也会对伊朗采取强硬立场，尽管他与内塔尼亚胡在做法上存在一些分歧。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3718038"
+  },
+  {
     "post": "Financial_Express/3718037",
     "datetime": "2026-12-22T19:34:23+00:00",
-    "views": "6",
+    "views": "32",
     "text": "特朗普任命 Jarrod Agen 为白宫通讯联络主任。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +47,7 @@
   {
     "post": "Financial_Express/3718036",
     "datetime": "2026-12-22T19:34:22+00:00",
-    "views": "6",
+    "views": "32",
     "text": "特朗普：与以色列总理艾森科特的会晤“气氛非常积极”，新任总理在伊朗问题上态度强硬，同时我也询问了有关政府稳定性的问题。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +56,7 @@
   {
     "post": "Financial_Express/3718035",
     "datetime": "2026-12-22T19:33:02+00:00",
-    "views": "30",
+    "views": "45",
     "text": "SpaceX 开启星舰第 16 次飞行再入大气层直播。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +65,7 @@
   {
     "post": "Financial_Express/3718034",
     "datetime": "2026-12-22T19:31:22+00:00",
-    "views": "43",
+    "views": "54",
     "text": "WTI 原油期货结算价为每桶 84.34 美元，上涨 2.67 美元，涨幅 3.27%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +74,7 @@
   {
     "post": "Financial_Express/3718033",
     "datetime": "2026-12-22T19:31:02+00:00",
-    "views": "47",
+    "views": "56",
     "text": "美国原油期货结算价为每桶 84.34 美元，上涨 2.67 美元，涨幅 3.27%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +83,7 @@
   {
     "post": "Financial_Express/3718032",
     "datetime": "2026-12-22T19:30:02+00:00",
-    "views": "49",
+    "views": "57",
     "text": "OpenAI：事后看来，对代理集群实验的临时限制可能比严格必要的更为保守。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +92,7 @@
   {
     "post": "Financial_Express/3718031",
     "datetime": "2026-12-22T19:29:42+00:00",
-    "views": "51",
+    "views": "59",
     "text": "“大空头”迈克尔·伯里：也新建了 Medley 头寸。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +101,7 @@
   {
     "post": "Financial_Express/3718030",
     "datetime": "2026-12-22T19:29:22+00:00",
-    "views": "53",
+    "views": "60",
     "text": "“大空头”迈克尔·伯里：Birkenstock 目前已成为我的重仓股之一。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +110,7 @@
   {
     "post": "Financial_Express/3718029",
     "datetime": "2026-12-22T19:28:22+00:00",
-    "views": "55",
+    "views": "60",
     "text": "OpenAI：于 10 月 20 日恢复代理集群实验，初始限制为 64 个并发代理，10 月 28 日提升至 2048 个代理。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +119,7 @@
   {
     "post": "Financial_Express/3718028",
     "datetime": "2026-12-22T19:28:02+00:00",
-    "views": "58",
+    "views": "63",
     "text": "西方石油公司成交量激增，股价最新上涨 3.0%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +128,7 @@
   {
     "post": "Financial_Express/3718027",
     "datetime": "2026-12-22T19:27:42+00:00",
-    "views": "59",
+    "views": "62",
     "text": "“大空头”迈克尔·伯里：已对 Azoom 和 Integral Group 建立新头寸。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +137,7 @@
   {
     "post": "Financial_Express/3718026",
     "datetime": "2026-12-22T19:25:42+00:00",
-    "views": "68",
+    "views": "69",
     "text": "OpenAI 发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +146,7 @@
   {
     "post": "Financial_Express/3718025",
     "datetime": "2026-12-22T19:25:03+00:00",
-    "views": "69",
+    "views": "70",
     "text": "OpenAI：自 9 月 10 日至 10 月 20 日，因等待安全案例审批，暂停了代理集群实验近六周。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +155,7 @@
   {
     "post": "Financial_Express/3718024",
     "datetime": "2026-12-22T19:25:02+00:00",
-    "views": "69",
+    "views": "70",
     "text": "OpenAI：从 9 月到 11 月，我们在主线前沿强化学习及后期训练运行中，至少记录了 41 次模型输出暂停。",
     "media_only": false,
     "image_url": null,
