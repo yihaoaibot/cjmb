@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3720009",
+    "datetime": "2026-12-23T13:03:23+00:00",
+    "views": "8",
+    "text": "斯洛伐克多家机构因网络威胁暂停网站。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720009"
+  },
+  {
+    "post": "Financial_Express/3720008",
+    "datetime": "2026-12-23T13:03:02+00:00",
+    "views": "9",
+    "text": "AI 助推密码学研究 安全界担忧加密体系迁移窗口期不足半年\n据悉，多位安全领域负责人正在悄悄做预案：他们有可能只剩不到六个月时间完成现有加密体系的迁移，这比很多机构原本预估的准备周期短得多。新一轮依托 AI 的密码学研究，正在压缩各企业本就紧张的转型时间表。这种紧迫感意味着，那些急于保护核心敏感数据的机构可能来不及完成改造。越来越多公开研究成果，加上外界不清楚有哪些成果已经被秘密掌握，部分安全负责人开始怀疑，就算给六个月时间，也未必足够完成核心系统升级。Illumio 联合创始人兼首席执行官 Andrew Rubi 表示：“我们在和一个并不真实的时钟赛跑。模型迭代、蒸馏、递归自优化，再加上更多人可以使用大模型，今天的破解速度，明天就可能大幅提速。”",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720008"
+  },
+  {
     "post": "Financial_Express/3720005",
     "datetime": "2026-12-23T13:02:05+00:00",
-    "views": "7",
+    "views": "12",
     "text": "路透调查：预计到 2027 年底俄罗斯关键利率将降至 13%（前次调查为 12.25%）。预计美元兑俄罗斯卢布 12 个月后将走弱至 90（前次调查为 92）。预计俄罗斯经济 2027 年增长 1.1%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3720006",
     "datetime": "2026-12-23T13:02:05+00:00",
-    "views": "7",
+    "views": "12",
     "text": "Polar Semiconductor 获得美国国防微电子活动合同，用于确保快速可靠地获取美国半导体制造能力。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3720007",
     "datetime": "2026-12-23T13:02:05+00:00",
-    "views": "7",
+    "views": "12",
     "text": "伊拉克 10 月份净外国资产为 114.22 万亿伊拉克第纳尔（约合 5050 亿元人民币）。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3720003",
     "datetime": "2026-12-23T13:01:42+00:00",
-    "views": "9",
+    "views": "13",
     "text": "美国 11 月最终建筑许可数量为 121.4 万份，高于初步统计的 119.1 万份。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3720004",
     "datetime": "2026-12-23T13:01:42+00:00",
-    "views": "9",
+    "views": "14",
     "text": "美国 11 月建筑许可最终数据环比下降 6.4%，初步数据为下降 8.2%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3720002",
     "datetime": "2026-12-23T13:00:42+00:00",
-    "views": "26",
+    "views": "29",
     "text": "波罗的海干散货运价指数跌 0.55%，至 3259 点。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3720001",
     "datetime": "2026-12-23T13:00:24+00:00",
-    "views": "28",
+    "views": "31",
     "text": "乙二醇连续主力合约日内跌 2%，现报 4912.00 元。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3719998",
     "datetime": "2026-12-23T13:00:23+00:00",
-    "views": "28",
+    "views": "30",
     "text": "国内期货夜盘开盘\n上海原油连续跌 3.28%，集运指数欧线期货连续涨 3.09%，液化石油气连续跌 3.06%，纯苯连续跌 3.04%，乙二醇连续跌 3.01%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3719999",
     "datetime": "2026-12-23T13:00:23+00:00",
-    "views": "28",
+    "views": "30",
     "text": "甲醇连续主力合约日内跌 1%，现报 3212.00 元。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3720000",
     "datetime": "2026-12-23T13:00:23+00:00",
-    "views": "28",
+    "views": "31",
     "text": "苯乙烯连续主力合约日内跌 2%，现报 8644.00 元。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3719997",
     "datetime": "2026-12-23T13:00:22+00:00",
-    "views": "28",
+    "views": "30",
     "text": "乌克兰基辅市军事管理部门称，俄罗斯导弹袭击基辅造成五人死亡。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3719996",
     "datetime": "2026-12-23T13:00:02+00:00",
-    "views": "29",
+    "views": "31",
     "text": "基辅市军事管理部门表示，俄罗斯导弹袭击基辅，造成 5 人死亡。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3719995",
     "datetime": "2026-12-23T12:59:42+00:00",
-    "views": "31",
+    "views": "33",
     "text": "公司与英伟达合作的机器人训推业务是否受黄仁勋事件影响？协创数据回应\n有投资者向协创数据（300857.SZ）提问，请问：黄仁勋事件，对贵司与英伟达合作的机器人训推业务是否有影响？还在正常推进吗？12 月 23 日，公司回答表示，公司依托 OmniBot 具身智能开发平台，面向具身智能业务场景，为机器人开发提供数据采集、仿真、模型训练、评估与部署全链路支撑，相关训推业务目前正常推进。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3719994",
     "datetime": "2026-12-23T12:57:23+00:00",
-    "views": "41",
+    "views": "43",
     "text": "欧洲基准天然气期货价格一度下跌 3.1%，跌破每兆瓦时 68 欧元，抹去周二的涨幅，再度逼近 8 月以来的最低水平。",
     "media_only": false,
     "image_url": null,
@@ -43747,50 +43765,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3715123"
-  },
-  {
-    "post": "Financial_Express/3715122",
-    "datetime": "2026-12-21T13:04:42+00:00",
-    "views": "47",
-    "text": "ST 易购：公司股票收盘价首次低于 1 元，存在可能因股价低于面值被终止上市的风险\nST 易购公告，公司股票 2026 年 12 月 21 日收盘价为 0.92 元/股，首次出现收盘价低于 1 元，根据《深圳证券交易所股票上市规则》相关规定，公司股票存在可能因股价低于面值被终止上市的风险。公司董事会及经营管理层高度重视并密切关注当前股票价格走势，2026 年 12 月 21 日公司第九届董事会第八次会议审议通过回购公司股份方案，计划使用自有资金以集中竞价交易方式回购公司股份，回购资金不低于 1.5 亿元且不超过 2.5 亿元。公司核心管理团队稳定，2026 年 10 月 26 日至 2026 年 12 月 16 日期间通过集中竞价交易方式增持公司股票 211.45 万股。公司经营情况正常，2026 年第三季度基于门店的即时零售整体销售规模同比增长 62.86%，前三季度易采云收入同比增长 15.18%，零售云前三季度新开加盟门店 1521 家、销售收入同比增长 1.93%，出海业务销售规模同比增长 21.42%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715122"
-  },
-  {
-    "post": "Financial_Express/3715121",
-    "datetime": "2026-12-21T13:03:22+00:00",
-    "views": "47",
-    "text": "洲际交易所（ICE）：截至 2026 年 12 月 18 日，今年以来布伦特原油期权成交量达创纪录的 9580 万份合约，同比增长 60%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715121"
-  },
-  {
-    "post": "Financial_Express/3715119",
-    "datetime": "2026-12-21T13:03:03+00:00",
-    "views": "47",
-    "text": "中国地震台网正式测定：12 月 21 日 20 时 40 分在土耳其（北纬 38.65 度，东经 43.80 度）发生 5.1 级地震，震源深度 10 千米。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715119"
-  },
-  {
-    "post": "Financial_Express/3715120",
-    "datetime": "2026-12-21T13:03:03+00:00",
-    "views": "48",
-    "text": "橡树资本战略信贷基金收到约占其股份 4.9%的赎回请求。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715120"
-  },
-  {
-    "post": "Financial_Express/3715118",
-    "datetime": "2026-12-21T13:03:02+00:00",
-    "views": "47",
-    "text": "洲际交易所（ICE）：ICE 布伦特原油期权 2026 年成交量创历史年度新高。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715118"
   }
 ]
