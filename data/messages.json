@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3720437",
+    "datetime": "2026-12-23T18:00:03+00:00",
+    "views": "13",
+    "text": "伦敦金银市场协会：目前正在调查影响其网站的可疑活动。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720437"
+  },
+  {
+    "post": "Financial_Express/3720436",
+    "datetime": "2026-12-23T18:00:02+00:00",
+    "views": "13",
+    "text": "伦敦金银市场协会：作为预防措施，伦敦金银市场协会门户网站的访问权限，包括历史伦敦金银市场协会贵金属价格数据，已被暂时暂停。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720436"
+  },
+  {
     "post": "Financial_Express/3720435",
     "datetime": "2026-12-23T17:57:42+00:00",
-    "views": "23",
+    "views": "47",
     "text": "穆迪将新思科技评级上调至 A3，展望稳定。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3720434",
     "datetime": "2026-12-23T17:55:23+00:00",
-    "views": "48",
+    "views": "64",
     "text": "乌拉圭宣布明年 1 月 1 日起对中国公民实施免签政策\n金十数据 12 月 24 日讯，当地时间 12 月 22 日，乌拉圭政府发布行政决定，宣布自 2027 年 1 月 1 日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为 90 天，并可申请延长 90 天。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3720433",
     "datetime": "2026-12-23T17:51:42+00:00",
-    "views": "76",
+    "views": "86",
     "text": "乌拉圭宣布明年 1 月 1 日起对中国公民实施免签政策\n当地时间 12 月 22 日，乌拉圭政府发布行政决定，宣布自 2027 年 1 月 1 日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为 90 天，并可申请延长 90 天。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3720432",
     "datetime": "2026-12-23T17:49:42+00:00",
-    "views": "88",
+    "views": "96",
     "text": "达拉斯联储 11 月核心 PCE 物价指数年化环比上升 2.4%，10 月为上升 2.8%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3720431",
     "datetime": "2026-12-23T17:48:22+00:00",
-    "views": "96",
+    "views": "103",
     "text": "OpenAI：目前正通过 Voyager 向部分企业和研究机构提供提前体验，希望借此降低动画制作门槛，让个人创作者和小型团队也能完成以往需要大型制作团队才能实现的项目。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3720430",
     "datetime": "2026-12-23T17:48:02+00:00",
-    "views": "97",
+    "views": "103",
     "text": "OpenAI：模型还支持生成与画面动作同步的音效。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3720429",
     "datetime": "2026-12-23T17:47:42+00:00",
-    "views": "98",
+    "views": "105",
     "text": "OpenAI：GPT-Ada 能够模拟布料运动、流体、重力及光线反射等物理效果，并可根据文字指令持续调整动画内容，甚至将动画场景转化为可交互游戏。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3720428",
     "datetime": "2026-12-23T17:47:02+00:00",
-    "views": "100",
+    "views": "107",
     "text": "OpenAI：GPT-Ada 模型可以利用代码和专业 3D 工具，创建动画角色、场景及镜头运动。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3720427",
     "datetime": "2026-12-23T17:46:22+00:00",
-    "views": "103",
+    "views": "109",
     "text": "OpenAI 发布新一轮动画技术预览，展示旗下 Voyager 项目中的 GPT-Ada 模型的动画创作能力。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3720426",
     "datetime": "2026-12-23T17:45:42+00:00",
-    "views": "101",
+    "views": "106",
     "text": "OpenAI：一部影片中可能有几秒钟的镜头，你愿意花一个月去打磨，而这几秒钟或许正是你想拍这部片子的原因。OpenAI 希望艺术家能够就围绕这些时刻的工作寻求帮助，同时仍可选择亲手制作每一帧画面。随着这项研究的继续，OpenAI 希望了解这些能力如何帮助个人艺术家和小团队承接此前力所不及的项目，并让艺术家在制作过程中拥有更多实验自由。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3720425",
     "datetime": "2026-12-23T17:45:22+00:00",
-    "views": "100",
+    "views": "105",
     "text": "惠誉评级：2027 年全球信贷前景看似平稳，实则暗藏深层不确定性。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3720424",
     "datetime": "2026-12-23T17:45:02+00:00",
-    "views": "102",
+    "views": "105",
     "text": "惠誉评级：2027 年全球信用展望总体温和，但深层不确定性犹存。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3720423",
     "datetime": "2026-12-23T17:44:43+00:00",
-    "views": "98",
+    "views": "101",
     "text": "OpenAI：GPT-Ada 帮助艺术家使用专业 3D 工具构建场景，让艺术家能够控制从摄像机穿过场景的路径到网格上单个点的位置等一切内容。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3720422",
     "datetime": "2026-12-23T17:44:42+00:00",
-    "views": "95",
+    "views": "98",
     "text": "乌克兰外交部长西比哈：俄罗斯军队袭击了红十字国际委员会位于基辅的办公场所。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3720421",
     "datetime": "2026-12-23T17:42:22+00:00",
-    "views": "102",
+    "views": "104",
     "text": "据塔斯社：俄罗斯安全会议秘书谢尔盖·绍伊古表示，俄罗斯正在探索与埃及在和平利用核能领域进一步互动的机会。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3720420",
     "datetime": "2026-12-23T17:40:42+00:00",
-    "views": "110",
+    "views": "112",
     "text": "伊朗国防部发言人否认有关伊朗寻求化学武器的指控，称这些指控是为失败的好战行径寻找借口。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3720419",
     "datetime": "2026-12-23T17:39:02+00:00",
-    "views": "108",
+    "views": "109",
     "text": "民主党即将掌控国会前夕，阿联酋相关投资方退出特朗普关联加密企业\n周三披露的消息显示，阿联酋关联投资者退出了对 World Liberty Financial 的投资，并将这笔股份捐赠给由前民主党参议员汤姆·哈金监管的慈善信托。该加密企业由特朗普及其儿子联合创立。这笔阿联酋投资占 World Liberty 49% 股份，初始价值为 5 亿美元。1 月民主党将接管国会、获得传票权，可调查特朗普盈利丰厚的加密业务，本次变动就在这一时间点的数周前发生。牵头这笔投资的主体由阿联酋国家安全顾问塔努恩·本·扎耶德·阿勒纳哈扬掌管，民主党此前已点名要求加强对该投资的审查。国会强制海外外籍人士作证或提交文件的权力有限，但仍可发起问询，并在美国境内开展大范围调查。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3720418",
     "datetime": "2026-12-23T17:37:02+00:00",
-    "views": "114",
+    "views": "115",
     "text": "乌克兰袭击减少助俄炼油厂恢复生产 俄罗斯汽油价格涨幅放缓至五周最低\n金十数据 12 月 24 日讯，据外媒报道，乌克兰对俄罗斯炼油厂的袭击减少，部分受损炼厂得以维修并恢复加工，俄罗斯汽油零售价格涨幅因此放缓。截至 12 月 21 日当周，俄罗斯汽油均价环比上涨 0.4%至每升 76.68 卢布，创五周来最小涨幅。南部和北高加索联邦区汽油均价更是分别出现六周和五周以来首次下跌。12 月以来，俄罗斯仅有 5 家炼油厂遭袭，炼油能力逐步恢复，但仍低于袭击前同期水平。俄罗斯今年以来汽油价格累计上涨近 19%，远高于同期约 7.8%的通胀率。俄副总理诺瓦克表示，俄罗斯计划 2027 年 1 月继续进口汽油，以保障国内供应。",
     "media_only": false,
     "image_url": null,
@@ -44242,14 +44260,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3715499"
-  },
-  {
-    "post": "Financial_Express/3715498",
-    "datetime": "2026-12-21T18:00:42+00:00",
-    "views": "127",
-    "text": "荷兰沿海海平面上升速度加快 超过预期\n当地时间 21 日，荷兰三角洲研究院（Deltares）最新发布的海平面监测报告显示，自 1993 年以来，荷兰沿海海平面平均每年上升 3.2 毫米，高于 2022 年报告估算的 2.9 毫米，海平面上升速度进一步加快。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715498"
   }
 ]
