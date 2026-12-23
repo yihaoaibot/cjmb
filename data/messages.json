@@ -1,9 +1,99 @@
 [
   {
+    "post": "Financial_Express/3720074",
+    "datetime": "2026-12-23T13:32:42+00:00",
+    "views": "15",
+    "text": "经济数据公布后，美国短期利率期货变化不大，交易员继续押注美联储 1 月加息。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720074"
+  },
+  {
+    "post": "Financial_Express/3720073",
+    "datetime": "2026-12-23T13:32:23+00:00",
+    "views": "25",
+    "text": "美国 PCE 数据公布后，美元变动不大，美元指数最新上涨 0.22%，报 106.32。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720073"
+  },
+  {
+    "post": "Financial_Express/3720072",
+    "datetime": "2026-12-23T13:32:22+00:00",
+    "views": "25",
+    "text": "美国第三季度企业获利年化季率终值 3.7%，前值 3.8%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720072"
+  },
+  {
+    "post": "Financial_Express/3720069",
+    "datetime": "2026-12-23T13:32:03+00:00",
+    "views": "34",
+    "text": "加拿大 10 月 GDP 年率 1.9%，前值 1.30%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720069"
+  },
+  {
+    "post": "Financial_Express/3720070",
+    "datetime": "2026-12-23T13:32:03+00:00",
+    "views": "34",
+    "text": "受经济数据提振，标普 500 指数期货涨幅扩大至 0.3%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720070"
+  },
+  {
+    "post": "Financial_Express/3720071",
+    "datetime": "2026-12-23T13:32:03+00:00",
+    "views": "34",
+    "text": "美国国债收益率在数据公布后小幅扩大涨幅，10 年期国债收益率最新上涨 1.7 个基点，报 5.03%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720071"
+  },
+  {
+    "post": "Financial_Express/3720068",
+    "datetime": "2026-12-23T13:32:02+00:00",
+    "views": "34",
+    "text": "美国第三季度 GDP 价格指数终值 2.1%，预期 1.90%，前值 1.90%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720068"
+  },
+  {
+    "post": "Financial_Express/3720067",
+    "datetime": "2026-12-23T13:31:23+00:00",
+    "views": "61",
+    "text": "美国核心 PCE 年率创三年来新高\n金十数据 12 月 23 日讯，美国 11 月核心 PCE 物价指数年率录得 3.4%，创三年来新高，符合市场普遍预期。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720067"
+  },
+  {
+    "post": "Financial_Express/3720066",
+    "datetime": "2026-12-23T13:31:22+00:00",
+    "views": "57",
+    "text": "美国 11 月 PCE 物价指数年率 3.8%，预期 3.70%，前值由 3.80%修正为 3.9%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720066"
+  },
+  {
+    "post": "Financial_Express/3720065",
+    "datetime": "2026-12-23T13:31:03+00:00",
+    "views": "68",
+    "text": "美国 11 月核心 PCE 物价指数月率录得 0.2%，为 7 月以来低位，符合市场预期。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3720065"
+  },
+  {
     "post": "Financial_Express/3720064",
     "datetime": "2026-12-23T13:30:46+00:00",
-    "views": "27",
-    "text": "美国 11 月个人支出月率 0.4%，预期 0.30%，前值由 0.30%修正为 0.2%。美国 11 月核心 PCE 物价指数月率 0.2%，预期 0.20%，前值 0.30%。",
+    "views": "70",
+    "text": "美国 11 月核心 PCE 价格指数环比增长 0.2% 符合市场预期\n美国 11 月个人消费支出核心价格指数环比增长 0.2%，预估为 0.2%，前值为 0.3%。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3720064"
@@ -11,7 +101,7 @@
   {
     "post": "Financial_Express/3720063",
     "datetime": "2026-12-23T13:30:42+00:00",
-    "views": "30",
+    "views": "70",
     "text": "美国第三季度实际个人消费支出季率终值 3.9%，前值 4.2%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +110,7 @@
   {
     "post": "Financial_Express/3720061",
     "datetime": "2026-12-23T13:30:40+00:00",
-    "views": "31",
+    "views": "72",
     "text": "美国第三季度实际 GDP 年化季率终值 4.3%，预期 4.30%，前值 4.30%。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +119,7 @@
   {
     "post": "Financial_Express/3720062",
     "datetime": "2026-12-23T13:30:40+00:00",
-    "views": "32",
+    "views": "75",
     "text": "美国第三季度核心 PCE 物价指数年化季率终值 2.6%，预期 2.50%，前值 2.50%。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +128,7 @@
   {
     "post": "Financial_Express/3720059",
     "datetime": "2026-12-23T13:30:39+00:00",
-    "views": "31",
+    "views": "67",
     "text": "帝国品牌股价上涨 5.9%，触及盘中高点，此前奥驰亚和日本烟草提出收购要约。",
     "media_only": false,
     "image_url": null,
@@ -47,8 +137,8 @@
   {
     "post": "Financial_Express/3720060",
     "datetime": "2026-12-23T13:30:39+00:00",
-    "views": "31",
-    "text": "美国至 12 月 19 日当周初请失业金人数 18.1 万人，预期 19 万人，前值 18.1 万人。",
+    "views": "72",
+    "text": "美国上周首次申领失业救济人数为 18.1 万人 不及市场预期\n美国上周首次申领失业救济人数为 18.1 万人，预估为 18.8 万人，前值为 18.1 万人。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3720060"
@@ -56,7 +146,7 @@
   {
     "post": "Financial_Express/3720056",
     "datetime": "2026-12-23T13:30:32+00:00",
-    "views": "31",
+    "views": "64",
     "text": "美国 11 月个人收入月率 0.3%，预期 0.30%，前值由 0.70%修正为 0.8%。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +155,7 @@
   {
     "post": "Financial_Express/3720057",
     "datetime": "2026-12-23T13:30:32+00:00",
-    "views": "31",
+    "views": "65",
     "text": "美国 11 月实际个人消费支出月率 0.3%，前值由 0.00%修正为-0.1%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +164,7 @@
   {
     "post": "Financial_Express/3720058",
     "datetime": "2026-12-23T13:30:32+00:00",
-    "views": "31",
+    "views": "71",
     "text": "美国 11 月 PCE 物价指数月率 0.1%，预期 0.1%，前值 0.30%。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +182,7 @@
   {
     "post": "Financial_Express/3720055",
     "datetime": "2026-12-23T13:30:31+00:00",
-    "views": "31",
+    "views": "61",
     "text": "美国第三季度最终销售年化季率终值 2.4%，预期 2.6%，前值 2.6%。",
     "media_only": false,
     "image_url": null,
@@ -43846,50 +43936,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3715169"
-  },
-  {
-    "post": "Financial_Express/3715168",
-    "datetime": "2026-12-21T13:32:42+00:00",
-    "views": "54",
-    "text": "亚马逊与 Instinct 达成合作，旨在让智能体购物更加便捷。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715168"
-  },
-  {
-    "post": "Financial_Express/3715167",
-    "datetime": "2026-12-21T13:32:02+00:00",
-    "views": "58",
-    "text": "IMAX 表示，《沙丘》创下其北美首周末票房历史最高纪录。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715167"
-  },
-  {
-    "post": "Financial_Express/3715166",
-    "datetime": "2026-12-21T13:31:42+00:00",
-    "views": "57",
-    "text": "航行警告：南海部分海域进行实弹射击\n据中国海事局网站消息，珠海海事局发布航行警告，12 月 23 日 10 时至 14 时，南海部分海域进行实弹射击，禁止驶入。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715166"
-  },
-  {
-    "post": "Financial_Express/3715165",
-    "datetime": "2026-12-21T13:31:03+00:00",
-    "views": "58",
-    "text": "IMAX 预计周末全球票房总额达 8800 万美元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715165"
-  },
-  {
-    "post": "Financial_Express/3715164",
-    "datetime": "2026-12-21T13:31:02+00:00",
-    "views": "58",
-    "text": "Upexi 宣布清偿约 1640 万美元债务，创公司历史之最。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3715164"
   }
 ]
