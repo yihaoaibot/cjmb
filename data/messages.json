@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3724400",
     "datetime": "2026-12-25T18:59:11+00:00",
-    "views": "7",
+    "views": "11",
     "text": "报道：以色列将 4 月 15 日定为哈马斯解除武装最后期限\n金十数据 12 月 26 日讯，据以色列第 13 频道报道，以色列总理埃森科特与国防部长利伯曼已将 4 月 15 日定为哈马斯解除武装的最后期限，并于本周向美国总统特朗普领导的和平委员会负责人托尼·布莱尔和尼古拉·姆拉德诺夫传达这一要求。以方此举旨在为加沙停火协议后续阶段的落实设定时间表，并明确表示，如果届时未能实现既定目标，以军将保留恢复在加沙地带军事行动的权利。此前，埃森科特在海湖庄园与特朗普会晤，双方重点讨论伊朗问题及加沙局势。会晤前，埃森科特还与埃及、阿联酋领导人及和平委员会负责人就加沙局势进行磋商。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3724399",
     "datetime": "2026-12-25T18:47:31+00:00",
-    "views": "67",
+    "views": "68",
     "text": "埃隆·马斯克解释了 SpaceX 为何需要建造星舰。虽然猎鹰 9 号的助推器可以重复飞行，但其价值 1000 万美元的上面级在每次飞行后仍会损失。相比之下，星舰被设计为可完全、快速重复使用。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3724398",
     "datetime": "2026-12-25T18:39:31+00:00",
-    "views": "103",
+    "views": "104",
     "text": "马斯克：（回应对其 AI 研发能力的质疑）如果让现有超级智能（SI）公司从零开始创建 SpaceX 和特斯拉，它们是否有能力做到？我当初创立 OpenAI，是因为认为谷歌联合创始人拉里·佩奇对 AI 安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。后来，Anthropic 又从 OpenAI 分拆出来。",
     "media_only": false,
     "image_url": null,
@@ -34882,41 +34882,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3720506"
-  },
-  {
-    "post": "Financial_Express/3720505",
-    "datetime": "2026-12-23T19:02:42+00:00",
-    "views": "120",
-    "text": "Payward 与花旗合作，简化美国 Krak 客户的资金转移流程。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3720505"
-  },
-  {
-    "post": "Financial_Express/3720504",
-    "datetime": "2026-12-23T19:02:22+00:00",
-    "views": "121",
-    "text": "联合国：今年约旦河西岸以色列定居者发动袭击数量创新高\n今年以色列定居者在约旦河西岸发动的针对巴勒斯坦人袭击数量达到历史新高。截至上周，该机构已记录到超过 2650 起由定居者发动的、造成人员伤亡或财产损失的袭击事件，为自约二十年前开始记录以来最高值。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3720504"
-  },
-  {
-    "post": "Financial_Express/3720502",
-    "datetime": "2026-12-23T19:02:02+00:00",
-    "views": "113",
-    "text": "恒指期货夜盘收跌 0.27%，报 22516 点，低水 77 点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3720502"
-  },
-  {
-    "post": "Financial_Express/3720503",
-    "datetime": "2026-12-23T19:02:02+00:00",
-    "views": "113",
-    "text": "塞尔维亚央行前行长绍什基奇被提名为总理候选人\n当地时间 12 月 23 日，塞尔维亚代总统丘皮奇提名塞国家银行前行长德扬·绍什基奇为总理候选人。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3720503"
   }
 ]
