@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3723107",
+    "datetime": "2026-12-25T03:05:31+00:00",
+    "views": "13",
+    "text": "金十图示：2026 年 12 月 25 日（周五）全球汽车制造商市值变化",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3723107"
+  },
+  {
+    "post": "Financial_Express/3723106",
+    "datetime": "2026-12-25T03:05:11+00:00",
+    "views": "19",
+    "text": "国家计算机病毒应急处理中心发布关于微软.NET Framework 远程代码执行漏洞已被蠕虫病毒利用的预警报告\n金十数据 12 月 25 日讯，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台捕获了可利用微软公司.NET Framework 远程代码执行漏洞（披露日期为 2026 年 12 月 8 日，漏洞编号 CVE-2026-142748，以下简称“NemesIIS 漏洞”）传播的蠕虫病毒。此次发现的蠕虫病毒会扫描互联网上公开暴露且存在 NemesIIS 漏洞的 Windows 服务器并获得相关服务器的控制权，进而下载安装僵尸网络、窃密木马或勒索病毒等恶意程序实施侵害，可能导致用户敏感信息泄露甚至财产损失。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3723106"
+  },
+  {
+    "post": "Financial_Express/3723105",
+    "datetime": "2026-12-25T03:04:31+00:00",
+    "views": "31",
+    "text": "北京站雨棚大修工程全面竣工\n12 月 25 日，据中国铁路北京局集团有限公司消息称，北京站雨棚大修工程全面竣工，车站 1 至 14 站台全部建设到位，雨棚全部焕新，正式投入使用。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3723105"
+  },
+  {
     "post": "Financial_Express/3723103",
     "datetime": "2026-12-25T03:03:31+00:00",
-    "views": "15",
+    "views": "50",
     "text": "国家计算机病毒应急处理中心：微软.NET Framework 远程代码执行漏洞已被蠕虫病毒利用\n12 月 25 日，国家计算机病毒应急处理中心发布关于微软.NET Framework 远程代码执行漏洞已被蠕虫病毒利用的预警报告称，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台捕获了可利用微软公司.NET Framework 远程代码执行漏洞（披露日期为 2026 年 12 月 8 日，漏洞编号 CVE-2026-142748）传播的蠕虫病毒。此次发现的蠕虫病毒会扫描互联网上公开暴露且存在 NemesIIS 漏洞的 Windows 服务器并获得相关服务器的控制权，进而下载安装僵尸网络、窃密木马或勒索病毒等恶意程序实施侵害，可能导致用户敏感信息泄露甚至财产损失。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3723104",
     "datetime": "2026-12-25T03:03:31+00:00",
-    "views": "15",
+    "views": "49",
     "text": "NAND 闪存现货价格两周内下跌约 20%\n价格持续高涨的半导体“NAND 闪存”的现货（即时交易）价格已转为下跌。由于智能手机和个人电脑（PC）需求放缓，零部件制造商开始释放手中的库存。以 NAND 为组成部件的存储设备的价格涨势也开始放缓。“最近几周，情况突然发生变化”，多家电子商社的相关负责人异口同声地表示。此前上涨至 2025 年数倍的 NAND 闪存现货价格（TLC 512GB 晶圆价格）在 11 月中旬跌至 14 美元区间，两周内下跌约 20%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3723102",
     "datetime": "2026-12-25T03:02:11+00:00",
-    "views": "33",
+    "views": "55",
     "text": "隔夜 SHIBOR 报 1.2380%，上涨 0.00 个基点。7 天 SHIBOR 报 1.2905%，上涨 3.05 个基点。3 个月 SHIBOR 报 1.3799%，上涨 0.09 个基点。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3723101",
     "datetime": "2026-12-25T03:01:31+00:00",
-    "views": "39",
+    "views": "58",
     "text": "金十图示：2026 年 12 月 25 日（周五）全球富豪榜",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3723100",
     "datetime": "2026-12-25T02:59:31+00:00",
-    "views": "68",
+    "views": "84",
     "text": "高市称小泉是担任防卫大臣的适当人选。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3723099",
     "datetime": "2026-12-25T02:59:11+00:00",
-    "views": "70",
+    "views": "83",
     "text": "驻香港部队展览中心明年起开放个人参观预约\n为热烈庆祝香港回归祖国暨中国人民解放军进驻香港三十周年，进一步增进与香港社会各界的沟通交流，驻香港部队展览中心将于 2027 年 1 月 1 日起开放接待个人预约，欢迎广大市民前来参观。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3723098",
     "datetime": "2026-12-25T02:58:31+00:00",
-    "views": "81",
+    "views": "92",
     "text": "A 股固态电池概念盘中再度拉升，科恒股份 20cm 涨停，此前金龙羽、龙蟠科技涨停，维科技术、厦钨新能、圣阳股份、纳科诺尔、宁新新材等跟涨。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3723096",
     "datetime": "2026-12-25T02:57:31+00:00",
-    "views": "91",
+    "views": "98",
     "text": "创业板指、深证成指均跌超 1%，沪指跌 0.34%，影视院线、物理 AI、机器人板块跌幅居前。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3723097",
     "datetime": "2026-12-25T02:57:31+00:00",
-    "views": "91",
+    "views": "100",
     "text": "GENMA 获印尼客户 4 台门座机及 4 台料斗订单\n12 月 25 日，据润邦股份消息，近日，GENMA 成功获得印尼 WIKA 公司 4 台四连杆门座机及 4 台料斗订单。该批设备将服务于业主位于苏拉威西的配套码头，项目整体周期为 12 个月，计划于 2027 年底完成交付。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3723095",
     "datetime": "2026-12-25T02:56:51+00:00",
-    "views": "95",
+    "views": "102",
     "text": "武汉天源在云南西畴成立风力发电子公司\n企查查 APP 显示，近日，西畴昌源风力发电有限公司成立，经营范围包含：供电业务；发电业务、输电业务、供（配）电业务；风力发电技术服务等。企查查股权穿透显示，该公司由武汉天源全资持股。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3723094",
     "datetime": "2026-12-25T02:55:31+00:00",
-    "views": "102",
+    "views": "109",
     "text": "金十图示：2026 年 12 月 25 日（周五）全球主要科技与互联网公司市值变化",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3723093",
     "datetime": "2026-12-25T02:55:11+00:00",
-    "views": "101",
+    "views": "107",
     "text": "日本经济产业大臣赤泽亮正表示，Sakana AI 被选为物理 AI 研发运营方。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3723092",
     "datetime": "2026-12-25T02:54:51+00:00",
-    "views": "104",
+    "views": "110",
     "text": "高市早苗：已成功实现预算改革。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3723090",
     "datetime": "2026-12-25T02:54:11+00:00",
-    "views": "104",
+    "views": "107",
     "text": "深证成指跌 1.00%，现报 10373.175 点；上证指数跌 0.29%，现报 3573.228 点；创业板指跌 1.20%，现报 2211.282 点。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3723091",
     "datetime": "2026-12-25T02:54:11+00:00",
-    "views": "108",
+    "views": "112",
     "text": "深证成指跌 1.00%，现报 10373.175 点；上证指数跌 0.29%，现报 3573.228 点；创业板指跌 1.20%，现报 2211.290 点。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3723089",
     "datetime": "2026-12-25T02:53:52+00:00",
-    "views": "105",
+    "views": "106",
     "text": "科创 50 日内跌幅达 2.01%，成分股中，影石创新跌 7.39%，华海清科跌 7.25%，屹唐股份跌 6.59%，源杰科技跌 5.86%。",
     "media_only": false,
     "image_url": null,
@@ -39679,50 +39706,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3718677"
-  },
-  {
-    "post": "Financial_Express/3718676",
-    "datetime": "2026-12-23T03:06:42+00:00",
-    "views": "98",
-    "text": "机构：机器人将成为 CES 2027 焦点 预计 2035 年全球物理 AI 设备出货量超过 3500 万台\n市场研究机构 Counterpoint Research 最新报告表示，在 CES 2027 上，机器人和物理 AI 将成为焦点。报告指出，物理 AI 能否从展品演示走向商业化落地，核心看零部件成本、可靠性、续航及规模化产能，而非 AI 模型效果。其预计，到 2035 年，全球物理 AI 设备出货量将超过 3500 万台，2025 年起的复合年增长率（CAGR）为 29%，人形机器人和自动驾驶汽车将推动未来的出货量与价值增长。汽车供应商和芯片厂商正将执行器、传感、功率电子和计算平台从汽车领域延伸至机器人领域。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3718676"
-  },
-  {
-    "post": "Financial_Express/3718675",
-    "datetime": "2026-12-23T03:06:02+00:00",
-    "views": "97",
-    "text": "福建本地股局部异动，海峡创新、中创环保涨超 10%，平潭发展、路桥信息、福建水泥、漳州发展等纷纷冲高。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3718675"
-  },
-  {
-    "post": "Financial_Express/3718674",
-    "datetime": "2026-12-23T03:05:23+00:00",
-    "views": "103",
-    "text": "纳斯达克指数期货下跌 0.6%，标普 500 指数期货下跌 0.3%。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3718674"
-  },
-  {
-    "post": "Financial_Express/3718673",
-    "datetime": "2026-12-23T03:05:22+00:00",
-    "views": "98",
-    "text": "金十图示：2026 年 12 月 23 日（周三）全球汽车制造商市值变化",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3718673"
-  },
-  {
-    "post": "Financial_Express/3718672",
-    "datetime": "2026-12-23T03:05:02+00:00",
-    "views": "99",
-    "text": "伊拉克陆军撤出所有城市 安保逐步由警察接管\n自 11 月下旬以来，伊拉克政府加快推进解除城市军事化进程。本月 20 日，伊拉克军方发言人表示，随着伊拉克国内安全形势持续改善，陆军部队已从全国所有城市撤出。包括首都巴格达在内的各地安保工作正逐步由内政部所属警察力量全面接管。这一变化标志着伊拉克战争后，持续近 20 年的城市军事化局面宣告结束。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3718672"
   }
 ]
