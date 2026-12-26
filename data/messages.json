@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3724850",
     "datetime": "2026-12-26T14:03:31+00:00",
-    "views": "9",
+    "views": "11",
     "text": "土耳其释放了在基金调查中被拘的前 Takasbank 首席执行官。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3724849",
     "datetime": "2026-12-26T14:00:11+00:00",
-    "views": "38",
+    "views": "40",
     "text": "衡水至黄骅港高铁 12 月 28 日开通运营\n金十数据 12 月 26 日讯，从国铁集团获悉，衡水至黄骅港高速铁路将于 12 月 28 日开通运营，衡水北站至黄骅港站最快 1 小时 41 分钟可达，将为京津冀协同发展注入新动能。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3724848",
     "datetime": "2026-12-26T13:52:51+00:00",
-    "views": "68",
+    "views": "69",
     "text": "伊朗议会国家安全和外交政策委员会主席易卜拉欣·阿齐兹与伊拉克对口委员会主席通电话。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3724847",
     "datetime": "2026-12-26T13:50:31+00:00",
-    "views": "81",
+    "views": "82",
     "text": "东方航天港集团与中国航天基金会签署战略合作协议\n12 月 26 日，东方航天港集团与中国航天基金会举行战略合作协议签署仪式。根据协议，双方将共同打造集航天科普教育、航天文化展示、青少年研学、商业航天交流及国际合作于一体的综合性航天文化交流平台，为商业航天产业生态建设和文旅产业发展赋能。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3724846",
     "datetime": "2026-12-26T13:47:51+00:00",
-    "views": "89",
+    "views": "90",
     "text": "伊朗外交部长阿拉格齐呼吁在伊拉克保持冷静、稳定和国家凝聚力，敦促各团体保持克制，避免分歧升级。",
     "media_only": false,
     "image_url": null,
@@ -22174,50 +22174,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3722375"
-  },
-  {
-    "post": "Financial_Express/3722374",
-    "datetime": "2026-12-24T14:09:02+00:00",
-    "views": "131",
-    "text": "阿里 HappyShrimp 即将上线 2.0 版本\n金十数据 12 月 24 日讯，据悉，阿里巴巴旗下音乐模型 HappyShrimp 即将上线 2.0 版本，新版本更强调的多参考组合、音色克隆、局部编辑、10 分钟长时序控制。具体而言，HappyShrimp 2.0 的进步集中在四大能力：全能参考生成、音色克隆、精准音乐编辑、超长音乐创作。相对 1.0 上线时纯文本生成整曲、不能二次编辑、不复刻原歌手音色的形态，2.0 实现了从一次性出歌到可参考、可模仿、可编辑、可长编的跨越。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3722374"
-  },
-  {
-    "post": "Financial_Express/3722373",
-    "datetime": "2026-12-24T14:08:42+00:00",
-    "views": "129",
-    "text": "英伟达和 SpaceX 已加入“前沿模型论坛” 该组织拟明年初启动 AI 事件报告框架\n金十数据 12 月 24 日讯，据 The Information 报道，知情人士透露，在特朗普政府要求“前沿模型论坛”（一个由 Anthropic 联合 OpenAI、谷歌和微软于三年前共同创立的非营利组织）聘请外部律师后，该组织已聘请辛普森·撒切尔律师事务所。本周，英伟达(NVDA.O)和 SpaceX(SPCX.O)已作为新成员加入该组织，此举提升了该组织的公信力。前沿模型论坛正在制定 AI 事件报告框架，预计将于明年初启动。知情人士称，企业与政府仍在讨论事件报告机制的具体规则，包括能力大幅提升的新模型是否需要作为安全事件上报。不过，相关框架已取得实质进展，正根据事件类型和严重程度制定报告标准，主要由美国防部官员 Emil Michael 推动。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3722373"
-  },
-  {
-    "post": "Financial_Express/3722372",
-    "datetime": "2026-12-24T14:08:03+00:00",
-    "views": "96",
-    "text": "英伟达、SpaceX 正式加入“前沿模型论坛”\n据三位知情人士透露，由 Anthropic、OpenAI、谷歌、微软三年前共同创立的非营利机构前沿模型论坛（Frontier Model Forum），已经聘请盛信律师事务所（Simpson Thacher&Bartlett）；此前特朗普政府要求该机构聘请外部法律顾问。一名特朗普政府官员称，引入外部法律顾问，能让这套机制更加正式、具备持续性。 两名知情人士表示，借助前沿模型论坛，各大 AI 开发商正在搭建一套事故上报框架，类似 Hugging Face 遭入侵这类事件都需要上报。本周，前沿模型论坛宣布英伟达、SpaceX 正式加入成员名单，进一步增强机构公信力；两家公司 CEO 此前都对行业自律持怀疑态度。它们的加入，让其他 AI 企业高管重新燃起希望：行业有望达成一套统一安全标准。不过，这家同时包含 Meta、亚马逊在内的论坛，本身仍然不是监管机构。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3722372"
-  },
-  {
-    "post": "Financial_Express/3722371",
-    "datetime": "2026-12-24T14:08:02+00:00",
-    "views": "93",
-    "text": "广东松田科技股份有限公司深交所创业板 IPO 审核状态变为已受理。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3722371"
-  },
-  {
-    "post": "Financial_Express/3722370",
-    "datetime": "2026-12-24T14:07:42+00:00",
-    "views": "93",
-    "text": "厦门笃正新能源股份有限公司深交所创业板 IPO 审核状态变为已受理。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3722370"
   }
 ]
