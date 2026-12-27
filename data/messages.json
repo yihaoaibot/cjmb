@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3725643",
+    "datetime": "2026-12-27T20:32:52+00:00",
+    "views": "18",
+    "text": "美国总统特朗普：美国正专注于对伊朗的经济影响。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3725643"
+  },
+  {
+    "post": "Financial_Express/3725642",
+    "datetime": "2026-12-27T20:32:51+00:00",
+    "views": "18",
+    "text": "美国总统特朗普：已要求以色列总理艾森科特推动与叙利亚实现关系正常化。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3725642"
+  },
+  {
     "post": "Financial_Express/3725640",
     "datetime": "2026-12-27T20:30:51+00:00",
-    "views": "16",
+    "views": "31",
     "text": "美国总统特朗普拒绝讨论可能对古巴采取的军事行动。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +29,7 @@
   {
     "post": "Financial_Express/3725641",
     "datetime": "2026-12-27T20:30:51+00:00",
-    "views": "16",
+    "views": "31",
     "text": "美国总统特朗普：伊朗人“不可靠”。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3725639",
     "datetime": "2026-12-27T20:29:51+00:00",
-    "views": "22",
+    "views": "37",
     "text": "美国总统特朗普：古巴在制造无人机和导弹，我很不高兴。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3725638",
     "datetime": "2026-12-27T20:29:31+00:00",
-    "views": "23",
+    "views": "38",
     "text": "美国总统特朗普：美国有机会解放古巴。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3725637",
     "datetime": "2026-12-27T20:28:11+00:00",
-    "views": "30",
+    "views": "42",
     "text": "塞尔维亚获选总统萨伊契奇称，炸药厂致命爆炸事故须彻查。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3725636",
     "datetime": "2026-12-27T20:18:51+00:00",
-    "views": "57",
+    "views": "64",
     "text": "据伊通社（IRNA）：伊朗军队在霍尔木兹海峡格什姆岛南部控制了一架属于美国军方的 MQM-170 无人机，该无人机随后被击落，坠入波斯湾。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3725635",
     "datetime": "2026-12-27T20:15:31+00:00",
-    "views": "63",
+    "views": "70",
     "text": "伊朗陆军：在格什姆岛以南击落一架美国 MQM-170 无人机。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3725634",
     "datetime": "2026-12-27T20:06:11+00:00",
-    "views": "81",
+    "views": "86",
     "text": "当地时间 27 日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3725632",
     "datetime": "2026-12-27T19:57:51+00:00",
-    "views": "97",
+    "views": "101",
     "text": "一名伊朗高级官员表示，美国本月早些时候向伊朗发出信息，要求进行直接会谈。德黑兰尚未作出回应。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3725631",
     "datetime": "2026-12-27T19:55:31+00:00",
-    "views": "98",
+    "views": "101",
     "text": "伊朗高级官员：德黑兰尚未作出回应。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3725630",
     "datetime": "2026-12-27T19:55:11+00:00",
-    "views": "98",
+    "views": "101",
     "text": "伊朗高级官员：美国本月早些时候向伊朗传达了要求直接对话的信息。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3725629",
     "datetime": "2026-12-27T19:53:51+00:00",
-    "views": "100",
+    "views": "103",
     "text": "法国 Mistral AI 在 11 月遭遇网络攻击\n法国人工智能初创企业 Mistral AI 在 11 月发生一起安全事件，部分沙箱环境受到影响。公司表示，这起发生在 11 月 3 日至 4 日的事件在数小时内得到控制，公司已采取措施加固平台。本次网络攻击仅波及少量受控沙箱环境。在地缘政治风险上升、AI 催生更多网络威胁的背景下，法国正着力提升防范网络入侵的能力。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3725628",
     "datetime": "2026-12-27T19:45:31+00:00",
-    "views": "106",
+    "views": "108",
     "text": "苏丹外交部长：苏丹召回驻埃塞俄比亚大使进行磋商。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3725627",
     "datetime": "2026-12-27T19:37:11+00:00",
-    "views": "116",
+    "views": "117",
     "text": "苏丹外交部长表示，苏丹已召回驻埃塞俄比亚亚的斯亚贝巴大使进行磋商。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3725626",
     "datetime": "2026-12-27T19:34:11+00:00",
-    "views": "115",
+    "views": "116",
     "text": "胡塞武装称一天内对沙特发动四次军事行动\n金十数据 12 月 28 日讯，当地时间 27 日，也门胡塞武装方面称，其武装力量当天实施了四次军事行动。第一轮行动再次对沙特首都利雅得的发电站发动袭击。第二轮行动针对沙特吉达港内四个目标实施打击，目标包括一座发电站、一处仓储设施、一座油罐，以及码头和集装箱码头内的其他目标。第三轮行动针对沙特吉赞省第 18 旅部队驻地实施打击。第四轮行动针对沙特首都利雅得的一处重要目标实施打击。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3725625",
     "datetime": "2026-12-27T19:33:51+00:00",
-    "views": "113",
+    "views": "114",
     "text": "胡塞武装称一天内对沙特发动四次军事行动\n当地时间 27 日，也门胡塞武装方面称，其武装力量当天实施了四次军事行动。第一轮行动再次对沙特首都利雅得的发电站发动袭击。第二轮行动针对沙特吉达港内四个目标实施打击，目标包括一座发电站、一处仓储设施、一座油罐，以及码头和集装箱码头内的其他目标。第三轮行动针对沙特吉赞省第 18 旅部队驻地实施打击。第四轮行动针对沙特首都利雅得的一处重要目标实施打击。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3725624",
     "datetime": "2026-12-27T19:28:31+00:00",
-    "views": "106",
+    "views": "107",
     "text": "苏丹国防部长：我们已完全控制东部边界，驱逐了敌人，并在埃塞俄比亚境内监视他们。",
     "media_only": false,
     "image_url": null,
@@ -10969,23 +10987,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3724419"
-  },
-  {
-    "post": "Financial_Express/3724418",
-    "datetime": "2026-12-25T20:34:31+00:00",
-    "views": "99",
-    "text": "芬兰国防部：周五，一架俄罗斯军用飞机涉嫌在芬兰湾上空侵犯芬兰领空。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3724418"
-  },
-  {
-    "post": "Financial_Express/3724417",
-    "datetime": "2026-12-25T20:33:51+00:00",
-    "views": "100",
-    "text": "马斯克：SpaceX AI 训练效率仍有较大提升空间\n金十数据 12 月 26 日讯，SpaceX(SPCX.O)创始人马斯克此前表示，公司仅需 20 天即可利用 22 万块英伟达 GB300 训练 3.6 万亿参数模型，训练数据量约 130 万亿 Token。Epoch AI 研究员估算，该训练计算量约为微软 MAI-Base-2 模型的数倍，马斯克随后进一步上调了计算量估算值，并指出目前训练仍以 BF16 为最低计算精度，未来采用 NVFP4 量化技术，并优化 NVLink 和以太网传输效率，仍有望进一步缩短训练时间。他指出，目前计算资源相对充足，GPU 之间的通信效率、网络带宽及大规模集群的故障处理仍是主要瓶颈。其中，星链团队将卫星网络通信优化技术应用于 AI 训练网络层，有效解决连接不稳定和数据包开销问题，成为此次大规模训练的重要技术支撑。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3724417"
   }
 ]
