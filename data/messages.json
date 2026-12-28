@@ -1,8 +1,35 @@
 [
   {
+    "post": "Financial_Express/3728361",
+    "datetime": "2026-12-28T21:10:31+00:00",
+    "views": "3",
+    "text": "美国参议员沃纳：与政府官员就古巴问题的通话令人不满意。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3728361"
+  },
+  {
+    "post": "Financial_Express/3728360",
+    "datetime": "2026-12-28T21:09:51+00:00",
+    "views": "10",
+    "text": "收集键盘、鼠标操作信息 Anthropic 应用被指是“间谍软件”\n金十数据 12 月 29 日讯，据外媒报道，Anthropic(ANT.O)因在 Claude 桌面应用中秘密测试设备监测工具引发隐私争议。该工具原本用于识别批量注册账户及转售 Claude 访问权限的行为，但有用户分析发现，其在离线测试中执行了 153 次系统查询，并收集键盘、鼠标操作次数及用户权限等设备信息。大量网友将这一行径称为“间谍软件”。Anthropic Claude Code 团队成员 Addy Osmani 表示，该测试并未读取用户聊天记录，公司已将其关闭，未来若重新用于防止滥用，将进一步说明工作原理。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3728360"
+  },
+  {
+    "post": "Financial_Express/3728359",
+    "datetime": "2026-12-28T21:09:31+00:00",
+    "views": "13",
+    "text": "法国财政部遭网络入侵\n金十数据 12 月 29 日讯，法国经济与财政部 12 月 28 日披露，官方地籍查询网站在 12 月 23 日至 24 日夜间遭网络入侵，用户账户及地籍资料被盗，涉及地块、房产和业主信息，具体受影响规模仍在调查。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3728359"
+  },
+  {
     "post": "Financial_Express/3728358",
     "datetime": "2026-12-28T21:08:31+00:00",
-    "views": "5",
+    "views": "21",
     "text": "Block 公司一份金额 1.5 亿美元的股东诉讼和解协议，已获得法院初步批准。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +38,7 @@
   {
     "post": "Financial_Express/3728356",
     "datetime": "2026-12-28T21:07:11+00:00",
-    "views": "19",
+    "views": "28",
     "text": "古巴国家主席迪亚斯‑卡内尔：古美外交关系在奥巴马任内通过对话得以恢复，然而之后几届美国政府破坏了双方合作取得的进展。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +47,7 @@
   {
     "post": "Financial_Express/3728357",
     "datetime": "2026-12-28T21:07:11+00:00",
-    "views": "19",
+    "views": "28",
     "text": "古巴国家主席迪亚斯‑卡内尔：古巴寻求与美国发展友好关系，仍愿意在平等以及尊重古巴主权的前提下，和华盛顿方面开展建设性对话。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +56,7 @@
   {
     "post": "Financial_Express/3728355",
     "datetime": "2026-12-28T21:06:51+00:00",
-    "views": "17",
+    "views": "25",
     "text": "古巴国家主席迪亚斯-卡内尔：古巴永远不会攻击美国或任何其他国家，但会捍卫本国主权；哈瓦那一直保持克制，防止军事冲突升级。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +65,7 @@
   {
     "post": "Financial_Express/3728354",
     "datetime": "2026-12-28T21:06:11+00:00",
-    "views": "17",
+    "views": "25",
     "text": "金十图示：2026 年 12 月 28 日（周一）全球股市指数-美洲市场（收盘）",
     "media_only": false,
     "image_url": null,
@@ -47,7 +74,7 @@
   {
     "post": "Financial_Express/3728353",
     "datetime": "2026-12-28T21:05:52+00:00",
-    "views": "18",
+    "views": "26",
     "text": "金十图示：2026 年 12 月 28 日（周一）美股热门股票行情一览（美股收盘）",
     "media_only": false,
     "image_url": null,
@@ -56,7 +83,7 @@
   {
     "post": "Financial_Express/3728352",
     "datetime": "2026-12-28T21:05:51+00:00",
-    "views": "18",
+    "views": "26",
     "text": "金十图示：2026 年 12 月 28 日（周一）热门中概股行情一览（美股收盘）",
     "media_only": false,
     "image_url": null,
@@ -65,7 +92,7 @@
   {
     "post": "Financial_Express/3728351",
     "datetime": "2026-12-28T21:05:31+00:00",
-    "views": "17",
+    "views": "25",
     "text": "美国钢铁公司截至 12 月 26 日当周产能利用率为 76.8%。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +101,7 @@
   {
     "post": "Financial_Express/3728350",
     "datetime": "2026-12-28T21:03:11+00:00",
-    "views": "20",
+    "views": "26",
     "text": "法国财政部遭到黑客攻击。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +110,7 @@
   {
     "post": "Financial_Express/3728349",
     "datetime": "2026-12-28T21:02:51+00:00",
-    "views": "20",
+    "views": "25",
     "text": "塞尔维亚公布总统选举初步计票结果 萨伊契奇获胜\n当地时间 12 月 28 日，塞尔维亚共和国选举委员会公布总统选举初步计票结果，由公民团体“学生再次获胜”推举的候选人拉多米尔·萨伊契奇获胜。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -92,7 +119,7 @@
   {
     "post": "Financial_Express/3728347",
     "datetime": "2026-12-28T21:01:11+00:00",
-    "views": "23",
+    "views": "26",
     "text": "美股收盘：三大股指收跌 金龙指数跌 2.7%\n金十数据 12 月 29 日讯，美股周一收盘，道指初步收跌 0.11%，标普 500 指数跌 0.16%，纳指跌 0.38%。Anthropic(ANT.O)跌 1.8%，美国稀土公司(USAR.O)涨超 13%，SK 海力士(SKHY.O)跌 2.3%，英伟达(NVDA.O)微涨。纳斯达克中国金龙指数收跌 2.77%，哔哩哔哩(BILI.O)跌 8%，阿里巴巴(BABA.N)跌超 2%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +128,7 @@
   {
     "post": "Financial_Express/3728348",
     "datetime": "2026-12-28T21:01:11+00:00",
-    "views": "25",
+    "views": "28",
     "text": "美股收盘：三大股指集体收跌\n道指跌 0.11%，标普 500 指数跌 0.16%，纳指跌 0.38%。Moderna 跌 6.39%，Expand Energy 跌 4.39%，RKLB 跌 3.96%，罗宾汉跌 3.67%，EQT 公平跌 3.61%，Coinbase Global 跌 3.58%。“七姐妹”方面：英伟达涨 0.01%，亚马逊跌 0.06%，苹果跌 0.55%，微软跌 0.62%，Meta Platforms 跌 1.06%，谷歌跌 1.19%，特斯拉跌 1.95%。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +137,7 @@
   {
     "post": "Financial_Express/3728346",
     "datetime": "2026-12-28T21:00:51+00:00",
-    "views": "22",
+    "views": "24",
     "text": "韩国 12 月非制造业信心指数降至 100.6。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +146,7 @@
   {
     "post": "Financial_Express/3728345",
     "datetime": "2026-12-28T21:00:32+00:00",
-    "views": "24",
+    "views": "25",
     "text": "韩国 12 月制造业信心指数跌至 100.8。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +155,7 @@
   {
     "post": "Financial_Express/3728344",
     "datetime": "2026-12-28T21:00:31+00:00",
-    "views": "24",
+    "views": "25",
     "text": "墨西哥总统：支持就当前古巴局势召开联合国安理会会议\n当地时间 12 月 28 日，墨西哥总统辛鲍姆在社交媒体上发文表示，她已同联合国秘书长古特雷斯和古巴国家主席迪亚斯-卡内尔通电话，重申墨西哥在古巴问题上的立场，并支持就当前局势召开联合国安理会会议，以推动和平与对话。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -137,7 +164,7 @@
   {
     "post": "Financial_Express/3728342",
     "datetime": "2026-12-28T21:00:11+00:00",
-    "views": "23",
+    "views": "24",
     "text": "国际油价 28 日下跌\n截至当天收盘，纽约商品交易所 2 月交货的轻质原油期货价格下跌 1.04 美元，收于每桶 79.89 美元，跌幅为 1.29%；2 月交货的伦敦布伦特原油期货价格下跌 65 美分，收于每桶 90.15 美元，跌幅为 0.72%。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +173,7 @@
   {
     "post": "Financial_Express/3728343",
     "datetime": "2026-12-28T21:00:11+00:00",
-    "views": "24",
+    "views": "25",
     "text": "纳斯达克中国金龙指数收跌 2.79%\nMAAS 跌 15.35%，陆金所控股跌 10.75%，FXHO 跌 10.22%，哔哩哔哩跌 8.07%，360 数科跌 7.49%。",
     "media_only": false,
     "image_url": null,
@@ -30121,14 +30148,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3724995"
-  },
-  {
-    "post": "Financial_Express/3724994",
-    "datetime": "2026-12-26T21:09:11+00:00",
-    "views": "117",
-    "text": "以军称打死黎真主党武装总参谋长，将真主党造成重大打击\n金十数据 12 月 27 日讯，以军称打死黎真主党武装总参谋长比拉尔·阿布·伊萨。据 AXIOS 网站记者称，这是埃森科特领导的新一届以色列政府于本月初上台以来，以色列国防军实施的最重要一次打击行动。如果阿布·伊萨身亡，将真主党造成重大打击。与此同时，真主党支持者正在举行示威，抗议黎巴嫩政府推动解散真主党军事部门。一名以色列国防军高级军官表示，此次袭击及其实施时机，与黎巴嫩国内政治事件无关。“我们一直在关注黎巴嫩局势，但之所以将阿布·伊萨列为打击目标，是因为他对以色列构成迫在眉睫的威胁，而不是为了在黎巴嫩国内支持政府。此次袭击完全是出于以色列自身利益。它将如何影响黎巴嫩局势，还有待观察。”",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3724994"
   }
 ]
