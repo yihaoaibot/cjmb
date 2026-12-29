@@ -1,8 +1,98 @@
 [
   {
+    "post": "Financial_Express/3730241",
+    "datetime": "2026-12-29T14:16:31+00:00",
+    "views": "2",
+    "text": "谷歌：产品和运营继续正常运行，我们已发现多起试图访问、蒸馏或窃取谷歌及其他人工智能公司人工智能模型代码的行为。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730241"
+  },
+  {
+    "post": "Financial_Express/3730238",
+    "datetime": "2026-12-29T14:16:13+00:00",
+    "views": "6",
+    "text": "谷歌：没有迹象表明存在模型篡改、内部人员参与，或对客户、用户或训练数据的未经授权访问。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730238"
+  },
+  {
+    "post": "Financial_Express/3730239",
+    "datetime": "2026-12-29T14:16:13+00:00",
+    "views": "6",
+    "text": "谷歌：攻击者利用涉及员工凭证的漏洞，获取了两个广泛可用的 AI 模型版本的代码副本。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730239"
+  },
+  {
+    "post": "Financial_Express/3730240",
+    "datetime": "2026-12-29T14:16:13+00:00",
+    "views": "6",
+    "text": "谷歌：没有迹象表明肇事者访问了我们的其他模型，包括我们尚未发布的下一代产品。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730240"
+  },
+  {
+    "post": "Financial_Express/3730237",
+    "datetime": "2026-12-29T14:16:12+00:00",
+    "views": "6",
+    "text": "谷歌：2026 年 12 月 24 日和 25 日，谷歌遭遇网络入侵，入侵对象为一个托管 Gemini 模型的独立云测试环境。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730237"
+  },
+  {
+    "post": "Financial_Express/3730236",
+    "datetime": "2026-12-29T14:15:51+00:00",
+    "views": "7",
+    "text": "谷歌：攻击者利用员工凭证漏洞实施入侵。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730236"
+  },
+  {
+    "post": "Financial_Express/3730235",
+    "datetime": "2026-12-29T14:15:31+00:00",
+    "views": "11",
+    "text": "谷歌：产品和运营继续正常运行。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730235"
+  },
+  {
+    "post": "Financial_Express/3730234",
+    "datetime": "2026-12-29T14:15:13+00:00",
+    "views": "12",
+    "text": "Alphabet 盘前股价回落，下跌 0.4%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730234"
+  },
+  {
+    "post": "Financial_Express/3730233",
+    "datetime": "2026-12-29T14:15:12+00:00",
+    "views": "12",
+    "text": "谷歌：2026 年 12 月 24 日至 25 日，谷歌遭遇网络入侵，入侵目标为托管 Gemini 模型的独立云测试环境。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730233"
+  },
+  {
+    "post": "Financial_Express/3730232",
+    "datetime": "2026-12-29T14:14:51+00:00",
+    "views": "14",
+    "text": "谷歌：攻击者利用涉及员工凭证的漏洞，从两款广泛使用的人工智能模型的版本中获取了代码副本。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730232"
+  },
+  {
     "post": "Financial_Express/3730231",
     "datetime": "2026-12-29T14:14:31+00:00",
-    "views": "3",
+    "views": "46",
     "text": "谷歌：没有迹象表明攻击者访问了其他模型。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +101,7 @@
   {
     "post": "Financial_Express/3730230",
     "datetime": "2026-12-29T14:14:11+00:00",
-    "views": "8",
+    "views": "50",
     "text": "谷歌表示，未有任何客户数据或训练数据被访问。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +110,7 @@
   {
     "post": "Financial_Express/3730229",
     "datetime": "2026-12-29T14:13:52+00:00",
-    "views": "15",
+    "views": "55",
     "text": "谷歌：安全团队于 12 月 24 日和 25 日发现网络入侵。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +119,7 @@
   {
     "post": "Financial_Express/3730228",
     "datetime": "2026-12-29T14:13:51+00:00",
-    "views": "15",
+    "views": "55",
     "text": "谷歌：测试环境发生未经授权的数据外泄。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +128,7 @@
   {
     "post": "Financial_Express/3730227",
     "datetime": "2026-12-29T14:13:31+00:00",
-    "views": "16",
+    "views": "55",
     "text": "民调：美国民众对军事打击古巴“极不欢迎”\n当地时间 28 日，美国方面公布的一项民调显示，多数美国民众对特朗普政府军事打击古巴持反对态度，这一决定“极其不受欢迎”。美国有线电视新闻网（CNN）首席数据分析师哈里·恩滕当天在节目中说，福克斯新闻频道今年夏季一项民调结果显示，针对美国动用武力迫使古巴最高领导层更迭，选民的净支持率为负 29 个百分点，即反对者占比较支持者占比多出 29 个百分点。在独立选民群体中，反对这种做法的比例更高，净支持率为负 39 个百分点。恩滕指出，与对伊朗发动军事行动相比，美国民众对军事打击古巴的反对态度更加强烈。福克斯新闻频道今年 1 月的民调显示，美国民众对军事打击伊朗的净支持率为负 16 个百分点。（央视新闻）",
     "media_only": false,
     "image_url": null,
@@ -47,7 +137,7 @@
   {
     "post": "Financial_Express/3730226",
     "datetime": "2026-12-29T14:13:11+00:00",
-    "views": "20",
+    "views": "56",
     "text": "意大利批准 2027 年继续向乌克兰运送武器。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +146,7 @@
   {
     "post": "Financial_Express/3730225",
     "datetime": "2026-12-29T14:12:52+00:00",
-    "views": "21",
+    "views": "57",
     "text": "乌克兰无人机在俄罗斯别尔哥罗德边境地区造成一人死亡。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +155,7 @@
   {
     "post": "Financial_Express/3730224",
     "datetime": "2026-12-29T14:12:51+00:00",
-    "views": "22",
+    "views": "58",
     "text": "也门武装部队称，在“也门黎明”行动框架下，已在多条战线发动 1237 次打击，军方还通报摧毁或损坏 109 件军事装备。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +164,7 @@
   {
     "post": "Financial_Express/3730223",
     "datetime": "2026-12-29T14:10:31+00:00",
-    "views": "64",
+    "views": "99",
     "text": "赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用\n\n中共中央政治局常委、全国人大常委会委员长赵乐际 29 日下午同列席十四届全国人大常委会第二十六次会议的全国人大代表座谈交流。他强调，人大代表要深入学习贯彻党的二十届五中全会、中央经济工作会议精神，依法履行代表职责，推动人大工作高质量发展。\n座谈会上，代表们围绕全国人大常委会工作和常委会工作报告稿起草提出意见建议。赵乐际认真倾听，和代表深入交流。他说，今年是中国共产党成立 105 周年，是“十五五”开局之年。以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，推动党和国家事业取得新进展新成效。全国人大常委会坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会精神，稳中求进、履职尽责，扎实有效推进立法、监督、代表、对外交往、自身建设等工作。全国人大代表围绕党和国家工作大局，立足职能职责，认真参加审议和表决，参与常委会、专门委员会工作，密切联系人民群众，道实情、出实招、求实效，在各自岗位上作出了积极贡献。\n赵乐际强调，代表履职要站稳政治立场，坚持党的领导，强化党的创新理论武装，忠实代表人民利益和意志参加行使国家权力。要密切联系群众，增进同人民群众的感情，倾听和反映人民群众意愿呼声，当好党和国家联系人民群众的桥梁。要把调查研究作为基本功，聚焦党中央重大决策部署，聚焦立法、监督等重点任务，深入调研和思考，提出务实可行的意见建议。要坚持依法、有序、规范履职，严格依法按程序办事，遵守纪律和要求，按照统一组织和安排积极参加有关活动。要维护代表良好形象，在担当奉献、改进作风、遵纪守法方面发挥示范作用，廉洁自律、公道正派，自觉接受原选举单位和人民群众的监督。\n赵乐际指出，本次常委会会议审议了关于召开十四届全国人大五次会议的决定。开好大会，对于动员全国各族人民凝心聚力贯彻落实党中央决策部署，以实际行动迎接党的二十一大胜利召开，具有重要意义。代表要认真做好准备工作，结合大会议程深入调查研究，认真研读讨论拟提请大会审议的法律草案，精心准备审议发言和议案建议，为完成大会各项任务贡献智慧和力量。\n中共中央政治局委员、全国人大常委会副委员长李鸿忠主持座谈会。（新华社）",
     "media_only": false,
     "image_url": null,
@@ -83,7 +173,7 @@
   {
     "post": "Financial_Express/3730222",
     "datetime": "2026-12-29T14:10:12+00:00",
-    "views": "59",
+    "views": "60",
     "text": "截至 11 月底，该国预算赤字占 GDP 比重从 2025 年同期的 6.4%降至 4.4%。",
     "media_only": false,
     "image_url": null,
