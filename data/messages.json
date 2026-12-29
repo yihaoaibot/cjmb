@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3730572",
+    "datetime": "2026-12-29T19:12:51+00:00",
+    "views": "3",
+    "text": "美国联邦调查局（FBI）正在调查谷歌最先进人工智能模型被盗一事。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3730572"
+  },
+  {
     "post": "Financial_Express/3730571",
     "datetime": "2026-12-29T19:11:31+00:00",
-    "views": "3",
+    "views": "7",
     "text": "布伦特原油失守 87 美元/桶，日内跌 1.14%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3730570",
     "datetime": "2026-12-29T19:07:11+00:00",
-    "views": "6",
+    "views": "69",
     "text": "费城半导体指数日内跌 2%\n费城半导体指数日内跌 2.00%，现报 9628.46 点。英伟达跌 1.53%，博通跌 1.33%，美光跌 4.57%，英特尔跌 1.56%，AMD 跌 1.67%，高通跌 1.11%，台积电跌 1.52%，阿斯麦跌 1.79%。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +29,7 @@
   {
     "post": "Financial_Express/3730569",
     "datetime": "2026-12-29T19:04:51+00:00",
-    "views": "68",
+    "views": "70",
     "text": "美国众议院民主党人计划于 1 月 5 日就古巴战争权力法案进行投票。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3730568",
     "datetime": "2026-12-29T19:03:31+00:00",
-    "views": "69",
+    "views": "71",
     "text": "中国代表当场驳斥美方造谣抹黑\n当地时间 12 月 29 日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，美方关于中国利用古巴开展情报活动的说法毫无事实依据，纯属无稽之谈。造谣抹黑不能成为美方对古巴军事打击、制裁封锁的理由。（CCTV 国际时讯）",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3730567",
     "datetime": "2026-12-29T19:00:51+00:00",
-    "views": "68",
+    "views": "70",
     "text": "恒指期货夜盘收跌 0.3%，报 22452 点，低水 44 点。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3730566",
     "datetime": "2026-12-29T19:00:11+00:00",
-    "views": "68",
+    "views": "70",
     "text": "恒指期货夜盘收跌 0.31%，报 22451.00 点，低水 45.09 点。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3730565",
     "datetime": "2026-12-29T18:57:11+00:00",
-    "views": "70",
+    "views": "100",
     "text": "苹果批准三星新一代 OLED 材料用于 iPhone 20 周年机型\n金十数据 12 月 30 日讯，据韩媒 The Elec 报道，苹果(AAPL.O)已批准三星显示新一代 OLED 材料 M17 用于 iPhone 20 周年机型，预计相关屏幕将于 2027 年 5 月至 6 月获准量产。新材料有望提升屏幕色彩表现和显示效果。苹果计划于 2027 年下半年推出周年纪念机型，但最终设计和产量尚未确定。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3730564",
     "datetime": "2026-12-29T18:55:11+00:00",
-    "views": "70",
+    "views": "100",
     "text": "巴西政府任命罗萨诺·马拉尼昂为巴西银行首席执行官。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +101,7 @@
   {
     "post": "Financial_Express/3730561",
     "datetime": "2026-12-29T18:43:31+00:00",
-    "views": "115",
+    "views": "145",
     "text": "纽约期金失守 3560 美元/盎司，日内跌 1.20%。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +110,7 @@
   {
     "post": "Financial_Express/3730560",
     "datetime": "2026-12-29T18:42:51+00:00",
-    "views": "117",
+    "views": "147",
     "text": "美国众议院民主党计划在 1 月 5 日就古巴相关战争权力决议举行投票，以此反对特朗普发起的军事打击。",
     "media_only": false,
     "image_url": null,
@@ -43090,32 +43099,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3725624"
-  },
-  {
-    "post": "Financial_Express/3725623",
-    "datetime": "2026-12-27T19:14:51+00:00",
-    "views": "128",
-    "text": "以色列逮捕 100 名抗议者，内塔尼亚胡为重新掌权制造混乱。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3725623"
-  },
-  {
-    "post": "Financial_Express/3725622",
-    "datetime": "2026-12-27T19:13:51+00:00",
-    "views": "128",
-    "text": "也门胡塞武装称袭击了沙特首都利雅得的一个“敏感目标”。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3725622"
-  },
-  {
-    "post": "Financial_Express/3725621",
-    "datetime": "2026-12-27T19:13:11+00:00",
-    "views": "131",
-    "text": "古巴国家主席警告美国勿发动军事攻击：古巴不寻求战争，但也不惧怕战争\n金十数据 12 月 28 日讯，古巴国家主席表示，美国对古巴发动军事攻击是毫无正当理由的，也不具备合法性和法律依据。古巴不是美国的威胁，将来也永远不会成为美国的威胁。事实上，古巴从未对世界上任何其他国家构成过威胁。我们主张和平，促进各国之间的理解；而且毫无疑问，如果我们遭到攻击，我们也将捍卫我们的主权和领土完整。我们不想要战争，但我们不惧怕战争，我们将捍卫我们的主权直到最后。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3725621"
   }
 ]
