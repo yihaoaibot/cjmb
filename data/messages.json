@@ -1,8 +1,53 @@
 [
   {
+    "post": "Financial_Express/3732956",
+    "datetime": "2026-12-30T17:02:03+00:00",
+    "views": "7",
+    "text": "白银连续主力合约日内跌 3%，现报 9603.00 元。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732956"
+  },
+  {
+    "post": "Financial_Express/3732955",
+    "datetime": "2026-12-30T17:01:03+00:00",
+    "views": "28",
+    "text": "马来亚银行新加坡分行：威胁攻击者利用认证流程漏洞，并且通过另一处漏洞绕过第二因素认证。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732955"
+  },
+  {
+    "post": "Financial_Express/3732953",
+    "datetime": "2026-12-30T17:00:24+00:00",
+    "views": "43",
+    "text": "现货黄金失守 3520 美元/盎司，日内跌 0.69%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732953"
+  },
+  {
+    "post": "Financial_Express/3732954",
+    "datetime": "2026-12-30T17:00:24+00:00",
+    "views": "43",
+    "text": "现货白银日内跌 2%，现报 40.36 美元/盎司。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732954"
+  },
+  {
+    "post": "Financial_Express/3732952",
+    "datetime": "2026-12-30T17:00:23+00:00",
+    "views": "43",
+    "text": "纽约期金失守 3530 美元/盎司，日内跌 0.97%。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732952"
+  },
+  {
     "post": "Financial_Express/3732951",
     "datetime": "2026-12-30T17:00:03+00:00",
-    "views": "8",
+    "views": "50",
     "text": "夜盘期货收盘\n国际铜夜盘收涨 0.62%，沪铜收涨 0.42%，沪铝收跌 1.63%，沪锌收跌 1.56%，沪铅收跌 1.00%，沪镍收平，沪锡收跌 1.88%。氧化铝夜盘收跌 0.42%，铝合金收跌 0.23%。不锈钢夜盘收涨 1.53%。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +56,7 @@
   {
     "post": "Financial_Express/3732950",
     "datetime": "2026-12-30T16:59:44+00:00",
-    "views": "17",
+    "views": "54",
     "text": "马来亚银行新加坡分行通报，网络安全事件源于 Maybank2u 新加坡个人网银平台认证流程存在漏洞。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +65,7 @@
   {
     "post": "Financial_Express/3732949",
     "datetime": "2026-12-30T16:57:04+00:00",
-    "views": "48",
+    "views": "71",
     "text": "波兰总统发言人表示，波兰总统任命雅罗斯瓦夫·库亚夫斯基为央行货币政策委员会成员。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +74,7 @@
   {
     "post": "Financial_Express/3732948",
     "datetime": "2026-12-30T16:57:03+00:00",
-    "views": "49",
+    "views": "72",
     "text": "古巴驻联合国大使：古巴领导人中无人考虑流亡。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +83,7 @@
   {
     "post": "Financial_Express/3732947",
     "datetime": "2026-12-30T16:54:24+00:00",
-    "views": "51",
+    "views": "70",
     "text": "马斯克：未来几年将是柏林超级工厂的重要时期。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +92,7 @@
   {
     "post": "Financial_Express/3732946",
     "datetime": "2026-12-30T16:54:23+00:00",
-    "views": "51",
+    "views": "69",
     "text": "古巴驻联合国大使：美方未提供任何古巴构成威胁的证据。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +101,7 @@
   {
     "post": "Financial_Express/3732945",
     "datetime": "2026-12-30T16:53:44+00:00",
-    "views": "83",
+    "views": "98",
     "text": "马斯克：未来几年对柏林超级工厂而言将是关键时期。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +110,7 @@
   {
     "post": "Financial_Express/3732944",
     "datetime": "2026-12-30T16:53:23+00:00",
-    "views": "84",
+    "views": "98",
     "text": "古巴驻联合国大使：古巴有权自卫。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +119,7 @@
   {
     "post": "Financial_Express/3732943",
     "datetime": "2026-12-30T16:52:23+00:00",
-    "views": "83",
+    "views": "96",
     "text": "古巴常驻联合国代表：美国未提供任何证据证明古巴构成威胁。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +128,7 @@
   {
     "post": "Financial_Express/3732942",
     "datetime": "2026-12-30T16:52:03+00:00",
-    "views": "83",
+    "views": "95",
     "text": "古巴常驻联合国代表：古巴希望与美国建立建设性关系。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +137,7 @@
   {
     "post": "Financial_Express/3732941",
     "datetime": "2026-12-30T16:51:43+00:00",
-    "views": "82",
+    "views": "94",
     "text": "古巴常驻联合国代表：遭美国袭击的仓库属于古巴军方。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +146,7 @@
   {
     "post": "Financial_Express/3732940",
     "datetime": "2026-12-30T16:50:43+00:00",
-    "views": "82",
+    "views": "92",
     "text": "古巴常驻联合国代表：古巴从未获取用于攻击美国的武器。古巴有权自卫。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +155,7 @@
   {
     "post": "Financial_Express/3732939",
     "datetime": "2026-12-30T16:49:43+00:00",
-    "views": "82",
+    "views": "92",
     "text": "古巴常驻联合国代表：古巴重申，美国发动袭击毫无正当理由。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +164,7 @@
   {
     "post": "Financial_Express/3732938",
     "datetime": "2026-12-30T16:49:03+00:00",
-    "views": "82",
+    "views": "91",
     "text": "古巴常驻联合国代表：古巴不会在压力下与美国谈判。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +173,7 @@
   {
     "post": "Financial_Express/3732937",
     "datetime": "2026-12-30T16:48:43+00:00",
-    "views": "80",
+    "views": "89",
     "text": "古巴常驻联合国代表表示，古巴与美国之间没有进行任何谈判。",
     "media_only": false,
     "image_url": null,
@@ -41668,14 +41713,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3728173"
-  },
-  {
-    "post": "Financial_Express/3728172",
-    "datetime": "2026-12-28T17:01:51+00:00",
-    "views": "134",
-    "text": "伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算计。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728172"
   }
 ]
