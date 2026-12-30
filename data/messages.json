@@ -1,8 +1,17 @@
 [
   {
+    "post": "Financial_Express/3732869",
+    "datetime": "2026-12-30T15:36:04+00:00",
+    "views": "1",
+    "text": "报道：SpaceX 曾暗中使用 Anthropic 的人工智能训练 Grok\n马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断。上月，马斯克旗下 SpaceX 与特斯拉的工程师收到通知：他们对 Anthropic 人工智能模型的使用权限将 “立即停用”。六名现任及前员工透露，这些工程师长期依靠 Anthropic 的 Claude 以及其他 AI 辅助日常工作与代码编写；其中两名人士证实，SpaceX 工程师还暗中拿 Anthropic 的模型来训练 Grok。三名知情人士称，Anthropic 高层了解 SpaceX 工程师操作的全貌后，向 SpaceX 管理层提出抗议。随后 SpaceX 关闭员工访问通道，特斯拉员工也同步失去权限。六名知情人士表示，SpaceX 叫停了由数百名工作人员参与、借助 Anthropic 模型训练 Grok 的项目。十余名 SpaceX 现任、前员工受访时称，一年多以来，SpaceX 一直借助 Anthropic 的模型优化 Grok，每次被 Anthropic 封禁后都会寻找新的规避办法。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3732869"
+  },
+  {
     "post": "Financial_Express/3732868",
     "datetime": "2026-12-30T15:33:24+00:00",
-    "views": "18",
+    "views": "20",
     "text": "SpaceX(SPCX.O)下跌 2%，触及盘中低点。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +20,7 @@
   {
     "post": "Financial_Express/3732867",
     "datetime": "2026-12-30T15:32:04+00:00",
-    "views": "37",
+    "views": "38",
     "text": "SpaceX 和特斯拉被切断了对 Anthropic 人工智能模型的访问。SpaceX 和特斯拉依靠 Claude 协助工作和编程。SpaceX 曾秘密使用 Claude 训练 Grok。",
     "media_only": false,
     "image_url": null,
@@ -20,8 +29,8 @@
   {
     "post": "Financial_Express/3732866",
     "datetime": "2026-12-30T15:31:43+00:00",
-    "views": "57",
-    "text": "据纽约时报：SpaceX 曾秘密使用 Claude 训练 Grok。\n😁2",
+    "views": "120",
+    "text": "马斯克被曝借对手 AI 训练 Grok Anthropic 切断访问权限\n金十数据 12 月 30 日讯，据纽约时报报道，上个月，马斯克旗下 SpaceX 和特斯拉的工程师收到通知，称其使用 Anthropic 人工智能模型的权限将“立即停用”。据六名现任及前任员工透露，这些工程师高度依赖 Anthropic 旗下 Claude 及其他人工智能工具辅助工作和编程，其中两人还表示，SpaceX 工程师还曾秘密利用 Anthropic 的人工智能模型训练聊天机器人 Grok。利用一个人工智能模型的回答训练另一个模型，即所谓的“蒸馏”，已成为科技行业普遍采用的做法，但 Anthropic 及大多数其他公司的服务条款均禁止这种行为，并正在加大打击力度。三名知情人士透露，Anthropic 高管在了解到 SpaceX 工程师相关行为的规模后，向 SpaceX 管理层提出交涉，随后 SpaceX 关闭了员工的访问权限，特斯拉员工也失去了访问权限。另据六名知情人士透露，SpaceX 还叫停了涉及数百名员工利用 Anthropic 人工智能模型训练 Grok 的项目。这一事件凸显出科技企业在人工智能竞赛中不惜采取各种手段追赶竞争对手，同时彼此之间又形成了高度依赖关系。\n😁3",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3732866"
@@ -29,7 +38,7 @@
   {
     "post": "Financial_Express/3732865",
     "datetime": "2026-12-30T15:31:04+00:00",
-    "views": "47",
+    "views": "48",
     "text": "美国至 12 月 25 日当周 EIA 蒸馏燃油产量引伸需求数据 498.69 万桶/日，前值 539.27 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +47,7 @@
   {
     "post": "Financial_Express/3732864",
     "datetime": "2026-12-30T15:31:03+00:00",
-    "views": "48",
+    "views": "49",
     "text": "美国至 12 月 25 日当周 EIA 精炼厂设备利用率 97.3%，预期 98%，前值 98.2%。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +56,7 @@
   {
     "post": "Financial_Express/3732862",
     "datetime": "2026-12-30T15:30:44+00:00",
-    "views": "50",
+    "views": "51",
     "text": "美国至 12 月 25 日当周 EIA 车用汽油总产量引伸需求数据 957.97 万桶/日，前值 957.44 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +65,7 @@
   {
     "post": "Financial_Express/3732863",
     "datetime": "2026-12-30T15:30:44+00:00",
-    "views": "52",
+    "views": "53",
     "text": "美国至 12 月 25 日当周 EIA 原油库存 496 万桶，预期-210 万桶，前值 82.8 万桶。\n美国至 12 月 25 日当周 EIA 汽油库存 -46.3 万桶，预期 325.8 万桶，前值 87.7 万桶。\n美国至 12 月 25 日当周 EIA 精炼油库存 438.3 万桶，预期 256.2 万桶，前值 166.1 万桶。\n美国至 12 月 25 日当周 EIA 取暖油库存 -78.5 万桶，前值 43.8 万桶。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +74,7 @@
   {
     "post": "Financial_Express/3732861",
     "datetime": "2026-12-30T15:30:43+00:00",
-    "views": "49",
+    "views": "50",
     "text": "美国至 12 月 25 日当周 EIA 原油产量引伸需求数据 1948 万桶/日，前值 2052.9 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +83,7 @@
   {
     "post": "Financial_Express/3732859",
     "datetime": "2026-12-30T15:30:30+00:00",
-    "views": "48",
+    "views": "49",
     "text": "美国至 12 月 25 日当周 EIA 汽油产量 9.6 万桶/日，前值 3.9 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +92,7 @@
   {
     "post": "Financial_Express/3732860",
     "datetime": "2026-12-30T15:30:30+00:00",
-    "views": "49",
+    "views": "50",
     "text": "美国至 12 月 25 日当周 EIA 精炼油产量 -2.8 万桶/日，前值 2.7 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +101,7 @@
   {
     "post": "Financial_Express/3732857",
     "datetime": "2026-12-30T15:30:29+00:00",
-    "views": "49",
+    "views": "50",
     "text": "美国至 12 月 25 日当周 EIA 成品油进口 4.5 万桶/日，前值 4 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +110,7 @@
   {
     "post": "Financial_Express/3732858",
     "datetime": "2026-12-30T15:30:29+00:00",
-    "views": "47",
+    "views": "48",
     "text": "美国至 12 月 25 日当周 EIA 投产原油量 -22.5 万桶/日，前值 31.3 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +119,7 @@
   {
     "post": "Financial_Express/3732854",
     "datetime": "2026-12-30T15:30:25+00:00",
-    "views": "47",
+    "views": "48",
     "text": "美国至 12 月 25 日当周 EIA 取暖油库存 -78.5 万桶，前值 43.8 万桶。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +128,7 @@
   {
     "post": "Financial_Express/3732855",
     "datetime": "2026-12-30T15:30:25+00:00",
-    "views": "48",
+    "views": "49",
     "text": "美国至 12 月 25 日当周 EIA 新配方汽油库存 0.3 万桶，前值-0.1 万桶。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +137,7 @@
   {
     "post": "Financial_Express/3732856",
     "datetime": "2026-12-30T15:30:25+00:00",
-    "views": "49",
+    "views": "50",
     "text": "美国至 12 月 25 日当周 EIA 原油进口 -33.5 万桶，前值 127.6 万桶。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +146,7 @@
   {
     "post": "Financial_Express/3732852",
     "datetime": "2026-12-30T15:30:24+00:00",
-    "views": "45",
+    "views": "46",
     "text": "美国至 12 月 25 日当周 EIA 汽油库存 -46.3 万桶，预期 325.8 万桶，前值 87.7 万桶。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +155,7 @@
   {
     "post": "Financial_Express/3732853",
     "datetime": "2026-12-30T15:30:24+00:00",
-    "views": "46",
+    "views": "47",
     "text": "美国至 12 月 25 日当周 EIA 精炼油库存 438.3 万桶，预期 256.2 万桶，前值 166.1 万桶。",
     "media_only": false,
     "image_url": null,
@@ -41983,32 +41992,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3728055"
-  },
-  {
-    "post": "Financial_Express/3728054",
-    "datetime": "2026-12-28T15:36:11+00:00",
-    "views": "69",
-    "text": "特朗普驳斥空袭古巴违反国际法质疑\n金十数据 12 月 28 日讯，美国总统特朗普周一表示，他并未听说有关美军夜间空袭哈瓦那违反国际法的指控。特朗普当天在佛罗里达州海湖庄园回答记者提问时称，真正违反国际法的是古巴侵犯人权的行为，而非美国发动的军事打击。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728054"
-  },
-  {
-    "post": "Financial_Express/3728053",
-    "datetime": "2026-12-28T15:35:31+00:00",
-    "views": "70",
-    "text": "美国总统特朗普：现在开始的是对古巴的第一阶段行动，但这并非终点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728053"
-  },
-  {
-    "post": "Financial_Express/3728052",
-    "datetime": "2026-12-28T15:35:11+00:00",
-    "views": "100",
-    "text": "美国总统特朗普：第一阶段现在开始，但这并非终点。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728052"
   }
 ]
