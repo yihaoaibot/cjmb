@@ -1,8 +1,26 @@
 [
   {
+    "post": "Financial_Express/3733014",
+    "datetime": "2026-12-30T18:20:24+00:00",
+    "views": "16",
+    "text": "马斯克否认 Anthropic 切断合作 称是自己短暂暂停 SpaceX 和特斯拉使用其服务\n金十数据 12 月 31 日讯，马斯克发文驳斥《纽约时报》相关报道，称其充斥半真半假的信息和谎言。他表示，Grok 使用约 130 万亿 Token 进行训练，Anthropic(ANT.O)提供的少量编程示例并不重要。马斯克还澄清，近期是他因所谓“数据污染”争议，短暂暂停 SpaceX(SPCX.O)和特斯拉使用 Anthropic 服务，而非 Anthropic 主动切断合作。他认为，企业使用 Anthropic、OpenAI 或谷歌的 AI 工具处理数据，不应因此丧失对相关数据及知识产权的所有权，否则将导致企业数据无法正常使用。马斯克称，双方已迅速解决争议，他在几天内恢复了服务权限，特斯拉上周也与 Anthropic 签署了长期使用协议，目前双方合作关系良好。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3733014"
+  },
+  {
+    "post": "Financial_Express/3733013",
+    "datetime": "2026-12-30T18:18:43+00:00",
+    "views": "46",
+    "text": "马斯克：特斯拉(TSLA.O)上周与 Anthropic(ANT.O)签署了长期使用协议，与 Anthropic 的关系非常积极。",
+    "media_only": false,
+    "image_url": null,
+    "url": "https://t.me/Financial_Express/3733013"
+  },
+  {
     "post": "Financial_Express/3733012",
     "datetime": "2026-12-30T18:18:23+00:00",
-    "views": "7",
+    "views": "50",
     "text": "马斯克：与 Anthropic(ANT.O)的纠纷已本着常识迅速解决，我已在几天内恢复访问。",
     "media_only": false,
     "image_url": null,
@@ -11,8 +29,8 @@
   {
     "post": "Financial_Express/3733011",
     "datetime": "2026-12-30T18:18:03+00:00",
-    "views": "16",
-    "text": "马斯克回应纽约时报报道：是我方主动暂停使用 Anthropic，少量样本不影响 Grok 训练\n马斯克表示，《纽约时报》充斥半真半假的说法与彻头彻尾的谎言。2013 年，该报刊发了一篇关于特斯拉电量耗尽、需要拖车施救的完全捏造报道，车辆日志已经证实报道不实，这家媒体完全就是垃圾。\n关于 Grok，我们使用约 130 万亿 token 数据开展训练，少量 Anthropic 代码样本根本无关紧要。近期因为一项我称之为 “污染数据” 的争议，是我本人短暂叫停了 SpaceX 和特斯拉对 Anthropic 的使用。明确一点：不是他们切断我们，是我切断了他们。\n不能说 SpaceX、特斯拉的数据只要经过 Anthropic、OpenAI 或是谷歌模型处理，这些公司就以任何形式拥有这批数据。就像工程师使用别的软件做开发，不代表软件厂商就能拥有你的知识产权。这套逻辑对所有人都行不通。未来所有数据都会被多个人工智能模型处理，按这套说法，后续谁都无法使用数据，显然十分荒谬。我们和 Anthropic 的争议很快以合乎常理的方式解决，我几天内就恢复了访问权限。特斯拉上周和 Anthropic 签署长期使用协议，目前双方关系十分融洽。",
+    "views": "51",
+    "text": "马斯克回应纽约时报报道：是我方主动暂停使用 Anthropic，少量样本不影响 Grok 训练\n马斯克表示，《纽约时报》充斥半真半假的说法与彻头彻尾的谎言。2013 年，该报刊发了一篇关于特斯拉电量耗尽、需要拖车施救的完全捏造报道，车辆日志已经证实报道不实，这家媒体完全就是垃圾。\n关于 Grok，我们使用约 130 万亿 token 数据开展训练，少量 Anthropic 代码样本根本无关紧要。近期因为一项我称之为 “污染数据” 的争议，是我本人短暂叫停了 SpaceX 和特斯拉对 Anthropic 的使用。明确一点：不是他们切断我们，是我切断了他们。\n不能说 SpaceX、特斯拉的数据只要经过 Anthropic、OpenAI 或是谷歌模型处理，这些公司就以任何形式拥有这批数据。就像工程师使用别的软件做开发，不代表软件厂商就能拥有你的知识产权。\n这套逻辑对所有人都行不通。未来所有数据都会被多个人工智能模型处理，按这套说法，后续谁都无法使用数据，显然十分荒谬。\n我们和 Anthropic 的争议很快以合乎常理的方式解决，我几天内就恢复了访问权限。特斯拉上周和 Anthropic 签署长期使用协议，目前双方关系十分融洽。",
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3733011"
@@ -20,7 +38,7 @@
   {
     "post": "Financial_Express/3733010",
     "datetime": "2026-12-30T18:17:43+00:00",
-    "views": "19",
+    "views": "49",
     "text": "马斯克：最近，由于在所谓“受污染数据”相关问题上存在分歧，我曾短暂切断了 SpaceX(SPCX.O)和特斯拉(TSLA.O)对 Anthropic(ANT.O)的使用。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +47,7 @@
   {
     "post": "Financial_Express/3733009",
     "datetime": "2026-12-30T18:16:44+00:00",
-    "views": "32",
+    "views": "53",
     "text": "周三（12 月 30 日），美联储隔夜逆回购协议（RRP）使用规模为 6 亿美元（交易对手 1 家），上个交易日报 7.25 亿美元。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +56,7 @@
   {
     "post": "Financial_Express/3733008",
     "datetime": "2026-12-30T18:16:43+00:00",
-    "views": "32",
+    "views": "53",
     "text": "马斯克表示，他曾在 SpaceX 和特斯拉短暂减少对 Anthropic 的使用。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +65,7 @@
   {
     "post": "Financial_Express/3733007",
     "datetime": "2026-12-30T18:15:43+00:00",
-    "views": "39",
+    "views": "59",
     "text": "纳斯达克指数期货跌 1.00%，现报 27740.170 点；道琼斯指数期货跌 0.90%，现报 50355.300 点；标普 500 指数期货跌 0.95%，现报 7383.972 点。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +74,7 @@
   {
     "post": "Financial_Express/3733006",
     "datetime": "2026-12-30T18:15:03+00:00",
-    "views": "46",
+    "views": "65",
     "text": "空中客车料将实现 2026 年交付超过 850 架飞机的目标。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +83,7 @@
   {
     "post": "Financial_Express/3733005",
     "datetime": "2026-12-30T18:14:43+00:00",
-    "views": "48",
+    "views": "65",
     "text": "美国联邦航空管理局（FAA）禁止美国航空公司飞越古巴东部空域，禁令持续至北京时间 1 月 2 日凌晨 3:00（美国东部时间 1 月 1 日下午 2:00，格林威治时间 19:00）。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +92,7 @@
   {
     "post": "Financial_Express/3733004",
     "datetime": "2026-12-30T18:13:43+00:00",
-    "views": "58",
+    "views": "70",
     "text": "美国联邦航空管理局（FAA）禁止美国航空公司飞入古巴东部空域，禁令有效期至美国东部时间 1 月 1 日 14 时，即格林尼治标准时间 19 时。",
     "media_only": false,
     "image_url": null,
@@ -83,7 +101,7 @@
   {
     "post": "Financial_Express/3733003",
     "datetime": "2026-12-30T18:12:43+00:00",
-    "views": "62",
+    "views": "72",
     "text": "哥伦比亚 De La Espriella 下令打击非法矿业活动。",
     "media_only": false,
     "image_url": null,
@@ -92,7 +110,7 @@
   {
     "post": "Financial_Express/3733002",
     "datetime": "2026-12-30T18:11:24+00:00",
-    "views": "69",
+    "views": "79",
     "text": "美国联邦航空管理局延长对美国航空公司在古巴东部空域的限制，该限制与早前美国军事打击有关。",
     "media_only": false,
     "image_url": null,
@@ -101,7 +119,7 @@
   {
     "post": "Financial_Express/3733001",
     "datetime": "2026-12-30T18:11:23+00:00",
-    "views": "70",
+    "views": "80",
     "text": "印度发布通知，划界委员会任期为两年。任命首席选举专员贾内什・库马尔为划界委员会当然成员。任命最高法院退休法官萨蒂什・钱德拉・夏尔马为划界委员会主席。",
     "media_only": false,
     "image_url": null,
@@ -110,7 +128,7 @@
   {
     "post": "Financial_Express/3733000",
     "datetime": "2026-12-30T18:11:03+00:00",
-    "views": "71",
+    "views": "81",
     "text": "美国联邦航空管理局（FAA）延长了针对美国航空公司飞越古巴东部空域的飞行限制，该限制与此前美国军方的空袭行动有关。",
     "media_only": false,
     "image_url": null,
@@ -119,7 +137,7 @@
   {
     "post": "Financial_Express/3732999",
     "datetime": "2026-12-30T18:10:23+00:00",
-    "views": "76",
+    "views": "86",
     "text": "胡塞武装：在过去 24 小时内，沙特阿拉伯的战斗机进行了 244 次空袭和导弹攻击。自冲突升级以来，沙特和美国的空袭总数已达到 10316 次。",
     "media_only": false,
     "image_url": null,
@@ -128,7 +146,7 @@
   {
     "post": "Financial_Express/3732998",
     "datetime": "2026-12-30T18:09:44+00:00",
-    "views": "77",
+    "views": "87",
     "text": "巴西最高法院大法官莫赖斯驳回减轻前总统博索纳罗刑期的请求。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +155,7 @@
   {
     "post": "Financial_Express/3732997",
     "datetime": "2026-12-30T18:09:43+00:00",
-    "views": "77",
+    "views": "87",
     "text": "印度政府任命已退休的最高法院法官萨蒂什·钱德拉·夏尔马为选区划分委员会主席。",
     "media_only": false,
     "image_url": null,
@@ -146,7 +164,7 @@
   {
     "post": "Financial_Express/3732996",
     "datetime": "2026-12-30T18:09:23+00:00",
-    "views": "78",
+    "views": "88",
     "text": "据 CNN：巴西最高法院大法官莫拉埃斯驳回了减轻前总统博索纳罗刑期的请求。",
     "media_only": false,
     "image_url": null,
@@ -155,7 +173,7 @@
   {
     "post": "Financial_Express/3732995",
     "datetime": "2026-12-30T18:08:03+00:00",
-    "views": "84",
+    "views": "92",
     "text": "印度政府发布公告，宣布成立选区划分委员会。",
     "media_only": false,
     "image_url": null,
@@ -41659,14 +41677,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3728235"
-  },
-  {
-    "post": "Financial_Express/3728234",
-    "datetime": "2026-12-28T18:20:31+00:00",
-    "views": "116",
-    "text": "声明称，乍得议员已通过多项法案，授权总统与坎科科能源（CANCOCO Energy）以及乍得石油有限公司（PetroChad Limited）签署产量分成合同。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728234"
   }
 ]
