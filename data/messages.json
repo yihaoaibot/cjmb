@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3732874",
     "datetime": "2026-12-30T15:40:23+00:00",
-    "views": "1",
+    "views": "2",
     "text": "伊朗第一副总统阿雷夫：伊朗绝不好战，我们追求和平，但也必须为下一场战争做好充分准备。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3732873",
     "datetime": "2026-12-30T15:39:23+00:00",
-    "views": "2",
+    "views": "33",
     "text": "Snap 同意禁止整容滤镜，并关闭青少年内容的点赞功能。",
     "media_only": false,
     "image_url": null,
@@ -20,7 +20,7 @@
   {
     "post": "Financial_Express/3732872",
     "datetime": "2026-12-30T15:39:04+00:00",
-    "views": "2",
+    "views": "33",
     "text": "Snap 达成和解协议，将青少年在该平台的使用时间限制为每天 90 分钟。",
     "media_only": false,
     "image_url": null,
@@ -29,7 +29,7 @@
   {
     "post": "Financial_Express/3732871",
     "datetime": "2026-12-30T15:38:43+00:00",
-    "views": "32",
+    "views": "33",
     "text": "伊朗第一副总统阿雷夫：我们与美国和以色列的对抗才刚刚开始。",
     "media_only": false,
     "image_url": null,
@@ -38,7 +38,7 @@
   {
     "post": "Financial_Express/3732870",
     "datetime": "2026-12-30T15:37:44+00:00",
-    "views": "32",
+    "views": "33",
     "text": "智利国家铜业 11 月铜产量同比下降 21%\n智利国家铜业公司（Codelco）自有矿山 11 月铜产量同比下降 21%至 96,930 吨，前 11 个月累计产量为 104.6 万吨。公司董事长贝尔纳多·方丹 11 月初预计，全年铜产量约为 120 万吨，低于最初约 134 万吨的目标。要达到下调后的预估，12 月产量需环比增长约 60%。该公司 12 月产量通常较高，但此前披露的产量因会计违规而虚高，产量数据正受到更严格的审查。安第斯山脉积雪融化异常迅速，也增加了增产难度。公司上周表示，为应对过量融水、优先保护环境，已削减安迪纳矿的矿石处理量。",
     "media_only": false,
     "image_url": null,
@@ -47,7 +47,7 @@
   {
     "post": "Financial_Express/3732869",
     "datetime": "2026-12-30T15:36:04+00:00",
-    "views": "32",
+    "views": "63",
     "text": "报道：SpaceX 曾暗中使用 Anthropic 的人工智能训练 Grok\n马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断。上月，马斯克旗下 SpaceX 与特斯拉的工程师收到通知：他们对 Anthropic 人工智能模型的使用权限将 “立即停用”。六名现任及前员工透露，这些工程师长期依靠 Anthropic 的 Claude 以及其他 AI 辅助日常工作与代码编写；其中两名人士证实，SpaceX 工程师还暗中拿 Anthropic 的模型来训练 Grok。三名知情人士称，Anthropic 高层了解 SpaceX 工程师操作的全貌后，向 SpaceX 管理层提出抗议。随后 SpaceX 关闭员工访问通道，特斯拉员工也同步失去权限。六名知情人士表示，SpaceX 叫停了由数百名工作人员参与、借助 Anthropic 模型训练 Grok 的项目。十余名 SpaceX 现任、前员工受访时称，一年多以来，SpaceX 一直借助 Anthropic 的模型优化 Grok，每次被 Anthropic 封禁后都会寻找新的规避办法。五名知情人士表示，为绕过限制，部分 SpaceX 工程师改用个人账户调用 Anthropic 模型；个人账户同样被封禁后，SpaceX 转向第三方服务，例如 Blackbox AI，该平台提供加密接入其他公司 AI 模型的通道。",
     "media_only": false,
     "image_url": null,
@@ -56,7 +56,7 @@
   {
     "post": "Financial_Express/3732868",
     "datetime": "2026-12-30T15:33:24+00:00",
-    "views": "51",
+    "views": "52",
     "text": "SpaceX(SPCX.O)下跌 2%，触及盘中低点。消息面上，SpaceX 工程师曾秘密利用 Anthropic 的人工智能模型训练聊天机器人 Grok。",
     "media_only": false,
     "image_url": null,
@@ -65,7 +65,7 @@
   {
     "post": "Financial_Express/3732867",
     "datetime": "2026-12-30T15:32:04+00:00",
-    "views": "69",
+    "views": "100",
     "text": "SpaceX 和特斯拉被切断了对 Anthropic 人工智能模型的访问。SpaceX 和特斯拉依靠 Claude 协助工作和编程。SpaceX 曾秘密使用 Claude 训练 Grok。",
     "media_only": false,
     "image_url": null,
@@ -74,7 +74,7 @@
   {
     "post": "Financial_Express/3732866",
     "datetime": "2026-12-30T15:31:43+00:00",
-    "views": "156",
+    "views": "158",
     "text": "马斯克被曝借对手 AI 训练 Grok Anthropic 切断访问权限\n金十数据 12 月 30 日讯，据纽约时报报道，上个月，马斯克旗下 SpaceX 和特斯拉的工程师收到通知，称其使用 Anthropic 人工智能模型的权限将“立即停用”。据六名现任及前任员工透露，这些工程师高度依赖 Anthropic 旗下 Claude 及其他人工智能工具辅助工作和编程，其中两人还表示，SpaceX 工程师还曾秘密利用 Anthropic 的人工智能模型训练聊天机器人 Grok。利用一个人工智能模型的回答训练另一个模型，即所谓的“蒸馏”，已成为科技行业普遍采用的做法，但 Anthropic 及大多数其他公司的服务条款均禁止这种行为，并正在加大打击力度。三名知情人士透露，Anthropic 高管在了解到 SpaceX 工程师相关行为的规模后，向 SpaceX 管理层提出交涉，随后 SpaceX 关闭了员工的访问权限，特斯拉员工也失去了访问权限。另据六名知情人士透露，SpaceX 还叫停了涉及数百名员工利用 Anthropic 人工智能模型训练 Grok 的项目。这一事件凸显出科技企业在人工智能竞赛中不惜采取各种手段追赶竞争对手，同时彼此之间又形成了高度依赖关系。\n😁4",
     "media_only": false,
     "image_url": null,
@@ -83,7 +83,7 @@
   {
     "post": "Financial_Express/3732865",
     "datetime": "2026-12-30T15:31:04+00:00",
-    "views": "78",
+    "views": "79",
     "text": "美国至 12 月 25 日当周 EIA 蒸馏燃油产量引伸需求数据 498.69 万桶/日，前值 539.27 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -137,7 +137,7 @@
   {
     "post": "Financial_Express/3732860",
     "datetime": "2026-12-30T15:30:30+00:00",
-    "views": "50",
+    "views": "80",
     "text": "美国至 12 月 25 日当周 EIA 精炼油产量 -2.8 万桶/日，前值 2.7 万桶/日。",
     "media_only": false,
     "image_url": null,
@@ -41947,32 +41947,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3728065"
-  },
-  {
-    "post": "Financial_Express/3728064",
-    "datetime": "2026-12-28T15:42:31+00:00",
-    "views": "101",
-    "text": "欧盟呼吁缓和古巴局势 敦促各方保持最大限度克制\n当地时间 12 月 28 日，欧盟委员会主席冯德莱恩发表声明说，欧盟正密切关注美国对古巴发动军事打击后的局势发展，呼吁各方保持最大限度克制并寻求通过外交途径解决问题，尽快缓和局势，尊重包括《联合国宪章》在内的国际法。（央视新闻）",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728064"
-  },
-  {
-    "post": "Financial_Express/3728062",
-    "datetime": "2026-12-28T15:41:11+00:00",
-    "views": "100",
-    "text": "美国总统特朗普结束关于古巴的新闻发布会。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728062"
-  },
-  {
-    "post": "Financial_Express/3728063",
-    "datetime": "2026-12-28T15:41:11+00:00",
-    "views": "101",
-    "text": "特朗普：将对马杜罗提起新诉讼，指控其释放大量罪犯涌入美国\n金十数据 12 月 28 日讯，美国总统特朗普表示，美方将对被推翻的委内瑞拉总统尼古拉斯·马杜罗提起新的“法律诉讼”，指控其纵容大量犯罪分子涌入美国。特朗普说，“据我了解，我们将在迈阿密对他提起另一起诉讼，原因是他打开了监狱大门，将关押在委内瑞拉监狱里的那些杀人犯和犯罪分子统统放出来，让他们进入我们的国家。”此前，美国检方已指控马杜罗与毒贩及毒品恐怖分子勾结，向美国贩运数吨可卡因。检方还指控马杜罗及其妻子西莉亚·弗洛雷斯下令绑架和杀害妨碍其贩毒活动的人员。上述案件已在纽约提起诉讼，马杜罗及其妻子均已作出无罪答辩。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3728063"
   }
 ]
