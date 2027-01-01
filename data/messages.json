@@ -2,7 +2,7 @@
   {
     "post": "Financial_Express/3736154",
     "datetime": "2027-01-01T16:50:14+00:00",
-    "views": "63",
+    "views": "94",
     "text": "伊朗媒体报道：初步报告显示，一架直升机在亚兹德省梅赫里兹偏远山区失踪。",
     "media_only": false,
     "image_url": null,
@@ -11,7 +11,7 @@
   {
     "post": "Financial_Express/3736153",
     "datetime": "2027-01-01T16:50:13+00:00",
-    "views": "64",
+    "views": "95",
     "text": "据伊朗媒体 FarsNews：初步报告显示，一架直升机在伊朗亚兹德省梅赫里兹偏远山区失踪。知情人士称，这架直升机的通讯在几小时前已中断，救援人员正在进行搜寻。",
     "media_only": false,
     "image_url": null,
@@ -28573,23 +28573,5 @@
     "media_only": false,
     "image_url": null,
     "url": "https://t.me/Financial_Express/3732957"
-  },
-  {
-    "post": "Financial_Express/3732956",
-    "datetime": "2026-12-30T17:02:03+00:00",
-    "views": "159",
-    "text": "白银连续主力合约日内跌 3%，现报 9603.00 元。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3732956"
-  },
-  {
-    "post": "Financial_Express/3732955",
-    "datetime": "2026-12-30T17:01:03+00:00",
-    "views": "165",
-    "text": "马来亚银行新加坡分行：威胁攻击者利用认证流程漏洞，并且通过另一处漏洞绕过第二因素认证。",
-    "media_only": false,
-    "image_url": null,
-    "url": "https://t.me/Financial_Express/3732955"
   }
 ]
